@@ -1,0 +1,31 @@
+{
+  "clip_id": 8,
+  "time_range": "80.0s-90.0s",
+  "main_scene": "Sarcina is holding a wooden box with a cross on it, looking at it with a mix of emotions",
+  "detailed_description": "Sarcina is holding a wooden box with a cross on it, looking at it with a mix of emotions. He is wearing a red tunic and a white belt. He has a sword on his left side. He is standing in front of a stone wall with a door. The door is closed. There is a sign on the wall with the word 'Sarcina' on it.",
+  "characters": [
+    {
+      "id": "Sarcina",
+      "description": "wearing a red tunic and a white belt, holding a wooden box with a cross on it",
+      "actions": "looking at the box with a mix of emotions"
+    }
+  ],
+  "objects": [
+    "wooden box",
+    "cross",
+    "stone wall",
+    "door",
+    "sign",
+    "Sarcina"
+  ],
+  "setting": "a stone wall with a door",
+  "on_screen_text": [
+    "Sarcina"
+  ],
+  "scene_change": false,
+  "clip_summary": "Sarcina is holding a wooden box with a cross on it, looking at it with a mix of emotions",
+  "start": 80,
+  "end": 90,
+  "frame_dir": "/home/lokesh2_hadoop/bds_project/mr_video/data/frames/clip_008",
+  "vlm_latency": 18.81248950958252
+}

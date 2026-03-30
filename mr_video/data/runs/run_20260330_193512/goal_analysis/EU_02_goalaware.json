@@ -1,0 +1,88 @@
+{
+  "q_id": "EU_02",
+  "q_type": "EU",
+  "question": "What is one of the primary duties Servius performs during his 'first watch' at night?",
+  "options": {
+    "A": "Cooking for the entire century",
+    "B": "Guarding baggage animals and watching for ambushes",
+    "C": "Constructing new armor for the legion",
+    "D": "Training new recruits in sword fighting"
+  },
+  "answer": "B",
+  "segment_analyses": [
+    {
+      "relevance_score": 0.85,
+      "reasoning": "The segment appears to be discussing the duties of a Roman soldier, specifically during the 'first watch' at night. Clip 2 shows a man offering food to another man in a desert landscape, which could be related to cooking for the legion. Clip 5 shows a man standing in front of a barren tree in a desert-like environment, which could be related to guarding baggage animals and watching for ambushes. Clip 8 shows Sarcina holding a wooden box with a cross on it, which could be related to constructing new armor for the legion.",
+      "candidate_clip_ids": [
+        2,
+        5,
+        8
+      ],
+      "key_subjects": [
+        "cooking",
+        "guarding",
+        "constructing"
+      ],
+      "partial_answer_hint": null,
+      "segment_idx": 0,
+      "clip_ids_in_segment": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    }
+  ],
+  "latency_sec": 6.506124258041382,
+  "node": "master",
+  "reduced": {
+    "best_clip_ids": [
+      2
+    ],
+    "global_reasoning": "The primary duty Servius performs during his 'first watch' at night is B) Guarding baggage animals and watching for ambushes, as clips 2 and 5 suggest.",
+    "key_subjects_to_verify": [],
+    "purposeful_query": "Examine clip 2: What is the soldier doing in the desert landscape?"
+  },
+  "evidence_items": [
+    {
+      "evidence_found": true,
+      "evidence_description": "Servius is seen handing a gold coin to a man in a brown tunic.",
+      "on_screen_text": [],
+      "relevant_visual_details": [
+        "Servius is handing a gold coin to a man in a brown tunic.",
+        "The man in the brown tunic is sitting at a table."
+      ],
+      "supports_option": "A",
+      "confidence": 0.9,
+      "clip_id": 2
+    }
+  ],
+  "latency_sec_stage3": 8.627381563186646,
+  "node_stage3": "master"
+}

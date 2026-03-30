@@ -1,0 +1,29 @@
+{
+  "clip_id": 4,
+  "time_range": "40.0s-50.0s",
+  "main_scene": "A man with a serious expression is standing in a field",
+  "detailed_description": "The man is wearing a white shirt and has a small scar on his neck. He is looking directly at the camera with a serious expression.",
+  "characters": [
+    {
+      "id": "man",
+      "description": "wearing a white shirt, has a small scar on his neck",
+      "actions": "standing in a field, looking directly at the camera"
+    }
+  ],
+  "objects": [
+    "tree",
+    "field",
+    "man"
+  ],
+  "setting": "a field",
+  "on_screen_text": [
+    "No text is visible on screen"
+  ],
+  "scene_change": false,
+  "clip_summary": "A man with a serious expression is standing in a field, looking directly at the camera.",
+  "start": 40,
+  "end": 50,
+  "depth": 0,
+  "part": 1,
+  "vlm_latency": 12.963204383850098
+}

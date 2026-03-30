@@ -1,0 +1,27 @@
+{
+  "clip_id": 27,
+  "time_range": "270.0s-280.0s",
+  "main_scene": "A man is shown in a field, looking at something in the distance.",
+  "detailed_description": "The man is wearing a red shirt and has short, dark hair. He is looking to the right, and his expression is serious.",
+  "characters": [
+    {
+      "id": "man",
+      "description": "wearing a red shirt, short dark hair",
+      "actions": "looking to the right"
+    }
+  ],
+  "objects": [
+    "field",
+    "man",
+    "something in the distance"
+  ],
+  "setting": "a field",
+  "on_screen_text": [],
+  "scene_change": false,
+  "clip_summary": "A man is shown in a field, looking at something in the distance.",
+  "start": 270,
+  "end": 280,
+  "depth": 0,
+  "part": 1,
+  "vlm_latency": 12.015223026275635
+}

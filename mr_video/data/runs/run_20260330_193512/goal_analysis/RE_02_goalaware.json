@@ -1,0 +1,87 @@
+{
+  "q_id": "RE_02",
+  "q_type": "RE",
+  "question": "Who is the general in command of the four legions mentioned in the video?",
+  "options": {
+    "A": "Emperor Tiberius",
+    "B": "Arminius",
+    "C": "Germanicus",
+    "D": "Robert Garland"
+  },
+  "answer": "C",
+  "segment_analyses": [
+    {
+      "relevance_score": 0.0,
+      "reasoning": "no relevant information found",
+      "candidate_clip_ids": [],
+      "key_subjects": [],
+      "partial_answer_hint": null,
+      "segment_idx": 0,
+      "clip_ids_in_segment": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    }
+  ],
+  "latency_sec": 5.121286630630493,
+  "node": "worker1",
+  "reduced": {
+    "best_clip_ids": [
+      7
+    ],
+    "global_reasoning": "synthesis explaining which clips are most relevant and why",
+    "key_subjects_to_verify": [
+      "exact weight in kg",
+      "character name on screen"
+    ],
+    "purposeful_query": "Specific visual instruction: e.g. What number appears next to KG on screen?"
+  },
+  "evidence_items": [
+    {
+      "evidence_found": true,
+      "evidence_description": "The text on the shield reads 'SCUTUM' and 'GLADIUS' and 'IL' and 'GLADIUS' and 'SCUTUM' and 'GLADIUS' and 'SCUTUM' and 'GLADIUS' and 'SCUTUM' and 'GLADIUS' and 'SCUTUM' and 'GLADIUS' and 'SCUTUM' and 'GLADIUS' and 'SCUTUM' and 'GLADIUS' and 'SCUTUM' and 'GLADIUS' and 'SCUTUM' and 'GLADIUS' and 'SCUTUM' and 'GLADIUS' and 'SCUTUM' and 'GLADIUS' and 'SCUTUM' and 'GLADIUS' and 'SCUTUM' and 'GLADIUS' and 'SCUTUM' and 'GLADIUS' and 'SCUTUM' and 'GLADIUS' and 'SCUTUM' and 'GLADIUS' and 'SCUTUM' and 'GLADIUS' and 'SCUTUM' and 'GLADIUS' and 'SCUTUM' and 'GLADIUS' and 'SCUTUM' and 'GLADIUS' and 'SCUTUM' and 'GLADIUS' and 'SCUTUM' and 'GLADIUS' and 'SCUTUM' and 'GLADIUS' and 'SCUTUM' and 'GLADIUS' and 'SCUTUM' and 'GLADIUS' and 'SCUTUM' and 'GLADIUS' and 'SCUTUM' and 'GLADIUS' and 'SCUTUM' and 'GLADIUS' and 'SCUTUM' and 'GLADIUS' and 'SCUTUM' and 'GLADIUS' and 'SCUTUM' and 'GLADIUS' and 'SCUTUM' and 'GLADIUS' and 'SCUTUM' and 'GLADIUS' and 'SCUTUM' and 'GLADIUS' and 'SCUTUM' and 'GLAD",
+      "on_screen_text": [
+        "SCUTUM",
+        "GLADIUS",
+        "IL",
+        "GLAD"
+      ],
+      "relevant_visual_details": [
+        "The text on the shield is written in Latin."
+      ],
+      "supports_option": "B",
+      "confidence": 0.9,
+      "clip_id": 7
+    }
+  ],
+  "latency_sec_stage3": 26.043956518173218,
+  "node_stage3": "master"
+}

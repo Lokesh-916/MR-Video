@@ -1,0 +1,30 @@
+{
+  "clip_id": 20,
+  "time_range": "200.0s-210.0s",
+  "main_scene": "A group of people are working on a large, flat, wooden platform over a body of water.",
+  "detailed_description": "The people are using long, flat, wooden tools to move large, flat, wooden blocks into place on the platform.",
+  "characters": [
+    {
+      "id": "person_a",
+      "description": "They are wearing short, dark, tunic-like clothing and have short, dark hair.",
+      "actions": "They are using their tools to move the blocks into place."
+    }
+  ],
+  "objects": [
+    "long, flat, wooden tools",
+    "large, flat, wooden blocks",
+    "large, flat, wooden platform",
+    "body of water"
+  ],
+  "setting": "The scene appears to be set in a ancient, Mediterranean-style city.",
+  "on_screen_text": [
+    "No on-screen text is visible."
+  ],
+  "scene_change": false,
+  "clip_summary": "A group of people are working on a large, flat, wooden platform over a body of water, using long, flat, wooden tools to move large, flat, wooden blocks into place.",
+  "start": 200,
+  "end": 210,
+  "depth": 0,
+  "part": 1,
+  "vlm_latency": 13.748190641403198
+}

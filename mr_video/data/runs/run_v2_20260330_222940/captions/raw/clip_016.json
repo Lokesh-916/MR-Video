@@ -1,0 +1,32 @@
+{
+  "clip_id": 16,
+  "time_range": "160.0s-170.0s",
+  "main_scene": "A group of soldiers standing in a field, preparing for battle.",
+  "detailed_description": "The soldiers are wearing armor and holding shields, with some of them holding swords or spears. They are standing in a line, facing the same direction, with their shields held up in front of them.",
+  "characters": [
+    {
+      "id": "Soldier 1",
+      "description": "Wearing a helmet and armor, holding a shield and a sword.",
+      "actions": "Standing in line, holding his shield and sword, ready for battle."
+    }
+  ],
+  "objects": [
+    "shields",
+    "swords",
+    "spears",
+    "helmets",
+    "armor"
+  ],
+  "setting": "A field with a few trees in the background, with a clear blue sky above.",
+  "on_screen_text": [
+    "BATTLE",
+    "10:00"
+  ],
+  "scene_change": false,
+  "clip_summary": "A group of soldiers prepare for battle, standing in a line and holding their shields and weapons.",
+  "start": 160,
+  "end": 170,
+  "depth": 0,
+  "part": 1,
+  "vlm_latency": 13.098968744277954
+}

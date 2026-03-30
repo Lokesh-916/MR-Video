@@ -1,0 +1,28 @@
+{
+  "clip_id": 24,
+  "time_range": "240.0s-250.0s",
+  "main_scene": "A man with a bandage on his head is looking at something.",
+  "detailed_description": "The man is wearing a white bandage on his head and has a serious expression.",
+  "characters": [
+    {
+      "id": "man",
+      "description": "wearing a white bandage on his head",
+      "actions": "looking at something"
+    }
+  ],
+  "objects": [
+    "bandage",
+    "man"
+  ],
+  "setting": "outdoors",
+  "on_screen_text": [
+    "6"
+  ],
+  "scene_change": false,
+  "clip_summary": "A man with a bandage on his head is looking at something.",
+  "start": 240,
+  "end": 250,
+  "depth": 0,
+  "part": 1,
+  "vlm_latency": 10.210080862045288
+}

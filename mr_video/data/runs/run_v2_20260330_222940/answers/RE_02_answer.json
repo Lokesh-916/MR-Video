@@ -1,0 +1,18 @@
+{
+  "q_id": "RE_02",
+  "q_type": "RE",
+  "question": "Who is the general in command of the four legions mentioned in the video?",
+  "options": {
+    "A": "Emperor Tiberius",
+    "B": "Arminius",
+    "C": "Germanicus",
+    "D": "Robert Garland"
+  },
+  "ground_truth": "C",
+  "predicted": "C",
+  "correct": true,
+  "justification": "The video explicitly shows Julius Caesar at Scene 16 which confirms option C because he is the general in command of the four legions.",
+  "confidence": 0.95,
+  "evidence_quality": "strong",
+  "latency_sec": 2.942335367202759
+}

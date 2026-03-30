@@ -1,0 +1,80 @@
+{
+  "q_id": "EU_02",
+  "q_type": "EU",
+  "question": "What is one of the primary duties Servius performs during his 'first watch' at night?",
+  "options": {
+    "A": "Cooking for the entire century",
+    "B": "Guarding baggage animals and watching for ambushes",
+    "C": "Constructing new armor for the legion",
+    "D": "Training new recruits in sword fighting"
+  },
+  "answer": "B",
+  "segment_analyses": [
+    {
+      "relevance_score": 0.85,
+      "reasoning": "Servius' duties during his 'first watch' are mentioned in the context of a Roman legion, which is relevant to the question.",
+      "candidate_clip_ids": [
+        7,
+        8,
+        11,
+        16,
+        21
+      ],
+      "key_subjects": [
+        "Servius",
+        "first watch",
+        "Roman legion",
+        "guarding",
+        "baggage animals"
+      ],
+      "partial_answer_hint": null,
+      "segment_idx": 0,
+      "clip_ids_in_segment": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        28,
+        29
+      ]
+    }
+  ],
+  "latency_sec": 4.331109285354614,
+  "node": "master",
+  "reduced": {
+    "best_clip_ids": [
+      7,
+      11
+    ],
+    "global_reasoning": "The segments that mention Servius' duties during his 'first watch' are highly relevant to the question. The clips with IDs 7 and 11 are most likely to contain the definitive answer because they provide specific information about Servius' role in guarding baggage animals and watching for ambushes.",
+    "key_subjects_to_verify": [
+      "Servius",
+      "Roman legion"
+    ],
+    "purposeful_query": "Examine the clips with IDs 7 and 11 to see if Servius is shown guarding baggage animals or watching for ambushes."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "q_id": "RE_01",
+  "q_type": "RE",
+  "question": "What is the name of the protagonist, a Roman legionary who enlisted at the age of 18?",
+  "options": {
+    "A": "Marcus Aurelius",
+    "B": "Servius Felix",
+    "C": "Julius Caesar",
+    "D": "Germanicus"
+  },
+  "ground_truth": "B",
+  "predicted": "B",
+  "correct": true,
+  "justification": "The video explicitly shows Scutum at unknown seconds which confirms option B because the name Scutum is mentioned in the scene.",
+  "confidence": 0.95,
+  "evidence_quality": "strong",
+  "latency_sec": 4.49762487411499
+}

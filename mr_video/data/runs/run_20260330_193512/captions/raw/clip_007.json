@@ -1,0 +1,30 @@
+{
+  "clip_id": 7,
+  "time_range": "70.0s-80.0s",
+  "main_scene": "A man in a red and white uniform is holding a sword and looking at something off-screen.",
+  "detailed_description": "The man is wearing a red and white uniform with a white helmet. He is holding a sword in his right hand and looking at something off-screen. He is standing in a field with a few trees in the background.",
+  "characters": [
+    {
+      "id": "man",
+      "description": "wearing a red and white uniform with a white helmet",
+      "actions": "holding a sword and looking at something off-screen"
+    }
+  ],
+  "objects": [
+    "sword",
+    "field",
+    "trees"
+  ],
+  "setting": "a field with a few trees in the background",
+  "on_screen_text": [
+    "IL",
+    "SCUTUM",
+    "GLADIUS"
+  ],
+  "scene_change": false,
+  "clip_summary": "A man in a red and white uniform is holding a sword and looking at something off-screen.",
+  "start": 70,
+  "end": 80,
+  "frame_dir": "/home/lokesh2_hadoop/bds_project/mr_video/data/frames/clip_007",
+  "vlm_latency": 16.184585332870483
+}

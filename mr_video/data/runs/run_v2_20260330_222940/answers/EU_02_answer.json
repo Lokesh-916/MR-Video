@@ -1,0 +1,18 @@
+{
+  "q_id": "EU_02",
+  "q_type": "EU",
+  "question": "What is one of the primary duties Servius performs during his 'first watch' at night?",
+  "options": {
+    "A": "Cooking for the entire century",
+    "B": "Guarding baggage animals and watching for ambushes",
+    "C": "Constructing new armor for the legion",
+    "D": "Training new recruits in sword fighting"
+  },
+  "ground_truth": "B",
+  "predicted": "B",
+  "correct": true,
+  "justification": "The video explicitly shows Servius guarding baggage animals during his 'first watch' at night, and watching for ambushes, which confirms option B because this is the only option that matches the evidence.",
+  "confidence": 0.95,
+  "evidence_quality": "strong",
+  "latency_sec": 3.298771858215332
+}

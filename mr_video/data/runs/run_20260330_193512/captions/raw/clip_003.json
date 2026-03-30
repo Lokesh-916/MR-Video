@@ -1,0 +1,27 @@
+{
+  "clip_id": 3,
+  "time_range": "30.0s-40.0s",
+  "main_scene": "A man is holding a pink piggy bank in front of a tree",
+  "detailed_description": "The man has short black hair and is wearing a maroon shirt under a grey vest. He is holding a pink piggy bank with a smiling face on it. The background is a sunset with a tree on the left side of the screen.",
+  "characters": [
+    {
+      "id": "man",
+      "description": "short black hair, maroon shirt, grey vest",
+      "actions": "holding a pink piggy bank"
+    }
+  ],
+  "objects": [
+    "tree",
+    "pink piggy bank"
+  ],
+  "setting": "outdoors, sunset",
+  "on_screen_text": [
+    "6"
+  ],
+  "scene_change": false,
+  "clip_summary": "A man is holding a pink piggy bank in front of a tree.",
+  "start": 30,
+  "end": 40,
+  "frame_dir": "/home/lokesh2_hadoop/bds_project/mr_video/data/frames/clip_003",
+  "vlm_latency": 13.57796597480774
+}

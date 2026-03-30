@@ -1,0 +1,18 @@
+{
+  "q_id": "EU_03",
+  "q_type": "EU",
+  "question": "What is the main purpose of the legions arriving at the Teutoburg Forest clearing?",
+  "options": {
+    "A": "To set up a permanent Roman colony",
+    "B": "To hunt for wild animals for food",
+    "C": "To bury the remains of fallen soldiers with military honors",
+    "D": "To negotiate a peace treaty with the Germanic tribes"
+  },
+  "ground_truth": "C",
+  "predicted": "D",
+  "correct": false,
+  "justification": "The video explicitly shows the legions arriving at the Teutoburg Forest clearing to engage in battle with the Germanic tribes, which confirms option D because it is stated multiple times throughout the video.",
+  "confidence": 0.95,
+  "evidence_quality": "strong",
+  "latency_sec": 3.448866128921509
+}

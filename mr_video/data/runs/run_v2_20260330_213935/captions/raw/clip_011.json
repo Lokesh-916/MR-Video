@@ -1,0 +1,31 @@
+{
+  "clip_id": 11,
+  "time_range": "110.0s-120.0s",
+  "main_scene": "Three Roman soldiers are standing in a room, looking at something on a table.",
+  "detailed_description": "The three Roman soldiers are standing in a room, looking at something on a table. One of the soldiers is wearing an eye patch and has a sword at his side. The other two soldiers are not wearing any visible weapons. The room is dimly lit, with only a few candles lit. The table is covered with a white cloth, and there is a small, round object on it. The object is not clear, but it appears to be some kind of food or food-related item.",
+  "characters": [
+    {
+      "id": "soldier_a",
+      "description": "wearing an eye patch, has a sword at his side",
+      "actions": "looking at something on a table"
+    }
+  ],
+  "objects": [
+    "table",
+    "candles",
+    "white cloth",
+    "small, round object"
+  ],
+  "setting": "a dimly lit room",
+  "on_screen_text": [
+    "No",
+    "not visible"
+  ],
+  "scene_change": false,
+  "clip_summary": "Three Roman soldiers are standing in a room, looking at something on a table.",
+  "start": 110,
+  "end": 120,
+  "depth": 0,
+  "part": 1,
+  "vlm_latency": 49.9981803894043
+}

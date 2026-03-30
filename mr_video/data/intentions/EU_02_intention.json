@@ -1,0 +1,64 @@
+{
+  "q_id": "EU_02",
+  "q_type": "EU",
+  "question": "What is one of the primary duties Servius performs during his 'first watch' at night?",
+  "options": {
+    "A": "Cooking for the entire century",
+    "B": "Guarding baggage animals and watching for ambushes",
+    "C": "Constructing new armor for the legion",
+    "D": "Training new recruits in sword fighting"
+  },
+  "answer": "B",
+  "segment_analyses": [
+    {
+      "relevance_score": 0.85,
+      "reasoning": "The segment appears to be related to the Roman legion and its duties, which is relevant to the question about Servius' duties during his 'first watch'.",
+      "candidate_clip_ids": [
+        5,
+        8,
+        9
+      ],
+      "key_subjects": [
+        "Servius",
+        "first watch",
+        "Roman legion"
+      ],
+      "partial_answer_hint": null,
+      "segment_idx": 0,
+      "clip_ids_in_segment": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    }
+  ],
+  "latency_sec": 3.617105007171631,
+  "node": "master"
+}

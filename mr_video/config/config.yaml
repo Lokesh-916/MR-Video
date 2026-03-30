@@ -1,0 +1,69 @@
+video:
+  path: "/home/lokesh2_hadoop/bds_project/roman_legion_safe.mp4"
+  worker_path: "~/bds_project/roman_legion_safe.mp4"   # expanded per node
+  clip_duration_sec: 10
+  caption_fps: 2          # 2 fps → 20 frames per 10s clip
+  char_segment_sec: 120   # 2 min segments for character extraction
+  char_fps: 0.25          # sparse: 30 frames per 2-min segment
+  duration_sec: 299.7
+
+pipeline:
+  scenes_per_segment: 32  # Stage 2: max scenes grouped per segment
+  max_frames_per_vlm_call: 1   # Ollama llama3.2-vision currently supports ONLY 1 image per request
+  confidence_threshold: 0.3   # min score for candidate scene selection
+  top_k_scenes: 3            # top scenes to deeply analyze per question
+
+cluster:
+  master:
+    host: "master"
+    ip: "172.16.73.11"
+    user: "lokesh2_hadoop"
+    ollama_url: "http://localhost:11434"
+    home_dir: "/home/lokesh2_hadoop"
+    project_dir: "/home/lokesh2_hadoop/bds_project/mr_video"
+  worker1:
+    host: "worker1"
+    ip: "172.16.73.20"
+    user: "chandru_hadoop"
+    ollama_url: "http://worker1:11434"
+    home_dir: "/home/chandru_hadoop"
+    project_dir: "/home/chandru_hadoop/mr_video"
+
+models:
+  # Master uses superior vision model
+  master_vlm: "llama3.2-vision:11b"
+  # Worker1 uses same superior vision model as master
+  worker_vlm: "llama3.2-vision:11b"
+  # Both use same LLM for reduce steps
+  master_llm: "llama3:8b"
+  worker_llm: "llama3:8b"
+  # Inference params — low temp for structured output
+  temperature: 0.05
+  num_ctx: 8192
+  num_predict: 2048
+  # GPU enforcement
+  num_gpu: 99  # use all layers on GPU
+
+hadoop:
+  hdfs_base: "/mr_video_baseline"
+  # Auto-detect streaming jar
+  streaming_jar_pattern: "hadoop-streaming*.jar"
+  use_hadoop: true       # true = Hadoop Streaming for Stage1; false = SSH only
+  num_mappers: 2         # one per node
+  num_reducers: 1
+
+output:
+  base_dir: "/home/lokesh2_hadoop/bds_project/mr_video"
+  data_dir: "/home/lokesh2_hadoop/bds_project/mr_video/data"
+  frames_dir: "/home/lokesh2_hadoop/bds_project/mr_video/data/frames"
+  captions_dir: "/home/lokesh2_hadoop/bds_project/mr_video/data/captions"
+  intentions_dir: "/home/lokesh2_hadoop/bds_project/mr_video/data/intentions"
+  goalaware_dir: "/home/lokesh2_hadoop/bds_project/mr_video/data/goal_analysis"
+  answers_dir: "/home/lokesh2_hadoop/bds_project/mr_video/data/answers"
+  metrics_dir: "/home/lokesh2_hadoop/bds_project/mr_video/data/metrics"
+  plots_dir: "/home/lokesh2_hadoop/bds_project/mr_video/data/plots"
+
+logging:
+  level: "INFO"
+  show_prompts: false     # set true for debugging
+  show_raw_responses: false

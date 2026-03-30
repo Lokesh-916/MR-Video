@@ -1,0 +1,32 @@
+{
+  "clip_id": 19,
+  "time_range": "190.0s-200.0s",
+  "main_scene": "A group of soldiers in a forest, preparing for battle.",
+  "detailed_description": "The soldiers are standing in a line, with their shields and spears at the ready. They are all wearing the same armor and have their faces set in determination. One of the soldiers is holding a flag with a symbol on it.",
+  "characters": [
+    {
+      "id": "soldier_1",
+      "description": "wearing a helmet and carrying a spear",
+      "actions": "standing in line, looking ahead"
+    }
+  ],
+  "objects": [
+    "shields",
+    "spears",
+    "flag",
+    "trees",
+    "forest"
+  ],
+  "setting": "a forest",
+  "on_screen_text": [
+    "Prepare for battle",
+    "10:00 AM",
+    "March 15th"
+  ],
+  "scene_change": false,
+  "clip_summary": "A group of soldiers in a forest, preparing for battle.",
+  "start": 190,
+  "end": 200,
+  "frame_dir": "/home/chandru_hadoop/bds_project/mr_video/data/frames/clip_019",
+  "vlm_latency": 12.201797246932983
+}

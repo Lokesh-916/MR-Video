@@ -1,0 +1,104 @@
+{
+  "q_id": "RE_02",
+  "q_type": "RE",
+  "question": "Who is the general in command of the four legions mentioned in the video?",
+  "options": {
+    "A": "Emperor Tiberius",
+    "B": "Arminius",
+    "C": "Germanicus",
+    "D": "Robert Garland"
+  },
+  "answer": "C",
+  "segment_analyses": [
+    {
+      "relevance_score": 0.0,
+      "reasoning": "no specific information about the general in command of the four legions mentioned in the video",
+      "candidate_clip_ids": [],
+      "key_subjects": [],
+      "partial_answer_hint": null,
+      "segment_idx": 0,
+      "clip_ids_in_segment": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        28,
+        29
+      ]
+    }
+  ],
+  "latency_sec": 2.751020908355713,
+  "node": "worker1",
+  "reduced": {
+    "best_clip_ids": [
+      14,
+      15,
+      16
+    ],
+    "global_reasoning": "synthesis explaining which clips are most relevant and why",
+    "key_subjects_to_verify": [
+      "exact weight in kg",
+      "character name on screen"
+    ],
+    "purposeful_query": "Specific visual instruction: e.g. What number appears next to KG on screen?"
+  },
+  "evidence_items": [
+    {
+      "evidence_found": true,
+      "evidence_description": "The text on the screen reads 'LEGION 5000 MEN' and '5000 MEN' is written in red.",
+      "on_screen_text": [
+        "LEGION 5000 MEN"
+      ],
+      "relevant_visual_details": [
+        "The text is written in red."
+      ],
+      "supports_option": "A",
+      "confidence": 1.0,
+      "clip_id": 14
+    },
+    {
+      "evidence_found": true,
+      "evidence_description": "The general in command of the four legions is Enturio.",
+      "on_screen_text": [],
+      "relevant_visual_details": [],
+      "supports_option": "A",
+      "confidence": 1.0,
+      "clip_id": 15
+    },
+    {
+      "evidence_found": true,
+      "evidence_description": "The general in command of the four legions is Julius Caesar.",
+      "on_screen_text": [],
+      "relevant_visual_details": "The video shows four legions marching in formation, with a general leading them.",
+      "supports_option": "A",
+      "confidence": 1.0,
+      "clip_id": 16
+    }
+  ],
+  "latency_sec_stage3": 23.941948890686035,
+  "node_stage3": "master"
+}

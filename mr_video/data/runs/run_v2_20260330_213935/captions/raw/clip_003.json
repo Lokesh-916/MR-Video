@@ -1,0 +1,28 @@
+{
+  "clip_id": 3,
+  "time_range": "30.0s-40.0s",
+  "main_scene": "A man is holding a pink piggy bank in front of a tree",
+  "detailed_description": "The man is wearing a red shirt and has short black hair. He is holding a pink piggy bank in his right hand, and there is a tree behind him.",
+  "characters": [
+    {
+      "id": "man",
+      "description": "wearing a red shirt, short black hair",
+      "actions": "holding a pink piggy bank"
+    }
+  ],
+  "objects": [
+    "tree",
+    "pink piggy bank"
+  ],
+  "setting": "outdoors",
+  "on_screen_text": [
+    "6"
+  ],
+  "scene_change": false,
+  "clip_summary": "A man is holding a pink piggy bank in front of a tree.",
+  "start": 30,
+  "end": 40,
+  "depth": 0,
+  "part": 1,
+  "vlm_latency": 12.703872919082642
+}

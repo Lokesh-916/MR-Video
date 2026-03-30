@@ -1,0 +1,9 @@
+{
+  "clip_id": 29,
+  "start": 290,
+  "end": 299.722993,
+  "clip_summary": "[Clip 29: captioning failed]",
+  "on_screen_text": [],
+  "characters": [],
+  "error": "Cannot parse JSON from model output:\n{ \"clip_id\": 29, \"time_range\": \"290.0s-299.7s\", \"main_scene\": \"A man is standing in a room, looking at a book\", \"detailed_description\": \"The man is standing in a room, looking at a book. He is wearing a suit and has a book in his hand. He is looking at the book, and he is also looking at a book-\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad"
+}

@@ -1,0 +1,42 @@
+{
+  "clip_id": 2,
+  "time_range": "20.0s-30.0s",
+  "main_scene": "A man is sitting at a table, offering a piece of food to another man.",
+  "detailed_description": "The man sitting at the table is wearing a red tunic and has a white helmet on his head. He is holding a piece of food in his hand and offering it to another man who is standing next to him. The man standing next to him is wearing a brown tunic and has a spear in his hand. There are two other men standing behind them, one of whom is holding a shield. The background of the scene is a desert landscape with sand dunes and mountains in the distance.",
+  "characters": [
+    {
+      "id": "man_at_table",
+      "description": "wearing a red tunic and a white helmet",
+      "actions": "offering a piece of food to another man"
+    },
+    {
+      "id": "man_with_spear",
+      "description": "wearing a brown tunic and holding a spear",
+      "actions": "standing next to the man at the table"
+    },
+    {
+      "id": "man_with_shield",
+      "description": "wearing a brown tunic and holding a shield",
+      "actions": "standing behind the man at the table"
+    },
+    {
+      "id": "man_with_hair",
+      "description": "wearing a brown tunic",
+      "actions": "standing behind the man at the table"
+    }
+  ],
+  "objects": [
+    "table",
+    "food",
+    "spear",
+    "shield"
+  ],
+  "setting": "desert landscape with sand dunes and mountains in the distance",
+  "on_screen_text": [],
+  "scene_change": false,
+  "clip_summary": "A man is offering a piece of food to another man in a desert landscape.",
+  "start": 20,
+  "end": 30,
+  "frame_dir": "/home/lokesh2_hadoop/bds_project/mr_video/data/frames/clip_002",
+  "vlm_latency": 21.76557731628418
+}

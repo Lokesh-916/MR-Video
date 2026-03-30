@@ -1,0 +1,95 @@
+{
+  "q_id": "REAS_02",
+  "q_type": "REAS",
+  "question": "Why was it mandatory for Roman soldiers to start a march with their right foot?",
+  "options": {
+    "A": "To ensure they all moved at the exact same speed",
+    "B": "Because the left foot was associated with bad luck (sinister)",
+    "C": "To keep their weapons from clashing against their legs",
+    "D": "It was a way to identify spies from other nations"
+  },
+  "answer": "B",
+  "segment_analyses": [
+    {
+      "relevance_score": 0.85,
+      "reasoning": "The segment contains historical information about Roman soldiers, which is relevant to the question about why Roman soldiers started a march with their right foot.",
+      "candidate_clip_ids": [
+        15,
+        16,
+        17
+      ],
+      "key_subjects": [
+        "Roman soldiers",
+        "marching",
+        "right foot"
+      ],
+      "partial_answer_hint": null,
+      "segment_idx": 0,
+      "clip_ids_in_segment": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    }
+  ],
+  "latency_sec": 3.1465330123901367,
+  "node": "worker1",
+  "reduced": {
+    "best_clip_ids": [
+      15,
+      16
+    ],
+    "global_reasoning": "The top segments are relevant because they provide historical context about Roman soldiers and their marching habits.",
+    "key_subjects_to_verify": [],
+    "purposeful_query": "Examine the clips where Roman soldiers are shown starting a march to identify the specific reason why they start with their right foot."
+  },
+  "evidence_items": [
+    {
+      "evidence_found": true,
+      "evidence_description": "The Roman soldiers start their march with their right foot to maintain order and discipline.",
+      "on_screen_text": null,
+      "relevant_visual_details": null,
+      "supports_option": "A",
+      "confidence": 1.0,
+      "clip_id": 15
+    },
+    {
+      "evidence_found": true,
+      "evidence_description": "The Roman soldiers start their march with their right foot to maintain order and discipline.",
+      "on_screen_text": null,
+      "relevant_visual_details": null,
+      "supports_option": "A",
+      "confidence": 0.9,
+      "clip_id": 16
+    }
+  ],
+  "latency_sec_stage3": 15.218864440917969,
+  "node_stage3": "master"
+}

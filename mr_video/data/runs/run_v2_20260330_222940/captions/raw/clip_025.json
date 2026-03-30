@@ -1,0 +1,30 @@
+{
+  "clip_id": 25,
+  "time_range": "250.0s-260.0s",
+  "main_scene": "A group of people are running away from a group of people with swords.",
+  "detailed_description": "A group of people are running away from a group of people with swords. The people running are wearing red and white clothing, and the people with swords are wearing red and white clothing as well. The people with swords are chasing the people running away.",
+  "characters": [
+    {
+      "id": "person_a",
+      "description": "wearing red and white clothing",
+      "actions": "running away"
+    }
+  ],
+  "objects": [
+    "swords",
+    "red and white clothing"
+  ],
+  "setting": "a field",
+  "on_screen_text": [
+    "RUN",
+    "RUN",
+    "RUN"
+  ],
+  "scene_change": false,
+  "clip_summary": "A group of people are running away from a group of people with swords.",
+  "start": 250,
+  "end": 260,
+  "depth": 0,
+  "part": 1,
+  "vlm_latency": 11.851001739501953
+}

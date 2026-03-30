@@ -1,0 +1,54 @@
+{
+  "clip_id": 12,
+  "time_range": "120.0s-130.0s",
+  "main_scene": "A group of men are shown in a battle scene, with one man in the center of the screen.",
+  "detailed_description": "The men are all wearing armor and are engaged in a fierce battle. One man is using a sword to fight another man, while others are using their swords to defend themselves.",
+  "characters": [
+    {
+      "id": "man_1",
+      "description": "He is wearing a helmet and has a sword in his hand. He is fighting another man.",
+      "actions": "He is fighting another man."
+    },
+    {
+      "id": "man_2",
+      "description": "He is wearing a helmet and has a sword in his hand. He is defending himself.",
+      "actions": "He is defending himself."
+    },
+    {
+      "id": "man_3",
+      "description": "He is wearing a helmet and has a sword in his hand. He is fighting another man.",
+      "actions": "He is fighting another man."
+    },
+    {
+      "id": "man_4",
+      "description": "He is wearing a helmet and has a sword in his hand. He is defending himself.",
+      "actions": "He is defending himself."
+    },
+    {
+      "id": "man_5",
+      "description": "He is wearing a helmet and has a sword in his  hand. He is fighting another man.",
+      "actions": "He is fighting another man."
+    }
+  ],
+  "objects": [
+    "swords",
+    "horses",
+    "mud",
+    "dirt"
+  ],
+  "setting": "The scene is set in a field, with a group of men fighting. The background is a field with a few trees and a river in the distance.",
+  "on_screen_text": [
+    "B- 1",
+    "B- 2",
+    "B- 3",
+    "B- 4",
+    "B- 5"
+  ],
+  "scene_change": false,
+  "clip_summary": "A group of men are shown in a battle scene, with one man in the center of the screen. They are all wearing armor and are engaged in a fierce battle.",
+  "start": 120,
+  "end": 130,
+  "depth": 0,
+  "part": 1,
+  "vlm_latency": 29.796315908432007
+}

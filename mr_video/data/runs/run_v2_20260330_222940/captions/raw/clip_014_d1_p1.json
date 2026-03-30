@@ -1,0 +1,28 @@
+{
+  "clip_id": 14,
+  "time_range": "140.0s-145.0s",
+  "main_scene": "A Roman soldier is seen in the distance, with a group of people running towards him.",
+  "detailed_description": "The soldier is wearing a helmet and carrying a sword, while the people are running with various objects, including a shield, a sword, and a flag.",
+  "characters": [
+    {
+      "id": "Roman soldier",
+      "description": "wearing a helmet and carrying a sword",
+      "actions": "standing still, watching the people running towards him"
+    }
+  ],
+  "objects": [
+    "helmet",
+    "sword",
+    "shield",
+    "flag"
+  ],
+  "setting": "a desert or open field",
+  "on_screen_text": [],
+  "scene_change": false,
+  "clip_summary": "A Roman soldier is seen in the distance, with a group of people running towards him, carrying various objects.",
+  "start": 140,
+  "end": 145.0,
+  "depth": 1,
+  "part": 1,
+  "vlm_latency": 14.447569370269775
+}

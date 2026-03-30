@@ -1,0 +1,84 @@
+{
+  "q_id": "REAS_02",
+  "q_type": "REAS",
+  "question": "Why was it mandatory for Roman soldiers to start a march with their right foot?",
+  "options": {
+    "A": "To ensure they all moved at the exact same speed",
+    "B": "Because the left foot was associated with bad luck (sinister)",
+    "C": "To keep their weapons from clashing against their legs",
+    "D": "It was a way to identify spies from other nations"
+  },
+  "answer": "B",
+  "segment_analyses": [
+    {
+      "relevance_score": 0.85,
+      "reasoning": "The segment contains information about Roman soldiers, which is relevant to the question about why Roman soldiers started a march with their right foot.",
+      "candidate_clip_ids": [
+        7,
+        15,
+        21
+      ],
+      "key_subjects": [
+        "Roman soldiers",
+        "marching formation"
+      ],
+      "partial_answer_hint": null,
+      "segment_idx": 0,
+      "clip_ids_in_segment": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        28,
+        29
+      ]
+    }
+  ],
+  "latency_sec": 3.2808563709259033,
+  "node": "worker1",
+  "reduced": {
+    "best_clip_ids": [
+      7
+    ],
+    "global_reasoning": "The segments that are most relevant to answering this question are those that discuss Roman soldiers and their marching formation, as they provide context for why starting a march with the right foot was important.",
+    "key_subjects_to_verify": [],
+    "purposeful_query": "Examine clip 7: What is the reason given for starting a march with the right foot?"
+  },
+  "evidence_items": [
+    {
+      "evidence_found": true,
+      "evidence_description": "The reason given for starting a march with the right foot is to maintain order and discipline.",
+      "on_screen_text": null,
+      "relevant_visual_details": null,
+      "supports_option": "A",
+      "confidence": 1.0,
+      "clip_id": 7
+    }
+  ],
+  "latency_sec_stage3": 7.423115491867065,
+  "node_stage3": "master"
+}

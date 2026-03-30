@@ -1,0 +1,29 @@
+{
+  "clip_id": 15,
+  "time_range": "150.0s-160.0s",
+  "main_scene": "A Roman soldier stands in front of a large group of soldiers, with a banner in the background.",
+  "detailed_description": "The Roman soldier is wearing a helmet and armor, and is holding a sword. He is standing in front of a large group of soldiers, who are all wearing similar armor and helmets. In the background, there is a banner with the words 'CENTURY 80-100' written on it.",
+  "characters": [
+    {
+      "id": "Roman soldier",
+      "description": "wearing a helmet and armor, holding a sword",
+      "actions": "standing in front of a group of soldiers"
+    }
+  ],
+  "objects": [
+    "banner",
+    "sword",
+    "helmets",
+    "armor"
+  ],
+  "setting": "a Roman battlefield",
+  "on_screen_text": [
+    "CENTURY 80-100"
+  ],
+  "scene_change": false,
+  "clip_summary": "A Roman soldier stands in front of a group of soldiers, with a banner in the background.",
+  "start": 150,
+  "end": 160,
+  "frame_dir": "/home/chandru_hadoop/bds_project/mr_video/data/frames/clip_015",
+  "vlm_latency": 15.820132970809937
+}

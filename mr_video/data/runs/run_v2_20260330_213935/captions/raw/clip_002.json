@@ -1,0 +1,34 @@
+{
+  "clip_id": 2,
+  "time_range": "20.0s-30.0s",
+  "main_scene": "A man is sitting at a table, offering a piece of food to another man.",
+  "detailed_description": "The man sitting at the table is wearing a red tunic and has a white helmet on his head. He is holding a piece of food in his hand and offering it to another man who is standing next to him. The man standing next to him is wearing a brown tunic and has a sword at his side. He is reaching out to take the food from the man at the table. In the background, there are hills and mountains visible.",
+  "characters": [
+    {
+      "id": "man_at_table",
+      "description": "wearing a red tunic and a white helmet",
+      "actions": "offering a piece of food to another man"
+    },
+    {
+      "id": "man_with_sword",
+      "description": "wearing a brown tunic and a sword at his side",
+      "actions": "reaching out to take the food from the man at the table"
+    }
+  ],
+  "objects": [
+    "table",
+    "food",
+    "sword"
+  ],
+  "setting": "a desert or mountainous region",
+  "on_screen_text": [
+    "No text is visible on screen."
+  ],
+  "scene_change": false,
+  "clip_summary": "A man offers a piece of food to another man in a desert or mountainous region.",
+  "start": 20,
+  "end": 30,
+  "depth": 0,
+  "part": 1,
+  "vlm_latency": 18.172409534454346
+}

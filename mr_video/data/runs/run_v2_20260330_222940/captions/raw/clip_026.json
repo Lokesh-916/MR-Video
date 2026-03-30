@@ -1,0 +1,26 @@
+{
+  "clip_id": 26,
+  "time_range": "260.0s-270.0s",
+  "main_scene": "A man is shown in a field, looking down at something.",
+  "detailed_description": "The man is wearing a red shirt and has short, dark hair. He is looking down at something on the ground, and his face is not visible.",
+  "characters": [
+    {
+      "id": "man",
+      "description": "wearing a red shirt, short dark hair",
+      "actions": "looking down at something on the ground"
+    }
+  ],
+  "objects": [
+    "field",
+    "something on the ground"
+  ],
+  "setting": "field",
+  "on_screen_text": [],
+  "scene_change": false,
+  "clip_summary": "A man is shown in a field, looking down at something.",
+  "start": 260,
+  "end": 270,
+  "depth": 0,
+  "part": 1,
+  "vlm_latency": 12.310329675674438
+}

@@ -1,0 +1,36 @@
+{
+  "clip_id": 10,
+  "time_range": "100.0s-110.0s",
+  "main_scene": "Three men are standing in a dark room, their faces illuminated by a single light source.",
+  "detailed_description": "The three men are standing in a dark room, their faces illuminated by a single light source. The man on the left has a short, dark hair and is wearing a black t-shirt. The man in the middle has a short, dark hair and is wearing a black t-shirt. The man on the right has a short, light hair and is wearing a black t-shirt. The men are standing in a dark room, their faces illuminated by a single light source. The man on the left is looking to the right, while the man in the middle is looking straight ahead. The man on the right is looking to the left. The men are standing in a dark room, their faces illuminated by a single light source. The man on the left is looking to the right, while the man in the middle is looking straight ahead. The man on the right is looking to the left.",
+  "characters": [
+    {
+      "id": "man_a",
+      "description": "short, dark hair, black t-shirt",
+      "actions": "looking to the right"
+    },
+    {
+      "id": "man_b",
+      "description": "short, dark hair, black t-shirt",
+      "actions": "looking straight ahead"
+    },
+    {
+      "id": "man_c",
+      "description": "short, light hair, black t-shirt",
+      "actions": "looking to the left"
+    }
+  ],
+  "objects": [
+    "light source",
+    "dark room",
+    "black t-shirts"
+  ],
+  "setting": "dark room",
+  "on_screen_text": [],
+  "scene_change": false,
+  "clip_summary": "Three men are standing in a dark room, their faces illuminated by a single light source.",
+  "start": 100,
+  "end": 110,
+  "frame_dir": "/home/lokesh2_hadoop/bds_project/mr_video/data/frames/clip_010",
+  "vlm_latency": 23.999325275421143
+}

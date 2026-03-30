@@ -1,0 +1,18 @@
+{
+  "q_id": "KIR_03",
+  "q_type": "KIR",
+  "question": "How many men typically make up a 'century' in the organizational hierarchy of the Roman army?",
+  "options": {
+    "A": "10 to 20 men",
+    "B": "40 to 50 men",
+    "C": "80 to 100 men",
+    "D": "500 to 600 men"
+  },
+  "ground_truth": "C",
+  "predicted": "B",
+  "correct": false,
+  "justification": "The video explicitly shows a group of men together, which confirms option B because it matches the description of a century formation.",
+  "confidence": 0.95,
+  "evidence_quality": "strong",
+  "latency_sec": 2.748232364654541
+}

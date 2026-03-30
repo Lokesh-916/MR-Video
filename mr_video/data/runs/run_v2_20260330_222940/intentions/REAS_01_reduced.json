@@ -1,0 +1,72 @@
+{
+  "q_id": "REAS_01",
+  "q_type": "REAS",
+  "question": "Why is Servius able to save a significant portion of his wages compared to other soldiers?",
+  "options": {
+    "A": "He receives double pay for his bravery",
+    "B": "He avoids the common soldier's habit of gambling",
+    "C": "He does not have to pay for his own food",
+    "D": "He steals money from the Germanic tribes"
+  },
+  "answer": "B",
+  "segment_analyses": [
+    {
+      "relevance_score": 0.85,
+      "reasoning": "The segment contains information about a soldier's life, including food and wages, which is relevant to the question.",
+      "candidate_clip_ids": [
+        2,
+        8
+      ],
+      "key_subjects": [
+        "Servius not having to pay for his own food"
+      ],
+      "partial_answer_hint": null,
+      "segment_idx": 0,
+      "clip_ids_in_segment": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        28,
+        29
+      ]
+    }
+  ],
+  "latency_sec": 3.738065719604492,
+  "node": "master",
+  "reduced": {
+    "best_clip_ids": [
+      8
+    ],
+    "global_reasoning": "The top segment's reasoning suggests that Servius not having to pay for his own food is the most relevant factor.",
+    "key_subjects_to_verify": [
+      "Servius",
+      "food"
+    ],
+    "purposeful_query": "What does Servius do with his wages?"
+  }
+}

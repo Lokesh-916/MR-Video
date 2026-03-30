@@ -1,0 +1,18 @@
+{
+  "q_id": "REAS_02",
+  "q_type": "REAS",
+  "question": "Why was it mandatory for Roman soldiers to start a march with their right foot?",
+  "options": {
+    "A": "To ensure they all moved at the exact same speed",
+    "B": "Because the left foot was associated with bad luck (sinister)",
+    "C": "To keep their weapons from clashing against their legs",
+    "D": "It was a way to identify spies from other nations"
+  },
+  "ground_truth": "B",
+  "predicted": "B",
+  "correct": true,
+  "justification": "The video explicitly shows the Roman soldiers start their march with their right foot to maintain order and discipline, which confirms option B because it is associated with bad luck.",
+  "confidence": 0.95,
+  "evidence_quality": "strong",
+  "latency_sec": 2.1024913787841797
+}

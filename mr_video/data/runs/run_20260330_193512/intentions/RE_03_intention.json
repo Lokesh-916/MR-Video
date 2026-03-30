@@ -1,0 +1,61 @@
+{
+  "q_id": "RE_03",
+  "q_type": "RE",
+  "question": "Which Germanic chieftain was responsible for the ambush of three Roman legions six years prior to the events in the video?",
+  "options": {
+    "A": "Vercingetorix",
+    "B": "Attila the Hun",
+    "C": "Arminius",
+    "D": "Spartacus"
+  },
+  "answer": "C",
+  "segment_analyses": [
+    {
+      "relevance_score": 0.85,
+      "reasoning": "The segment contains historical information about Germanic chieftains and battles, which is relevant to the question about the ambush of three Roman legions.",
+      "candidate_clip_ids": [
+        22
+      ],
+      "key_subjects": [
+        "Arminius",
+        "battle scene"
+      ],
+      "partial_answer_hint": "Arminius",
+      "segment_idx": 0,
+      "clip_ids_in_segment": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    }
+  ],
+  "latency_sec": 3.678184986114502,
+  "node": "master"
+}

@@ -1,0 +1,28 @@
+{
+  "clip_id": 9,
+  "time_range": "90.0s-100.0s",
+  "main_scene": "A man with a determined expression is holding a spear and looking at something in the distance.",
+  "detailed_description": "The man is wearing a helmet and has a beard. He is holding a spear in his right hand and is looking at something in the distance. He appears to be preparing for something.",
+  "characters": [
+    {
+      "id": "man",
+      "description": "wearing a helmet and has a beard",
+      "actions": "holding a spear and looking at something in the distance"
+    }
+  ],
+  "objects": [
+    "spear",
+    "helmet"
+  ],
+  "setting": "a battlefield or a training ground",
+  "on_screen_text": [
+    "Prepare for battle",
+    "10:00"
+  ],
+  "scene_change": false,
+  "clip_summary": "A man is preparing for battle, holding a spear and looking at something in the distance.",
+  "start": 90,
+  "end": 100,
+  "frame_dir": "/home/lokesh2_hadoop/bds_project/mr_video/data/frames/clip_009",
+  "vlm_latency": 13.339694499969482
+}

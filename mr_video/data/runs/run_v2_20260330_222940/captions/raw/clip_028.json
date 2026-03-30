@@ -1,0 +1,31 @@
+{
+  "clip_id": 28,
+  "time_range": "280.0s-290.0s",
+  "main_scene": "A group of soldiers in formation, preparing to march",
+  "detailed_description": "The soldiers are wearing white and red uniforms, with some holding spears and others holding flags. They are standing in a formation, with some of them looking at something in the distance.",
+  "characters": [
+    {
+      "id": "soldier_a",
+      "description": "wearing a white and red uniform, holding a spear",
+      "actions": "standing in formation, looking at something in the distance"
+    }
+  ],
+  "objects": [
+    "spear",
+    "flag",
+    "white and red uniform"
+  ],
+  "setting": "a field or field-like environment",
+  "on_screen_text": [
+    "SOLDIER_A",
+    "SOLDIER_B",
+    "SOLDIER_C"
+  ],
+  "scene_change": false,
+  "clip_summary": "A group of soldiers in white and red uniforms prepare to march, holding spears and flags, while looking at something in the distance.",
+  "start": 280,
+  "end": 290,
+  "depth": 0,
+  "part": 1,
+  "vlm_latency": 14.739026069641113
+}

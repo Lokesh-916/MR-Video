@@ -1,0 +1,84 @@
+{
+  "q_id": "TG_01",
+  "q_type": "TG",
+  "question": "At what timestamp does the video explicitly state that the year is 15 CE?",
+  "options": {
+    "A": "00:07",
+    "B": "01:15",
+    "C": "02:30",
+    "D": "04:50"
+  },
+  "answer": "A",
+  "segment_analyses": [
+    {
+      "relevance_score": 0.0,
+      "reasoning": "no relevant information found",
+      "candidate_clip_ids": [],
+      "key_subjects": [],
+      "partial_answer_hint": null,
+      "segment_idx": 0,
+      "clip_ids_in_segment": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        28,
+        29
+      ]
+    }
+  ],
+  "latency_sec": 2.3519060611724854,
+  "node": "worker1",
+  "reduced": {
+    "best_clip_ids": [
+      14
+    ],
+    "global_reasoning": "synthesis explaining which clips are most relevant and why",
+    "key_subjects_to_verify": [
+      "exact weight in kg",
+      "character name on screen"
+    ],
+    "purposeful_query": "Specific visual instruction: e.g. What number appears next to KG on screen?"
+  },
+  "evidence_items": [
+    {
+      "evidence_found": true,
+      "evidence_description": "The video explicitly states the year as 15 CE at 0:00:00.",
+      "on_screen_text": [
+        "15 CE"
+      ],
+      "relevant_visual_details": [
+        "The text is displayed in the top-left corner of the screen."
+      ],
+      "supports_option": "A",
+      "confidence": 1.0,
+      "clip_id": 14
+    }
+  ],
+  "latency_sec_stage3": 7.9370105266571045,
+  "node_stage3": "master"
+}

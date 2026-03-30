@@ -1,0 +1,27 @@
+{
+  "clip_id": 22,
+  "time_range": "220.0s-230.0s",
+  "main_scene": "Arminius is seen in a battle scene, surrounded by his soldiers",
+  "detailed_description": "Arminus is seen in a battle scene, surrounded by his soldiers. He is wearing a helmet and holding a sword. He is surrounded by his soldiers, who are all wearing similar helmets and holding swords. The scene is set in a forest, with trees and trees' shadows in the background. The soldiers are all moving towards something in the distance, and Arminus is leading them. The scene is fast-paced and action-orientated, with lots of movement and action. Arminus is seen to be leading his soldiers, and they are all moving towards something in the distance. The scene is set in a forest, with trees and trees' shadows in the background. The soldiers are all moving towards something in the distance, and Arminus is leading them. The scene is fast-paced and action-orientated, with lots of movement and action.",
+  "characters": [
+    {
+      "id": "Arminus",
+      "description": "wearing a helmet and holding a sword",
+      "actions": "leading his soldiers"
+    }
+  ],
+  "objects": [
+    "swords",
+    "horses",
+    "trees",
+    "shadows"
+  ],
+  "setting": "forest",
+  "on_screen_text": [],
+  "scene_change": false,
+  "clip_summary": "Arminus is seen in a battle scene, surrounded by his soldiers, leading them to something in the distance",
+  "start": 220,
+  "end": 230,
+  "frame_dir": "/home/chandru_hadoop/bds_project/mr_video/data/frames/clip_022",
+  "vlm_latency": 18.621529579162598
+}

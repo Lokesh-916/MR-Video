@@ -1,0 +1,819 @@
+{
+  "character_roster": [
+    {
+      "canonical_name": "Servius Felix",
+      "description": "Roman legionary, protagonist",
+      "labels_used": [
+        "<person_a>",
+        "<person_c>"
+      ]
+    }
+  ],
+  "standardized_clips": [
+    {
+      "clip_id": 0,
+      "time_range": "0.0s-10.0s",
+      "main_scene": "A quote is displayed on a plain background.",
+      "detailed_description": "The quote is written in a simple font and is centered on the screen. There are no other visual elements or actions present in the scene.",
+      "characters": [
+        {
+          "id": "Pindar",
+          "description": "The quote is attributed to Pindar, a Greek poet.",
+          "actions": "None"
+        }
+      ],
+      "objects": [],
+      "setting": "The setting is a plain background with no visible location or environment.",
+      "on_screen_text": [
+        "War is sweet to them that know it not."
+      ],
+      "scene_change": false,
+      "clip_summary": "A quote from Pindar is displayed on a plain background.",
+      "start": 0,
+      "end": 10,
+      "frame_dir": "/home/lokesh2_hadoop/bds_project/mr_video/data/frames/clip_000",
+      "vlm_latency": 14.99726390838623
+    },
+    {
+      "clip_id": 1,
+      "time_range": "10.0s-20.0s",
+      "main_scene": "A man in a red robe stands in front of a white wall, gesturing with his right hand.",
+      "detailed_description": "The man is wearing a red robe with a white belt and has short white hair. He is standing in front of a white wall with his right hand raised, as if he is about to make a point. The background is a plain white wall with no other objects or people visible.",
+      "characters": [
+        {
+          "id": "man",
+          "description": "wearing a red robe with a white belt, short white hair",
+          "actions": "raising his right hand"
+        }
+      ],
+      "objects": [
+        "red robe",
+        "white wall",
+        "white belt"
+      ],
+      "setting": "a plain white wall",
+      "on_screen_text": [
+        "No text is visible on screen."
+      ],
+      "scene_change": false,
+      "clip_summary": "A man in a red robe stands in front of a white wall, gesturing with his right hand.",
+      "start": 10,
+      "end": 20,
+      "frame_dir": "/home/lokesh2_hadoop/bds_project/mr_video/data/frames/clip_001",
+      "vlm_latency": 14.339730501174927
+    },
+    {
+      "clip_id": 2,
+      "time_range": "20.0s-30.0s",
+      "main_scene": "A man is sitting at a table, offering a piece of food to another man.",
+      "detailed_description": "The man sitting at the table is wearing a red tunic and has a white beard. He is holding a piece of food in his hand and offering it to another man who is standing next to him. The man standing next to him is wearing a brown tunic and has a short beard. He is reaching out to take the food from the man at the table. In the background, there are hills and a blue sky.",
+      "characters": [
+        {
+          "id": "man_at_table",
+          "description": "wearing a red tunic, white beard",
+          "actions": "offering a piece of food"
+        },
+        {
+          "id": "man_standing",
+          "description": "wearing a brown tunic, short beard",
+          "actions": "reaching out to take the food"
+        }
+      ],
+      "objects": [
+        "table",
+        "food",
+        "hills",
+        "blue sky"
+      ],
+      "setting": "a desert or mountainous region",
+      "on_screen_text": [
+        "No text is visible on screen."
+      ],
+      "scene_change": false,
+      "clip_summary": "A man offers a piece of food to another man in a desert or mountainous region.",
+      "start": 20,
+      "end": 30,
+      "frame_dir": "/home/lokesh2_hadoop/bds_project/mr_video/data/frames/clip_002",
+      "vlm_latency": 17.11359715461731
+    },
+    {
+      "clip_id": 3,
+      "time_range": "30.0s-40.0s",
+      "main_scene": "A man is holding a pink piggy bank in front of a tree",
+      "detailed_description": "The man has short black hair and is wearing a maroon shirt under a grey vest. He is holding a pink piggy bank in his right hand, with his left hand raised in a gesture of triumph. The background is a sunset with a tree on the left side of the frame.",
+      "characters": [
+        {
+          "id": "man",
+          "description": "short black hair, maroon shirt, grey vest",
+          "actions": "holding a pink piggy bank, raising his left hand"
+        }
+      ],
+      "objects": [
+        "tree",
+        "pink piggy bank"
+      ],
+      "setting": "sunset",
+      "on_screen_text": [
+        "No text is visible on screen."
+      ],
+      "scene_change": false,
+      "clip_summary": "A man is holding a pink piggy bank in front of a tree, celebrating something.",
+      "start": 30,
+      "end": 40,
+      "frame_dir": "/home/lokesh2_hadoop/bds_project/mr_video/data/frames/clip_003",
+      "vlm_latency": 14.026937246322632
+    },
+    {
+      "clip_id": 4,
+      "time_range": "40.0s-50.0s",
+      "main_scene": "A man is standing in front of a tree, looking at something off-screen.",
+      "detailed_description": "The man is wearing a white shirt and has short black hair. He is looking to the right, his eyes squinting slightly. In the background, there is a tree with a large trunk and a few branches. The sky is a light blue color, with a few clouds visible.",
+      "characters": [
+        {
+          "id": "man",
+          "description": "wearing a white shirt, short black hair",
+          "actions": "looking to the right"
+        }
+      ],
+      "objects": [
+        "tree",
+        "tree trunk",
+        "tree branches",
+        "sky",
+        "clouds"
+      ],
+      "setting": "outdoors, possibly a field or a park",
+      "on_screen_text": [
+        "none"
+      ],
+      "scene_change": false,
+      "clip_summary": "A man is standing in front of a tree, looking at something off-screen.",
+      "start": 40,
+      "end": 50,
+      "frame_dir": "/home/lokesh2_hadoop/bds_project/mr_video/data/frames/clip_004",
+      "vlm_latency": 14.120677709579468
+    },
+    {
+      "clip_id": 5,
+      "time_range": "50.0s-60.0s",
+      "main_scene": "A man with a determined expression is standing in front of a barren tree, holding a sword.",
+      "detailed_description": "The man has short, dark hair and a rugged, weathered face. He is wearing a white tunic and a red sash around his neck. He is holding a sword in his right hand, with his left hand on the hilt. He is standing in front of a barren tree, with its branches reaching towards the sky. The background is a vast, open landscape with rolling hills and a clear sky.",
+      "characters": [
+        {
+          "id": "man",
+          "description": "short, dark hair, weathered face, white tunic, red sash",
+          "actions": "holding a sword, standing in front of a tree"
+        }
+      ],
+      "objects": [
+        "tree",
+        "sword",
+        "hills"
+      ],
+      "setting": "vast, open landscape with rolling hills",
+      "on_screen_text": [
+        "none"
+      ],
+      "scene_change": false,
+      "clip_summary": "A man stands in front of a tree, holding a sword, in a vast, open landscape.",
+      "start": 50,
+      "end": 60,
+      "frame_dir": "/home/lokesh2_hadoop/bds_project/mr_video/data/frames/clip_005",
+      "vlm_latency": 15.793513298034668
+    },
+    {
+      "clip_id": 6,
+      "time_range": "60.0s-70.0s",
+      "main_scene": "A man is standing in front of a whiteboard, gesturing with his hands as he explains something.",
+      "detailed_description": "The man is wearing a blue shirt and has a few strands of hair on his head. He is standing in front of a whiteboard with a few notes on it. He is gesturing with his hands as he explains something to someone off-screen. The background is a plain white wall.",
+      "characters": [
+        {
+          "id": "man",
+          "description": "wearing a blue shirt, has a few strands of hair on his head",
+          "actions": "gesturing with his hands as he explains something"
+        }
+      ],
+      "objects": [
+        "whiteboard",
+        "notes",
+        "man",
+        "wall"
+      ],
+      "setting": "a plain white wall",
+      "on_screen_text": [
+        "30,000",
+        "ACES"
+      ],
+      "scene_change": false,
+      "clip_summary": "A man is explaining something to someone off-screen, gesturing with his hands as he talks.",
+      "start": 60,
+      "end": 70,
+      "frame_dir": "/home/lokesh2_hadoop/bds_project/mr_video/data/frames/clip_006",
+      "vlm_latency": 16.90957999229431
+    },
+    {
+      "clip_id": 7,
+      "time_range": "70.0s-80.0s",
+      "main_scene": "A man is holding a sword and shield, preparing to fight.",
+      "detailed_description": "The man is wearing a helmet and armor, and is holding a sword and shield. He is standing in a field, with a few trees in the background. He is preparing to fight, and is holding his sword and shield at the ready.",
+      "characters": [
+        {
+          "id": "Man",
+          "description": "Wearing a helmet and armor, holding a sword and shield.",
+          "actions": "Preparing to fight"
+        }
+      ],
+      "objects": [
+        "Sword",
+        "Shield",
+        "Trees"
+      ],
+      "setting": "A field with a few trees in the background.",
+      "on_screen_text": [
+        "IL",
+        "SCUTUM",
+        "GLADIUS"
+      ],
+      "scene_change": false,
+      "clip_summary": "A man is preparing to fight, holding a sword and shield.",
+      "start": 70,
+      "end": 80,
+      "frame_dir": "/home/lokesh2_hadoop/bds_project/mr_video/data/frames/clip_007",
+      "vlm_latency": 13.633017778396606
+    },
+    {
+      "clip_id": 8,
+      "time_range": "80.0s-90.0s",
+      "main_scene": "Sarcina is holding a wooden box with a white arrow pointing down",
+      "detailed_description": "Sarcina is holding a wooden box with a white arrow pointing down. He is wearing a red tunic and a white belt. He is holding the box with both hands and looking down at it.",
+      "characters": [
+        {
+          "id": "Sarcina",
+          "description": "wearing a red tunic and a white belt",
+          "actions": "holding a wooden box with a white arrow pointing down"
+        }
+      ],
+      "objects": [
+        "wooden box",
+        "white arrow",
+        "red tunic",
+        "white belt"
+      ],
+      "setting": "Sarcina is standing in a room with a stone wall",
+      "on_screen_text": [],
+      "scene_change": false,
+      "clip_summary": "Sarcina is holding a wooden box with a white arrow pointing down",
+      "start": 80,
+      "end": 90,
+      "frame_dir": "/home/lokesh2_hadoop/bds_project/mr_video/data/frames/clip_008",
+      "vlm_latency": 15.549206495285034
+    },
+    {
+      "clip_id": 9,
+      "time_range": "90.0s-100.0s",
+      "main_scene": "A man with a determined expression is holding a spear and looking at something in the distance.",
+      "detailed_description": "The man is wearing a helmet and has a beard. He is holding a spear in his right hand and is looking at something in the distance. He appears to be preparing for battle.",
+      "characters": [
+        {
+          "id": "man",
+          "description": "wearing a helmet and has a beard",
+          "actions": "holding a spear and looking at something in the distance"
+        }
+      ],
+      "objects": [
+        "spear",
+        "helmet",
+        "beard"
+      ],
+      "setting": "a battlefield",
+      "on_screen_text": [
+        "Prepare for battle",
+        "10:00",
+        "March 15th"
+      ],
+      "scene_change": false,
+      "clip_summary": "A man is preparing for battle, holding a spear and looking at something in the distance.",
+      "start": 90,
+      "end": 100,
+      "frame_dir": "/home/lokesh2_hadoop/bds_project/mr_video/data/frames/clip_009",
+      "vlm_latency": 13.667126178741455
+    },
+    {
+      "clip_id": 10,
+      "time_range": "100.0s-110.0s",
+      "main_scene": "Three men are standing in a dark room, their faces illuminated by a dimly lit light source.",
+      "detailed_description": "The three men are standing in a dark room, their faces illuminated by a dimly lit light source. The man on the left has a serious expression, while the man in the middle has a neutral expression. The man on the right has a slightly more relaxed expression. The men are all wearing dark clothing, and their faces are shadowed by the dimly lit light source. The room is dark and dimly lit, with no visible furniture or objects. The men are standing in a line, with the man on the left slightly in front of the others.",
+      "characters": [
+        {
+          "id": "<person_a>",
+          "description": "The man on the left has a serious expression, with a slight frown on his face. He has short, dark hair and is wearing a dark, long-sleeved shirt.",
+          "actions": "He is standing still, with his arms at his sides."
+        },
+        {
+          "id": "<person_b>",
+          "description": "The man in the middle has a neutral expression, with a slight hint of a smile. He has short, dark hair and is wearing a dark, long-sleeved shirt.",
+          "actions": "He is standing still, with his arms at his sides."
+        },
+        {
+          "id": "<person_c>",
+          "description": "The man on the right has a slightly more relaxed expression, with a slight smile. He has short, dark hair and is wearing a dark, long-sle",
+          "actions": "He is standing still, with his arms at his sides."
+        }
+      ],
+      "objects": [],
+      "setting": "The scene is set in a dark, dimly lit room. There are no visible objects or furniture. The only thing in the room is the three men standing in a line.",
+      "on_screen_text": [],
+      "scene_change": false,
+      "clip_summary": "Three men are standing in a dark room, their faces illuminated by a dimly lit light source.",
+      "start": 100,
+      "end": 110,
+      "frame_dir": "/home/lokesh2_hadoop/bds_project/mr_video/data/frames/clip_010",
+      "vlm_latency": 26.54824995994568
+    },
+    {
+      "clip_id": 11,
+      "time_range": "110.0s-120.0s",
+      "main_scene": "Three Roman soldiers are standing in a room, looking at something on a table.",
+      "detailed_description": "The three Roman soldiers are standing in a room, looking at something on a table. The soldiers are wearing their Roman armor and have their hands on their weapons. One of the soldiers is wearing an eye patch.",
+      "characters": [
+        {
+          "id": "Person A",
+          "description": "Wearing Roman armor, eye patch",
+          "actions": "Looking at something on a table"
+        }
+      ],
+      "objects": [
+        "Table",
+        "Something on the table"
+      ],
+      "setting": "A room",
+      "on_screen_text": [
+        "Something on the table"
+      ],
+      "scene_change": false,
+      "clip_summary": "Three Roman soldiers are standing in a room, looking at something on a table.",
+      "start": 110,
+      "end": 120,
+      "frame_dir": "/home/lokesh2_hadoop/bds_project/mr_video/data/frames/clip_011",
+      "vlm_latency": 13.004135608673096
+    },
+    {
+      "clip_id": 12,
+      "start": 120,
+      "end": 130,
+      "clip_summary": "[Clip 12: captioning failed]",
+      "on_screen_text": [],
+      "characters": [],
+      "error": "Cannot parse JSON from model output:\n{ \"clip_id\": 12, \"time_range\": \"120.0s-130.0s\", \"main_scene\": \"A group of people are gathered around a table, discussing something\", \"detailed_description\": \"The group is led by a man with a long, white, and\u00a0\u2026\", \"characters\": [ { \"id\": \"Man1\", \"description\": \"A man with a long, white, and\u00a0\u2026\", \"actions\": \"He is standing\u00a0\u2026\", \"id\": \"Man2\", \"description\": \"A man with a\u00a0\u2026\", \"actions\": \"He is\u00a0\u2026\", \"id\": \"Man3\", \"description\": \"A man with a\u00a0\u2026\", \"actions\": \"He is\u00a0\u2026\", \"id\": \"Man4\",\u00a0\u2026\", \"\u2026\", \"\u2026\", \"\u2026\", \"\u2026\","
+    },
+    {
+      "clip_id": 13,
+      "time_range": "130.0s-140.0s",
+      "main_scene": "A person is standing in a vast, empty, and desolate landscape with no visible features or objects",
+      "detailed_description": "The person is standing alone in the middle of a vast, empty, and desolate landscape with no visible features or objects. The person is not doing anything. The landscape is empty and desolate with no visible features or objects. The person is standing alone in the middle of the landscape. The person is not doing anything. The landscape is empty and desolate with no visible features or objects.",
+      "characters": [
+        {
+          "id": "<person_a>",
+          "description": "The person is wearing a black and white outfit. The person is not doing anything.",
+          "actions": "The person is standing alone in the middle of the landscape. The person is not doing anything."
+        }
+      ],
+      "objects": [],
+      "setting": "The setting is a vast, empty, and desolate landscape with no visible features or objects.",
+      "on_screen_text": [],
+      "scene_change": false,
+      "clip_summary": "A person is standing in a vast, empty, and desolate landscape with no visible features or objects.",
+      "start": 130,
+      "end": 140,
+      "frame_dir": "/home/lokesh2_hadoop/bds_project/mr_video/data/frames/clip_013",
+      "vlm_latency": 21.94267463684082
+    },
+    {
+      "clip_id": 14,
+      "start": 140,
+      "end": 150,
+      "clip_summary": "[Clip 14: captioning failed]",
+      "on_screen_text": [],
+      "characters": [],
+      "error": "Cannot parse JSON from model output:\n{ \"clip_id\": 14, \"time_range\": \"140.0s-150.0s\", \"main_scene\": \"A group of men in military uniforms are seen in a training\n \u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013\u00a0\u00a0\u2013"
+    },
+    {
+      "clip_id": 15,
+      "time_range": "150.0s-160.0s",
+      "main_scene": "A Roman soldier stands in front of a large group of soldiers, with a banner in the background.",
+      "detailed_description": "The Roman soldier is wearing a helmet and armor, holding a sword and shield. He is standing in front of a large group of soldiers, all of whom are wearing similar armor and holding swords and shields. In the background, there is a banner with the words 'CENTURY 80-100' written on it.",
+      "characters": [
+        {
+          "id": "Roman soldier",
+          "description": "wearing a helmet and armor, holding a sword and shield",
+          "actions": "standing in front of a group of soldiers"
+        }
+      ],
+      "objects": [
+        "swords",
+        "shields",
+        "banner"
+      ],
+      "setting": "a Roman battlefield",
+      "on_screen_text": [
+        "CENTURY 80-100"
+      ],
+      "scene_change": false,
+      "clip_summary": "A Roman soldier stands in front of a large group of soldiers, with a banner in the background.",
+      "start": 150,
+      "end": 160,
+      "frame_dir": "/home/chandru_hadoop/bds_project/mr_video/data/frames/clip_015",
+      "vlm_latency": 16.962047338485718
+    },
+    {
+      "clip_id": 16,
+      "time_range": "160.0s-170.0s",
+      "main_scene": "A group of soldiers standing in a field, preparing for battle.",
+      "detailed_description": "The soldiers are wearing red and gold armor, with swords and shields at the ready. They are standing in a field, with a few trees in the background. One soldier is giving a speech, while others are preparing their equipment.",
+      "characters": [
+        {
+          "id": "Soldier 1",
+          "description": "Wearing red and gold armor, with a sword and shield.",
+          "actions": "Giving a speech to the other soldiers."
+        }
+      ],
+      "objects": [
+        "Swords",
+        "Shields",
+        "Horses",
+        "Trees"
+      ],
+      "setting": "A field with a few trees in the background.",
+      "on_screen_text": [
+        "Prepare for battle!",
+        "Charge!"
+      ],
+      "scene_change": false,
+      "clip_summary": "A group of soldiers prepare for battle, led by a leader giving a speech.",
+      "start": 160,
+      "end": 170,
+      "frame_dir": "/home/chandru_hadoop/bds_project/mr_video/data/frames/clip_016",
+      "vlm_latency": 12.371004343032837
+    },
+    {
+      "clip_id": 17,
+      "time_range": "170.0s-180.0s",
+      "main_scene": "A person is walking through a field.",
+      "detailed_description": "The person is wearing a brown tunic and sandals, and is carrying a staff. They are walking through a field of tall grass, with a few trees in the background. The person is walking towards the right side of the screen.",
+      "characters": [
+        {
+          "id": "Person",
+          "description": "Brown tunic and sandals, carrying a staff",
+          "actions": "Walking through the field"
+        }
+      ],
+      "objects": [
+        "Staff",
+        "Tunic",
+        "Sandals",
+        "Field",
+        "Trees"
+      ],
+      "setting": "A field with tall grass and a few trees in the background",
+      "on_screen_text": [
+        "No text is visible on screen"
+      ],
+      "scene_change": false,
+      "clip_summary": "A person is walking through a field, carrying a staff and wearing a brown tunic and sandals.",
+      "start": 170,
+      "end": 180,
+      "frame_dir": "/home/chandru_hadoop/bds_project/mr_video/data/frames/clip_017",
+      "vlm_latency": 12.215883493423462
+    },
+    {
+      "clip_id": 18,
+      "time_range": "180.0s-190.0s",
+      "main_scene": "Protesters holding signs with the phrase 'BETTER PAY' on them.",
+      "detailed_description": "A group of people are holding signs with the phrase 'BETTER PAY' on them. They are standing in a line, holding their signs up in the air. The background is a solid red color.",
+      "characters": [
+        {
+          "id": "Protesters",
+          "description": "They are wearing casual clothing and holding signs.",
+          "actions": "They are holding their signs up in the air."
+        }
+      ],
+      "objects": [
+        "Signs",
+        "Protesters"
+      ],
+      "setting": "The setting is outdoors, with a solid red background.",
+      "on_screen_text": [
+        "BETTER PAY"
+      ],
+      "scene_change": false,
+      "clip_summary": "A group of people are holding signs with the phrase 'BETTER PAY' on them.",
+      "start": 180,
+      "end": 190,
+      "frame_dir": "/home/chandru_hadoop/bds_project/mr_video/data/frames/clip_018",
+      "vlm_latency": 12.107513189315796
+    },
+    {
+      "clip_id": 19,
+      "time_range": "190.0s-200.0s",
+      "main_scene": "A group of soldiers in a forest, preparing for battle.",
+      "detailed_description": "The soldiers are standing in a line, with their shields and spears at the ready. They are all wearing the same armor and have their faces set in determination. One of the soldiers is holding a flag with a symbol on it.",
+      "characters": [
+        {
+          "id": "soldier_1",
+          "description": "wearing a helmet and carrying a spear",
+          "actions": "standing in line, looking ahead"
+        }
+      ],
+      "objects": [
+        "shields",
+        "spears",
+        "flag"
+      ],
+      "setting": "a forest",
+      "on_screen_text": [
+        "B",
+        "C",
+        "D"
+      ],
+      "scene_change": false,
+      "clip_summary": "A group of soldiers in a forest, preparing for battle.",
+      "start": 190,
+      "end": 200,
+      "frame_dir": "/home/chandru_hadoop/bds_project/mr_video/data/frames/clip_019",
+      "vlm_latency": 11.720763683319092
+    },
+    {
+      "clip_id": 20,
+      "time_range": "200.0s-210.0s",
+      "main_scene": "A group of people are working on a large, flat, wooden platform over a body of water.",
+      "detailed_description": "The group is comprised of men and women, all dressed in ancient-style clothing, including tunics and sandals. They are using long, flat, wooden tools to move large, flat, wooden blocks into place on the platform. The platform appears to be some sort of bridge or bridge-like structure, and the blocks are being placed on top of it. The people are working together, using their tools to lift and move the blocks into place. The background of the scene is a body of water, which appears to be a river or a lake. The water is calm and peaceful, and it provides a nice contrast to the activity on the platform. Overall, the scene is one of hard work and determination, as the people work together to build something new and important.",
+      "characters": [
+        {
+          "id": "person_a",
+          "description": "A man in his 30s, with a short, dark beard and a tunic made of a dark, rough-looking material. He is wearing a pair of sandals and has a long, flat, wooden tool in his hand.",
+          "actions": "He is using his tool to lift and move a large, flat, wooden block into place on the platform."
+        }
+      ],
+      "objects": [
+        "large, flat, wooden blocks",
+        "long, flat, wooden tools",
+        "tunics",
+        "sandsals",
+        "platform",
+        "body of water"
+      ],
+      "setting": "The scene is set in a natural, outdoor environment, with a body of water in the background. The platform is made of wood and is being built over the water. The environment is peaceful and calm, with no signs of any other people or animals in the area.",
+      "on_screen_text": [
+        "No on-screen text is visible."
+      ],
+      "scene_change": false,
+      "clip_summary": "A group of people are working together to build a bridge-like structure over a body of water.",
+      "start": 200,
+      "end": 210,
+      "frame_dir": "/home/chandru_hadoop/bds_project/mr_video/data/frames/clip_020",
+      "vlm_latency": 21.268142461776733
+    },
+    {
+      "clip_id": 21,
+      "time_range": "210.0s-220.0s",
+      "main_scene": "A group of soldiers in formation, preparing to march",
+      "detailed_description": "The soldiers are standing in a line, each holding a spear and wearing a helmet. They are all looking in the same direction, ready to march. The background is a green field with trees in the distance.",
+      "characters": [
+        {
+          "id": "soldier_1",
+          "description": "wearing a helmet and holding a spear",
+          "actions": "standing in formation, looking in the same direction"
+        }
+      ],
+      "objects": [
+        "spear",
+        "helmet",
+        "field",
+        "trees"
+      ],
+      "setting": "a green field with trees in the distance",
+      "on_screen_text": [
+        "MARCH",
+        "10:00"
+      ],
+      "scene_change": false,
+      "clip_summary": "A group of soldiers in formation, preparing to march",
+      "start": 210,
+      "end": 220,
+      "frame_dir": "/home/chandru_hadoop/bds_project/mr_video/data/frames/clip_021",
+      "vlm_latency": 11.915959358215332
+    },
+    {
+      "clip_id": 22,
+      "start": 220,
+      "end": 230,
+      "clip_summary": "[Clip 22: captioning failed]",
+      "on_screen_text": [],
+      "characters": [],
+      "error": "Cannot parse JSON from model output:\n{ \"clip_id\": 22, \"time_range\": \"220.0s-230.0s\", \"main_scene\": \"Arminius is seen leading his\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n \u00a0...\n"
+    },
+    {
+      "clip_id": 23,
+      "time_range": "230.0s-240.0s",
+      "main_scene": "A group of men in dark clothing, armed with swords and shields, march through a forested area.",
+      "detailed_description": "The men are dressed in dark, long-sleeved shirts and pants, with some wearing helmets. They carry swords and shields, and some have their weapons at the ready. They march through a forested area, with trees and trees' shadows visible in the background. The men seem to be moving towards something or someone, but it's not clear what.",
+      "characters": [
+        {
+          "id": "<person_a>",
+          "description": "dressed in dark, long-sleeved shirt and pants, with a helmet",
+          "actions": "marches through the forested area"
+        }
+      ],
+      "objects": [
+        "swords",
+        "shields",
+        "trees",
+        "trees' shadows"
+      ],
+      "setting": "forest",
+      "on_screen_text": [],
+      "scene_change": false,
+      "clip_summary": "A group of men, armed with swords and shields, march through a forested area.",
+      "start": 230,
+      "end": 240,
+      "frame_dir": "/home/chandru_hadoop/bds_project/mr_video/data/frames/clip_023",
+      "vlm_latency": 13.771198272705078
+    },
+    {
+      "clip_id": 24,
+      "time_range": "240.0s-250.0s",
+      "main_scene": "A man with a bandage on his head is looking at something with a concerned expression.",
+      "detailed_description": "The man is wearing a white bandage on his head, and he is looking at something with a concerned expression. He is standing in a field with trees in the background. There is no one else in the scene.",
+      "characters": [
+        {
+          "id": "man",
+          "description": "wearing a white bandage on his head, brown hair, brown eyes",
+          "actions": "looking at something with a concerned expression"
+        }
+      ],
+      "objects": [
+        "bandage",
+        "trees"
+      ],
+      "setting": "a field with trees in the background",
+      "on_screen_text": [
+        "?"
+      ],
+      "scene_change": false,
+      "clip_summary": "A man with a bandage on his head is looking at something with a concerned expression.",
+      "start": 240,
+      "end": 250,
+      "frame_dir": "/home/chandru_hadoop/bds_project/mr_video/data/frames/clip_024",
+      "vlm_latency": 12.38499665260315
+    },
+    {
+      "clip_id": 25,
+      "time_range": "250.0s-260.0s",
+      "main_scene": "A group of people are running away from a group of others who are chasing them with swords.",
+      "detailed_description": "A group of people are running away from a group of others who are chasing them with swords. The group running is running through a field, and the group chasing is running through a field behind them. The group running is trying to escape from the group chasing. The group chasing is trying to catch the group running. The group running is running faster than the group chasing. The group running is running through the field. The group chasing is running through the field behind the group running. The group running is trying to escape from the group chasing. The group chasing is trying to catch the group running.",
+      "characters": [
+        {
+          "id": "person_a",
+          "description": "a man with a sword",
+          "actions": "running"
+        }
+      ],
+      "objects": [
+        "swords",
+        "fields",
+        "people"
+      ],
+      "setting": "a field",
+      "on_screen_text": [],
+      "scene_change": false,
+      "clip_summary": "A group of people are running away from a group of others who are chasing them with swords.",
+      "start": 250,
+      "end": 260,
+      "frame_dir": "/home/chandru_hadoop/bds_project/mr_video/data/frames/clip_025",
+      "vlm_latency": 14.653699398040771
+    },
+    {
+      "clip_id": 26,
+      "time_range": "260.0s-270.0s",
+      "main_scene": "A man is seen running through a field, pursued by a group of people",
+      "detailed_description": "The man is running through a field, looking over his shoulder as he is being pursued by a group of people. The man is running through a field, looking over his shoulder as he is being pursued by a group of people. The man is running through a field, looking over his\u00a0...",
+      "characters": [
+        {
+          "id": "man",
+          "description": "wearing a red\u00a0...",
+          "actions": "running through a field, looking\u00a0..."
+        }
+      ],
+      "objects": [
+        "man",
+        "field",
+        "group of people"
+      ],
+      "setting": "a field",
+      "on_screen_text": [
+        "RUN",
+        "RUN",
+        "RUN"
+      ],
+      "scene_change": false,
+      "clip_summary": "A man is running through a field, being pursued by a group of people",
+      "start": 260,
+      "end": 270,
+      "frame_dir": "/home/chandru_hadoop/bds_project/mr_video/data/frames/clip_026",
+      "vlm_latency": 18.669842004776
+    },
+    {
+      "clip_id": 27,
+      "time_range": "270.0s-280.0s",
+      "main_scene": "A man is standing in a field, looking at something in the distance.",
+      "detailed_description": "The man is wearing a red shirt and has short, dark hair. He is standing in a field with a few trees in the background. He is looking at something in the distance, but it is not clear what it is. There is a woman in the distance, but she is too far away to see her face or what she is doing.",
+      "characters": [
+        {
+          "id": "man",
+          "description": "wearing a red shirt, short dark hair",
+          "actions": "looking at something in the distance"
+        }
+      ],
+      "objects": [
+        "man",
+        "woman",
+        "field",
+        "trees"
+      ],
+      "setting": "a field with a few trees in the background",
+      "on_screen_text": [],
+      "scene_change": false,
+      "clip_summary": "A man is standing in a field, looking at something in the distance.",
+      "start": 270,
+      "end": 280,
+      "frame_dir": "/home/chandru_hadoop/bds_project/mr_video/data/frames/clip_027",
+      "vlm_latency": 13.126326560974121
+    },
+    {
+      "clip_id": 28,
+      "time_range": "280.0s-290.0s",
+      "main_scene": "A group of soldiers in a formation, with one soldier in the front",
+      "detailed_description": "The soldiers are standing in a formation, with one soldier in the front. The soldiers are wearing white and red uniforms, with white helmets and red scarves. The soldier in the front is holding a sword and has a serious expression. The background is a green field with trees and a blue sky.",
+      "characters": [
+        {
+          "id": "soldier_1",
+          "description": "wearing a white and red uniform, white helmet, and red scarf",
+          "actions": "standing in the front of the formation, holding a sword"
+        }
+      ],
+      "objects": [
+        "swords",
+        "horses",
+        "trees",
+        "field"
+      ],
+      "setting": "a green field with trees and a blue sky",
+      "on_screen_text": [
+        "SOLDERS",
+        "MARCH",
+        "SING",
+        "CUT"
+      ],
+      "scene_change": false,
+      "clip_summary": "A group of soldiers in a formation, with one soldier in the front, are standing in a green field with trees and a blue sky.",
+      "start": 280,
+      "end": 290,
+      "frame_dir": "/home/chandru_hadoop/bds_project/mr_video/data/frames/clip_028",
+      "vlm_latency": 14.436859607696533
+    },
+    {
+      "clip_id": 29,
+      "time_range": "290.0s-299.7s",
+      "main_scene": "A man is standing in a room, looking at a book",
+      "detailed_description": "The man is standing in a room with a bookshelf in the background. He is holding a book and looking at it. The room is dimly lit, and there is a table in the corner. The man is wearing a suit and has a bookend on his desk. He is looking at the book, and it appears to be a book about...",
+      "characters": [
+        {
+          "id": "man",
+          "description": "wearing a suit, holding a book",
+          "actions": "looking at the book"
+        }
+      ],
+      "objects": [
+        "book",
+        "bookshelf",
+        "table",
+        "bookend",
+        "book"
+      ],
+      "setting": "a room",
+      "on_screen_text": [
+        "The Book",
+        "Page 1",
+        "Page 2",
+        "Page 3"
+      ],
+      "scene_change": false,
+      "clip_summary": "A man is standing in a room, looking at a book",
+      "start": 290,
+      "end": 299.722993,
+      "frame_dir": "/home/chandru_hadoop/bds_project/mr_video/data/frames/clip_029",
+      "vlm_latency": 95.63092160224915
+    }
+  ],
+  "total_unique_characters": 3
+}

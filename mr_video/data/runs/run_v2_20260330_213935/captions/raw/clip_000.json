@@ -1,0 +1,25 @@
+{
+  "clip_id": 0,
+  "time_range": "0.0s-10.0s",
+  "main_scene": "A quote is displayed on a plain background.",
+  "detailed_description": "The quote reads, 'War is sweet to them that know it not.' It is written in a simple, thin font and is centered on the screen. The background is a solid, light gray color.",
+  "characters": [
+    {
+      "id": "Pindar",
+      "description": "The quote is attributed to Pindar, a Greek poet.",
+      "actions": "None"
+    }
+  ],
+  "objects": [],
+  "setting": "The setting is a plain, light gray background.",
+  "on_screen_text": [
+    "War is sweet to them that know it not."
+  ],
+  "scene_change": false,
+  "clip_summary": "A quote from Pindar is displayed on a plain background.",
+  "start": 0,
+  "end": 10,
+  "depth": 0,
+  "part": 1,
+  "vlm_latency": 16.148621797561646
+}

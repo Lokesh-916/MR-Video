@@ -1,0 +1,31 @@
+{
+  "clip_id": 21,
+  "time_range": "210.0s-220.0s",
+  "main_scene": "A group of soldiers in formation, preparing to march",
+  "detailed_description": "The soldiers are wearing armor and holding spears, with one soldier in the front row looking directly at the camera",
+  "characters": [
+    {
+      "id": "soldier_1",
+      "description": "wearing a helmet and holding a spear",
+      "actions": "standing in formation, looking directly at the camera"
+    }
+  ],
+  "objects": [
+    "spear",
+    "helmet",
+    "shield"
+  ],
+  "setting": "a battlefield or training ground",
+  "on_screen_text": [
+    "Prepare to march",
+    "10:00 AM",
+    "B-Company"
+  ],
+  "scene_change": false,
+  "clip_summary": "A group of soldiers in formation, preparing to march, led by a soldier in the front row",
+  "start": 210,
+  "end": 220,
+  "depth": 0,
+  "part": 1,
+  "vlm_latency": 11.640857458114624
+}

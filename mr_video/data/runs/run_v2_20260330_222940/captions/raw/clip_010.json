@@ -1,0 +1,29 @@
+{
+  "clip_id": 10,
+  "time_range": "100.0s-110.0s",
+  "main_scene": "Three individuals are standing in a dimly lit room, their faces obscured by shadows.",
+  "detailed_description": "The three individuals are standing in a dimly lit room, their faces obscured by shadows. They appear to be discussing something, but their faces are not visible.",
+  "characters": [
+    {
+      "id": "Person A",
+      "description": "A man with short, dark hair and a dark suit",
+      "actions": "He is standing with his arms crossed, looking at the other two people"
+    }
+  ],
+  "objects": [
+    "A table",
+    "A chair",
+    "A book"
+  ],
+  "setting": "A dimly lit room",
+  "on_screen_text": [
+    "No text is visible on screen"
+  ],
+  "scene_change": false,
+  "clip_summary": "Three individuals are standing in a dimly lit room, discussing something, but their faces are not visible.",
+  "start": 100,
+  "end": 110,
+  "depth": 0,
+  "part": 1,
+  "vlm_latency": 14.839534997940063
+}

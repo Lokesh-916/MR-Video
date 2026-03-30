@@ -1,0 +1,18 @@
+{
+  "q_id": "TG_01",
+  "q_type": "TG",
+  "question": "At what timestamp does the video explicitly state that the year is 15 CE?",
+  "options": {
+    "A": "00:07",
+    "B": "01:15",
+    "C": "02:30",
+    "D": "04:50"
+  },
+  "ground_truth": "A",
+  "predicted": "A",
+  "correct": true,
+  "justification": "The video explicitly shows the year as 15 CE at 0:00:00 which confirms option A because it is the only timestamp that matches the evidence.",
+  "confidence": 1.0,
+  "evidence_quality": "strong",
+  "latency_sec": 2.9571704864501953
+}

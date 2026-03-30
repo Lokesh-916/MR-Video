@@ -1,0 +1,33 @@
+{
+  "clip_id": 10,
+  "time_range": "100.0s-110.0s",
+  "main_scene": "Three men are standing in a dark room, their faces illuminated by a single light source.",
+  "detailed_description": "The three men are standing in a dark room, their faces illuminated by a single light source. The man on the left has a serious expression, while the man in the middle has a neutral expression. The man on the right has a slightly smug expression. The men are all wearing dark clothing, and their faces are the only thing that is visible. The room is dark and empty, with no other objects or people in sight.",
+  "characters": [
+    {
+      "id": "<person_a>",
+      "description": "The man on the left has a serious expression. He has short, dark hair and a dark beard. He is wearing a dark suit and a white shirt.",
+      "actions": "He is standing still, looking directly at the camera."
+    },
+    {
+      "id": "<person_b>",
+      "description": "The man in the middle has a neutral expression. He has short, dark hair and a dark beard. He is wearing a dark suit and a white shirt.",
+      "actions": "He is standing still, looking directly at the camera."
+    },
+    {
+      "id": "<person_c>",
+      "description": "The man on the right has a slightly smug expression. He has short, dark hair and a dark beard. He is wearing a dark suit and a white shirt.",
+      "actions": "He is standing still, looking directly at the camera."
+    }
+  ],
+  "objects": [],
+  "setting": "The scene is set in a dark, empty room. The walls are made of dark, rough-looked material, and there are no other objects or people in sight.",
+  "on_screen_text": [],
+  "scene_change": false,
+  "clip_summary": "Three men are standing in a dark room, their faces illuminated by a single light source.",
+  "start": 100,
+  "end": 110,
+  "depth": 0,
+  "part": 1,
+  "vlm_latency": 25.808006763458252
+}

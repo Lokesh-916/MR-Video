@@ -1,0 +1,33 @@
+{
+  "clip_id": 25,
+  "time_range": "250.0s-260.0s",
+  "main_scene": "A group of people are running through a field, some of them are carrying weapons and others are running away from them.",
+  "detailed_description": "The scene shows a group of people running through a field, some of them are carrying weapons and others are running away from them. The people are running in different directions, some of them are running towards the camera and others are running away from it. Some of the people are carrying weapons, such as swords and spears, and others are running away from them. The scene is set in a field, with trees and hills in the background.",
+  "characters": [
+    {
+      "id": "<person_a>",
+      "description": "wearing a red and white uniform, carrying a sword",
+      "actions": "running through the field, running away from others"
+    }
+  ],
+  "objects": [
+    "swords",
+    "spear",
+    "field",
+    "trees",
+    "hills"
+  ],
+  "setting": "a field with trees and hills in the background",
+  "on_screen_text": [
+    "RUN",
+    "SING",
+    "FREEDOM",
+    "MARCH"
+  ],
+  "scene_change": false,
+  "clip_summary": "A group of people are running through a field, some of them are carrying weapons and others are running away from them.",
+  "start": 250,
+  "end": 260,
+  "frame_dir": "/home/chandru_hadoop/bds_project/mr_video/data/frames/clip_025",
+  "vlm_latency": 15.665799379348755
+}

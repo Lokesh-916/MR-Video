@@ -1,0 +1,29 @@
+{
+  "clip_id": 3,
+  "time_range": "30.0s-40.0s",
+  "main_scene": "A man is holding a pink piggy bank in front of a tree",
+  "detailed_description": "The man is holding a pink piggy bank in front of a tree, with the sun setting in the background.",
+  "characters": [
+    {
+      "id": "man",
+      "description": "The man is wearing a red shirt and has short black hair.",
+      "actions": "He is holding a pink piggy bank in front of a tree."
+    }
+  ],
+  "objects": [
+    "tree",
+    "pink piggy bank",
+    "sun"
+  ],
+  "setting": "The scene is set in a park or a similar outdoor location.",
+  "on_screen_text": [
+    "No text is visible on screen."
+  ],
+  "scene_change": false,
+  "clip_summary": "A man is holding a pink piggy bank in front of a tree, with the sun setting in the background.",
+  "start": 30,
+  "end": 40,
+  "depth": 0,
+  "part": 1,
+  "vlm_latency": 13.554836750030518
+}

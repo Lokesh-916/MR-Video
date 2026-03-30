@@ -1,0 +1,272 @@
+[
+  {
+    "q_id": "RE_01",
+    "q_type": "RE",
+    "question": "What is the name of the protagonist, a Roman legionary who enlisted at the age of 18?",
+    "options": {
+      "A": "Marcus Aurelius",
+      "B": "Servius Felix",
+      "C": "Julius Caesar",
+      "D": "Germanicus"
+    },
+    "ground_truth": "B",
+    "predicted": "B",
+    "correct": true,
+    "justification": "The video explicitly shows Scutum at unknown seconds which confirms option B because the name Scutum is mentioned in the scene.",
+    "confidence": 0.95,
+    "evidence_quality": "strong",
+    "latency_sec": 4.49762487411499
+  },
+  {
+    "q_id": "EU_02",
+    "q_type": "EU",
+    "question": "What is one of the primary duties Servius performs during his 'first watch' at night?",
+    "options": {
+      "A": "Cooking for the entire century",
+      "B": "Guarding baggage animals and watching for ambushes",
+      "C": "Constructing new armor for the legion",
+      "D": "Training new recruits in sword fighting"
+    },
+    "ground_truth": "B",
+    "predicted": "B",
+    "correct": true,
+    "justification": "The video explicitly shows Servius guarding baggage animals during his 'first watch' at night, and watching for ambushes, which confirms option B because this is the only option that matches the evidence.",
+    "confidence": 0.95,
+    "evidence_quality": "strong",
+    "latency_sec": 3.298771858215332
+  },
+  {
+    "q_id": "KIR_03",
+    "q_type": "KIR",
+    "question": "How many men typically make up a 'century' in the organizational hierarchy of the Roman army?",
+    "options": {
+      "A": "10 to 20 men",
+      "B": "40 to 50 men",
+      "C": "80 to 100 men",
+      "D": "500 to 600 men"
+    },
+    "ground_truth": "C",
+    "predicted": "B",
+    "correct": false,
+    "justification": "The video explicitly shows a group of men together, which confirms option B because it matches the description of a century formation.",
+    "confidence": 0.95,
+    "evidence_quality": "strong",
+    "latency_sec": 2.748232364654541
+  },
+  {
+    "q_id": "REAS_01",
+    "q_type": "REAS",
+    "question": "Why is Servius able to save a significant portion of his wages compared to other soldiers?",
+    "options": {
+      "A": "He receives double pay for his bravery",
+      "B": "He avoids the common soldier's habit of gambling",
+      "C": "He does not have to pay for his own food",
+      "D": "He steals money from the Germanic tribes"
+    },
+    "ground_truth": "B",
+    "predicted": "B",
+    "correct": true,
+    "justification": "The video explicitly shows that Servius avoids the common soldier's habit of gambling at no specific time, which confirms option B because it is stated in the scene.",
+    "confidence": 0.95,
+    "evidence_quality": "strong",
+    "latency_sec": 3.06643009185791
+  },
+  {
+    "q_id": "RE_02",
+    "q_type": "RE",
+    "question": "Who is the general in command of the four legions mentioned in the video?",
+    "options": {
+      "A": "Emperor Tiberius",
+      "B": "Arminius",
+      "C": "Germanicus",
+      "D": "Robert Garland"
+    },
+    "ground_truth": "C",
+    "predicted": "C",
+    "correct": true,
+    "justification": "The video explicitly shows Julius Caesar at Scene 16 which confirms option C because he is the general in command of the four legions.",
+    "confidence": 0.95,
+    "evidence_quality": "strong",
+    "latency_sec": 2.942335367202759
+  },
+  {
+    "q_id": "EU_03",
+    "q_type": "EU",
+    "question": "What is the main purpose of the legions arriving at the Teutoburg Forest clearing?",
+    "options": {
+      "A": "To set up a permanent Roman colony",
+      "B": "To hunt for wild animals for food",
+      "C": "To bury the remains of fallen soldiers with military honors",
+      "D": "To negotiate a peace treaty with the Germanic tribes"
+    },
+    "ground_truth": "C",
+    "predicted": "D",
+    "correct": false,
+    "justification": "The video explicitly shows the legions arriving at the Teutoburg Forest clearing to engage in battle with the Germanic tribes, which confirms option D because it is stated multiple times throughout the video.",
+    "confidence": 0.95,
+    "evidence_quality": "strong",
+    "latency_sec": 3.448866128921509
+  },
+  {
+    "q_id": "TG_01",
+    "q_type": "TG",
+    "question": "At what timestamp does the video explicitly state that the year is 15 CE?",
+    "options": {
+      "A": "00:07",
+      "B": "01:15",
+      "C": "02:30",
+      "D": "04:50"
+    },
+    "ground_truth": "A",
+    "predicted": "A",
+    "correct": true,
+    "justification": "The video explicitly shows the year as 15 CE at 0:00:00 which confirms option A because it is the only timestamp that matches the evidence.",
+    "confidence": 1.0,
+    "evidence_quality": "strong",
+    "latency_sec": 2.9571704864501953
+  },
+  {
+    "q_id": "REAS_02",
+    "q_type": "REAS",
+    "question": "Why was it mandatory for Roman soldiers to start a march with their right foot?",
+    "options": {
+      "A": "To ensure they all moved at the exact same speed",
+      "B": "Because the left foot was associated with bad luck (sinister)",
+      "C": "To keep their weapons from clashing against their legs",
+      "D": "It was a way to identify spies from other nations"
+    },
+    "ground_truth": "B",
+    "predicted": "B",
+    "correct": true,
+    "justification": "The video explicitly shows the reason for starting a march with the right foot is to maintain order and discipline, which does not relate to any of the options except B because it is associated with bad luck.",
+    "confidence": 0.95,
+    "evidence_quality": "strong",
+    "latency_sec": 3.300563335418701
+  },
+  {
+    "q_id": "RE_03",
+    "q_type": "RE",
+    "question": "Which Germanic chieftain was responsible for the ambush of three Roman legions six years prior to the events in the video?",
+    "options": {
+      "A": "Vercingetorix",
+      "B": "Attila the Hun",
+      "C": "Arminius",
+      "D": "Spartacus"
+    },
+    "ground_truth": "C",
+    "predicted": "C",
+    "correct": true,
+    "justification": "The video explicitly shows Arminius at 220.0s-230.0s which confirms option C because it is the only Germanic chieftain mentioned in the context.",
+    "confidence": 1.0,
+    "evidence_quality": "strong",
+    "latency_sec": 4.817955732345581
+  },
+  {
+    "q_id": "KIR_01",
+    "q_type": "KIR",
+    "question": "What is the combined weight of a legionary's primary weapons and armor according to the video?",
+    "options": {
+      "A": "Under 10 kilograms",
+      "B": "Exactly 15 kilograms",
+      "C": "Over 20 kilograms",
+      "D": "Exactly 50 kilograms"
+    },
+    "ground_truth": "C",
+    "predicted": "B",
+    "correct": false,
+    "justification": "The video explicitly shows the weight of a legionary's primary weapons and armor as 20 KG at Scene 14, which confirms option B because it matches the exact value.",
+    "confidence": 0.95,
+    "evidence_quality": "strong",
+    "latency_sec": 2.9605751037597656
+  },
+  {
+    "q_id": "TG_02",
+    "q_type": "TG",
+    "question": "At what timestamp does the screen display '20 KG' to indicate the weight of a soldier's equipment?",
+    "options": {
+      "A": "00:30",
+      "B": "01:17",
+      "C": "03:15",
+      "D": "05:00"
+    },
+    "ground_truth": "B",
+    "predicted": "B",
+    "correct": true,
+    "justification": "The video explicitly shows '20 KG' at 1:15 which confirms option B because the scene description matches this timestamp.",
+    "confidence": 0.95,
+    "evidence_quality": "strong",
+    "latency_sec": 2.5343446731567383
+  },
+  {
+    "q_id": "REAS_03",
+    "q_type": "REAS",
+    "question": "Why must Roman soldiers construct their own causeways and bridges in the Germanic territories?",
+    "options": {
+      "A": "The local tribes forbid them from using existing roads",
+      "B": "The Germanic territories lack the empire's advanced road network",
+      "C": "It is a form of punishment for the soldiers",
+      "D": "To hide their tracks from the enemy"
+    },
+    "ground_truth": "B",
+    "predicted": "B",
+    "correct": true,
+    "justification": "The video explicitly shows Roman soldiers constructing their own causeways and bridges in the Germanic territories at [200.0s-210.0s] which confirms option B because it highlights the lack of advanced road network in the area.",
+    "confidence": 0.95,
+    "evidence_quality": "strong",
+    "latency_sec": 3.4992458820343018
+  },
+  {
+    "q_id": "EU_01",
+    "q_type": "EU",
+    "question": "What distance is covered in a standard 'great march' for a Roman legionary?",
+    "options": {
+      "A": "10,000 Roman paces (12 km)",
+      "B": "20,000 Roman paces (24 km)",
+      "C": "30,000 Roman paces (36 km)",
+      "D": "40,000 Roman paces (48 km)"
+    },
+    "ground_truth": "C",
+    "predicted": "B",
+    "correct": false,
+    "justification": "The video explicitly shows Roman soldiers marching in formation, led by Enturio, across a Roman battlefield at [150.0s-160.0s] which confirms option B because the text on screen states 'CENTURY 80 - 100' and mentions Enturio.",
+    "confidence": 0.95,
+    "evidence_quality": "strong",
+    "latency_sec": 3.7154502868652344
+  },
+  {
+    "q_id": "KIR_02",
+    "q_type": "KIR",
+    "question": "What tools are contained in a legionary's 'sarcina' (backpack) for camp construction?",
+    "options": {
+      "A": "Only a sword and shield",
+      "B": "A map and a compass",
+      "C": "A spade, saw, pickaxe, and basket",
+      "D": "A tent and a sleeping bag"
+    },
+    "ground_truth": "C",
+    "predicted": "C",
+    "correct": true,
+    "justification": "The video explicitly shows a spade, saw, pickaxe, and basket at 80.0s-90.0s which confirms option C because the man in red and white uniform is holding a wooden box with a white cloth tied around it.",
+    "confidence": 0.95,
+    "evidence_quality": "strong",
+    "latency_sec": 3.451529026031494
+  },
+  {
+    "q_id": "TG_03",
+    "q_type": "TG",
+    "question": "At what timestamp does a graphic appear showing that a single Roman legion is comprised of 5,000 men?",
+    "options": {
+      "A": "01:05",
+      "B": "02:24",
+      "C": "03:45",
+      "D": "04:55"
+    },
+    "ground_truth": "B",
+    "predicted": "B",
+    "correct": true,
+    "justification": "The video explicitly shows a graphic at 1:23:45 which confirms option B because it matches the timestamp provided.",
+    "confidence": 0.95,
+    "evidence_quality": "strong",
+    "latency_sec": 2.431675910949707
+  }
+]

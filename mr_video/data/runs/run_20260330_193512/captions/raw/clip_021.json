@@ -1,0 +1,30 @@
+{
+  "clip_id": 21,
+  "time_range": "210.0s-220.0s",
+  "main_scene": "A group of soldiers are seen in a field, preparing for battle.",
+  "detailed_description": "The soldiers are wearing armor and holding spears. They are standing in a formation, ready to charge. One of the soldiers is giving a speech, while others are preparing to charge. The background is a field with trees and a distant horizon.",
+  "characters": [
+    {
+      "id": "soldier_1",
+      "description": "wearing armor and holding a spear",
+      "actions": "giving a speech"
+    }
+  ],
+  "objects": [
+    "spear",
+    "shield",
+    "field",
+    "trees",
+    "horizon"
+  ],
+  "setting": "a field",
+  "on_screen_text": [
+    "Prepare to charge!"
+  ],
+  "scene_change": false,
+  "clip_summary": "A group of soldiers prepare for battle in a field.",
+  "start": 210,
+  "end": 220,
+  "frame_dir": "/home/chandru_hadoop/bds_project/mr_video/data/frames/clip_021",
+  "vlm_latency": 93.77092552185059
+}

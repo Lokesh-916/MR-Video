@@ -1,0 +1,29 @@
+{
+  "clip_id": 13,
+  "time_range": "130.0s-132.5s",
+  "main_scene": "A man on horseback is riding through a field",
+  "detailed_description": "A man on horseback is riding through a field, he is wearing a red and white outfit, he is holding a sword and a horse is running in the background, the sun is setting in the background",
+  "characters": [
+    {
+      "id": "man",
+      "description": "wearing a red and white outfit",
+      "actions": "riding on horseback"
+    }
+  ],
+  "objects": [
+    "horse",
+    "field",
+    "sunset"
+  ],
+  "setting": "a field in the countryside",
+  "on_screen_text": [
+    "Germania"
+  ],
+  "scene_change": false,
+  "clip_summary": "A man on horseback is riding through a field, he is wearing a red and white outfit, he is holding a sword and a horse is running in the background, the sun is setting in the background",
+  "start": 130,
+  "end": 132.5,
+  "depth": 2,
+  "part": 1,
+  "vlm_latency": 21.335684061050415
+}

@@ -1,0 +1,28 @@
+{
+  "clip_id": 1,
+  "time_range": "10.0s-20.0s",
+  "main_scene": "A man in a red robe stands in front of a white wall, gesturing with his right hand.",
+  "detailed_description": "The man is wearing a red robe with a white belt and has short white hair. He is standing in front of a white wall with his right hand raised, as if he is about to make a point. The background is a plain white wall with no other objects or people visible.",
+  "characters": [
+    {
+      "id": "man",
+      "description": "wearing a red robe with a white belt, short white hair",
+      "actions": "raising his right hand"
+    }
+  ],
+  "objects": [
+    "red robe",
+    "white wall",
+    "white belt"
+  ],
+  "setting": "a plain white wall",
+  "on_screen_text": [
+    "No text is visible on screen."
+  ],
+  "scene_change": false,
+  "clip_summary": "A man in a red robe stands in front of a white wall, gesturing with his right hand.",
+  "start": 10,
+  "end": 20,
+  "frame_dir": "/home/lokesh2_hadoop/bds_project/mr_video/data/frames/clip_001",
+  "vlm_latency": 14.900594234466553
+}

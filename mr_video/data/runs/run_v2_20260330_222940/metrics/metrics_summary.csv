@@ -1,0 +1,2 @@
+run_id,timestamp,accuracy_overall,correct,total,total_latency_sec,stage1_latency_sec,stage2_latency_sec,stage3_latency_sec,vlm_calls_count,llm_calls_count,vlm_tokens_in,vlm_tokens_out,llm_tokens_in,llm_tokens_out,master_clips_processed,worker1_clips_processed,frames_processed,peak_ram_gb,peak_gpu_mb,dense_scene_splits
+run_v2_20260330_222940,2026-03-30T22:39:17.263848,0.7333333333333333,11,15,576.7290604114532,302.3936972618103,85.73974442481995,145.82156252861023,71,31,38599,10452,23854,2451,0,0,57,0.0,0.0,1

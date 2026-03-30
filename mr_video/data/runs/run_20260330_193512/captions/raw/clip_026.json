@@ -1,0 +1,30 @@
+{
+  "clip_id": 26,
+  "time_range": "260.0s-270.0s",
+  "main_scene": "A man is running through a field, pursued by a group of people",
+  "detailed_description": "The man is running through a field, looking over his shoulder as he is being pursued by a group of people. The group is running behind him, but they are not catching up. The man is running through the field, looking over his shoulder as he is being pursued by a group of people. The group is running behind him, but they are not catching up.",
+  "characters": [
+    {
+      "id": "man",
+      "description": "a man with short, dark hair and a red shirt",
+      "actions": "running through the field, looking over his shoulder"
+    }
+  ],
+  "objects": [
+    "field",
+    "group of people",
+    "man",
+    "red shirt"
+  ],
+  "setting": "a field",
+  "on_screen_text": [
+    "RUN",
+    "10:00"
+  ],
+  "scene_change": false,
+  "clip_summary": "A man is running through a field, being pursued by a group of people",
+  "start": 260,
+  "end": 270,
+  "frame_dir": "/home/chandru_hadoop/bds_project/mr_video/data/frames/clip_026",
+  "vlm_latency": 13.62868046760559
+}

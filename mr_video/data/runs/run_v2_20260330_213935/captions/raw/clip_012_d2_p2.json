@@ -1,0 +1,11 @@
+{
+  "clip_id": 12,
+  "start": 122.5,
+  "end": 125.0,
+  "depth": 2,
+  "part": 2,
+  "clip_summary": "[FAILED: Cannot parse JSON from model output:\n{ \"clip_id\": 12, \"time_range\": \"122.5s-125.0s\", \"main_scene\": \"A group of people are standing in a room, looking at a screen\", \"detailed_description\": \"The group of people are standing in a room, looking at a screen. One of them is holding a tablet, and another is holding a phone. The room is filled with people, and there is a table in the background. The people are all looking at the screen, and they are all looking at it. The screen is showing a video, and it is showing a video of a person. Th]",
+  "on_screen_text": [],
+  "characters": [],
+  "error": "Cannot parse JSON from model output:\n{ \"clip_id\": 12, \"time_range\": \"122.5s-125.0s\", \"main_scene\": \"A group of people are standing in a room, looking at a screen\", \"detailed_description\": \"The group of people are standing in a room, looking at a screen. One of them is holding a tablet, and another is holding a phone. The room is filled with people, and there is a table in the background. The people are all looking at the screen, and they are all looking at it. The screen is showing a video, and it is showing a video of a person. Th"
+}

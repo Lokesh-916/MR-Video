@@ -1,0 +1,183 @@
+[
+    {
+        "id": "RE_01",
+        "type": "RE",
+        "text": "What is the name of the protagonist, a Roman legionary who enlisted at the age of 18?",
+        "options": {
+            "A": "Marcus Aurelius",
+            "B": "Servius Felix",
+            "C": "Julius Caesar",
+            "D": "Germanicus"
+        },
+        "answer": "B"
+    },
+    {
+        "id": "RE_02",
+        "type": "RE",
+        "text": "Who is the general in command of the four legions mentioned in the video?",
+        "options": {
+            "A": "Emperor Tiberius",
+            "B": "Arminius",
+            "C": "Germanicus",
+            "D": "Robert Garland"
+        },
+        "answer": "C"
+    },
+    {
+        "id": "RE_03",
+        "type": "RE",
+        "text": "Which Germanic chieftain was responsible for the ambush of three Roman legions six years prior to the events in the video?",
+        "options": {
+            "A": "Vercingetorix",
+            "B": "Attila the Hun",
+            "C": "Arminius",
+            "D": "Spartacus"
+        },
+        "answer": "C"
+    },
+    {
+        "id": "EU_01",
+        "type": "EU",
+        "text": "What distance is covered in a standard 'great march' for a Roman legionary?",
+        "options": {
+            "A": "10,000 Roman paces (12 km)",
+            "B": "20,000 Roman paces (24 km)",
+            "C": "30,000 Roman paces (36 km)",
+            "D": "40,000 Roman paces (48 km)"
+        },
+        "answer": "C"
+    },
+    {
+        "id": "EU_02",
+        "type": "EU",
+        "text": "What is one of the primary duties Servius performs during his 'first watch' at night?",
+        "options": {
+            "A": "Cooking for the entire century",
+            "B": "Guarding baggage animals and watching for ambushes",
+            "C": "Constructing new armor for the legion",
+            "D": "Training new recruits in sword fighting"
+        },
+        "answer": "B"
+    },
+    {
+        "id": "EU_03",
+        "type": "EU",
+        "text": "What is the main purpose of the legions arriving at the Teutoburg Forest clearing?",
+        "original_text": "To bury the remains of soldiers killed in a previous battle with full military honors.",
+        "options": {
+            "A": "To set up a permanent Roman colony",
+            "B": "To hunt for wild animals for food",
+            "C": "To bury the remains of fallen soldiers with military honors",
+            "D": "To negotiate a peace treaty with the Germanic tribes"
+        },
+        "answer": "C"
+    },
+    {
+        "id": "KIR_01",
+        "type": "KIR",
+        "text": "What is the combined weight of a legionary's primary weapons and armor according to the video?",
+        "options": {
+            "A": "Under 10 kilograms",
+            "B": "Exactly 15 kilograms",
+            "C": "Over 20 kilograms",
+            "D": "Exactly 50 kilograms"
+        },
+        "answer": "C"
+    },
+    {
+        "id": "KIR_02",
+        "type": "KIR",
+        "text": "What tools are contained in a legionary's 'sarcina' (backpack) for camp construction?",
+        "options": {
+            "A": "Only a sword and shield",
+            "B": "A map and a compass",
+            "C": "A spade, saw, pickaxe, and basket",
+            "D": "A tent and a sleeping bag"
+        },
+        "answer": "C"
+    },
+    {
+        "id": "KIR_03",
+        "type": "KIR",
+        "text": "How many men typically make up a 'century' in the organizational hierarchy of the Roman army?",
+        "options": {
+            "A": "10 to 20 men",
+            "B": "40 to 50 men",
+            "C": "80 to 100 men",
+            "D": "500 to 600 men"
+        },
+        "answer": "C"
+    },
+    {
+        "id": "TG_01",
+        "type": "TG",
+        "text": "At what timestamp does the video explicitly state that the year is 15 CE?",
+        "options": {
+            "A": "00:07",
+            "B": "01:15",
+            "C": "02:30",
+            "D": "04:50"
+        },
+        "answer": "A"
+    },
+    {
+        "id": "TG_02",
+        "type": "TG",
+        "text": "At what timestamp does the screen display '20 KG' to indicate the weight of a soldier's equipment?",
+        "options": {
+            "A": "00:30",
+            "B": "01:17",
+            "C": "03:15",
+            "D": "05:00"
+        },
+        "answer": "B"
+    },
+    {
+        "id": "TG_03",
+        "type": "TG",
+        "text": "At what timestamp does a graphic appear showing that a single Roman legion is comprised of 5,000 men?",
+        "options": {
+            "A": "01:05",
+            "B": "02:24",
+            "C": "03:45",
+            "D": "04:55"
+        },
+        "answer": "B"
+    },
+    {
+        "id": "REAS_01",
+        "type": "REAS",
+        "text": "Why is Servius able to save a significant portion of his wages compared to other soldiers?",
+        "options": {
+            "A": "He receives double pay for his bravery",
+            "B": "He avoids the common soldier's habit of gambling",
+            "C": "He does not have to pay for his own food",
+            "D": "He steals money from the Germanic tribes"
+        },
+        "answer": "B"
+    },
+    {
+        "id": "REAS_02",
+        "type": "REAS",
+        "text": "Why was it mandatory for Roman soldiers to start a march with their right foot?",
+        "options": {
+            "A": "To ensure they all moved at the exact same speed",
+            "B": "Because the left foot was associated with bad luck (sinister)",
+            "C": "To keep their weapons from clashing against their legs",
+            "D": "It was a way to identify spies from other nations"
+        },
+        "answer": "B"
+    },
+    {
+        "id": "REAS_03",
+        "type": "REAS",
+        "text": "Why must Roman soldiers construct their own causeways and bridges in the Germanic territories?",
+        "options": {
+            "A": "The local tribes forbid them from using existing roads",
+            "B": "The Germanic territories lack the empire's advanced road network",
+            "C": "It is a form of punishment for the soldiers",
+            "D": "To hide their tracks from the enemy"
+        },
+        "answer": "B"
+    }
+]

@@ -1,0 +1,56 @@
+{
+  "q_id": "KIR_01",
+  "q_type": "KIR",
+  "question": "What is the combined weight of a legionary's primary weapons and armor according to the video?",
+  "options": {
+    "A": "Under 10 kilograms",
+    "B": "Exactly 15 kilograms",
+    "C": "Over 20 kilograms",
+    "D": "Exactly 50 kilograms"
+  },
+  "answer": "C",
+  "segment_analyses": [
+    {
+      "relevance_score": 0.0,
+      "reasoning": "no information about legionary's primary weapons and armor",
+      "candidate_clip_ids": [],
+      "key_subjects": [],
+      "partial_answer_hint": null,
+      "segment_idx": 0,
+      "clip_ids_in_segment": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        28,
+        29
+      ]
+    }
+  ],
+  "latency_sec": 2.7782723903656006,
+  "node": "master"
+}

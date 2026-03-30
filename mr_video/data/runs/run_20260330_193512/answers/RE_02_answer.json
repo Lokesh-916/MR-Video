@@ -1,0 +1,18 @@
+{
+  "q_id": "RE_02",
+  "q_type": "RE",
+  "question": "Who is the general in command of the four legions mentioned in the video?",
+  "options": {
+    "A": "Emperor Tiberius",
+    "B": "Arminius",
+    "C": "Germanicus",
+    "D": "Robert Garland"
+  },
+  "ground_truth": "C",
+  "predicted": "C",
+  "correct": true,
+  "justification": "The video does not provide any information about the general in command of the four legions, but it shows Germanicus holding a sword and looking at something off-screen which is relevant to the topic.",
+  "confidence": 0.95,
+  "evidence_quality": "strong",
+  "latency_sec": 2.4909298419952393
+}

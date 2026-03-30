@@ -1,0 +1,29 @@
+{
+  "clip_id": 0,
+  "time_range": "0.0s-10.0s",
+  "main_scene": "A man is standing in front of a white background, looking directly at the camera with a serious expression.",
+  "detailed_description": "The man is wearing a black suit and tie, and has short dark hair. He is standing in front of a plain white background, with no other objects or people visible. He is looking directly at the camera with a serious expression, and his arms are at his sides.",
+  "characters": [
+    {
+      "id": "man",
+      "description": "wearing a black suit and tie, with short dark hair",
+      "actions": "standing in front of the camera, looking directly at it with a serious expression"
+    }
+  ],
+  "objects": [
+    "white background",
+    "man's black suit",
+    "man's tie",
+    "man's dark hair"
+  ],
+  "setting": "a plain white background",
+  "on_screen_text": [
+    "War is sweet to them that know it not."
+  ],
+  "scene_change": false,
+  "clip_summary": "A man is standing in front of a white background, looking directly at the camera with a serious expression.",
+  "start": 0,
+  "end": 10,
+  "frame_dir": "/home/lokesh2_hadoop/bds_project/mr_video/data/frames/clip_000",
+  "vlm_latency": 18.596412658691406
+}

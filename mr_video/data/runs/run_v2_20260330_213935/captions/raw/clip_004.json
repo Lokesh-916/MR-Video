@@ -1,0 +1,29 @@
+{
+  "clip_id": 4,
+  "time_range": "40.0s-50.0s",
+  "main_scene": "A man is standing in a field, looking at something in the distance.",
+  "detailed_description": "The man is wearing a white shirt and has a serious expression on his face. He is standing in a field with a tree in the background. He is looking at something in the distance, but it is not clear what it is.",
+  "characters": [
+    {
+      "id": "man",
+      "description": "wearing a white shirt, serious expression",
+      "actions": "looking at something in the distance"
+    }
+  ],
+  "objects": [
+    "tree",
+    "field",
+    "man"
+  ],
+  "setting": "a field with a tree in the background",
+  "on_screen_text": [
+    "No text is visible on screen."
+  ],
+  "scene_change": false,
+  "clip_summary": "A man is standing in a field, looking at something in the distance.",
+  "start": 40,
+  "end": 50,
+  "depth": 0,
+  "part": 1,
+  "vlm_latency": 13.74540114402771
+}

@@ -1,0 +1,27 @@
+{
+  "clip_id": 18,
+  "time_range": "180.0s-190.0s",
+  "main_scene": "A group of people holding signs that read 'BETTER PAY!'",
+  "detailed_description": "A group of people are holding signs that read 'BETTER PAY!' and are marching in a line. The signs are held up high and the people are walking in a line. The background is a solid red color.",
+  "characters": [
+    {
+      "id": "person_a",
+      "description": "A person holding a sign that reads 'BETTER PAY!' and is marching in a line.",
+      "actions": "Holding a sign and marching in a line."
+    }
+  ],
+  "objects": [
+    "signs",
+    "people"
+  ],
+  "setting": "A red background",
+  "on_screen_text": [
+    "BETTER PAY!"
+  ],
+  "scene_change": false,
+  "clip_summary": "A group of people are marching in a line, holding signs that read 'BETTER PAY!'.",
+  "start": 180,
+  "end": 190,
+  "frame_dir": "/home/chandru_hadoop/bds_project/mr_video/data/frames/clip_018",
+  "vlm_latency": 12.268390893936157
+}

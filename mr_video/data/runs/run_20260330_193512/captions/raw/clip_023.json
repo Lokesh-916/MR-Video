@@ -1,0 +1,26 @@
+{
+  "clip_id": 23,
+  "time_range": "230.0s-240.0s",
+  "main_scene": "A group of men in dark clothing and hats march through a field under heavy rain.",
+  "detailed_description": "A group of men in dark clothing and hats march through a field under heavy rain. The men are all wearing similar clothing and hats, and they appear to be moving in a uniformed manner. The field is empty and there are no other people or objects in the scene. The men are moving through the field under heavy rain, and the rain is falling down around them. The scene is shot in a way that makes it look like it is raining, with lots of rain falling down around the men. The men are all moving in the same direction, and they appear to be following a leader. The leader is not visible in the scene, but it appears to be someone who is leading the group. The men are all moving in a line, and they appear to be following a path. The path is not visible in the scene, but it appears to be a path that leads to a destination. The men are all moving in the same direction, and they appear to be moving towards a destination. The destination is not visible in the scene, but it appears to be a place that they are going to. The men are all moving in the same direction, and they appear to be moving towards a place. The place is not visible in the scene, but it appears to be a place that they are going to. The men are all moving in the same direction, and they appear to be moving towards a place. The place is not visible in the scene, but it appears to be a place that they are going to.",
+  "characters": [
+    {
+      "id": "man_1",
+      "description": "man in dark clothing and hat",
+      "actions": "marches through the field"
+    }
+  ],
+  "objects": [
+    "field",
+    "rain",
+    "men"
+  ],
+  "setting": "field",
+  "on_screen_text": [],
+  "scene_change": false,
+  "clip_summary": "A group of men in dark clothing and hats march through a field under heavy rain.",
+  "start": 230,
+  "end": 240,
+  "frame_dir": "/home/chandru_hadoop/bds_project/mr_video/data/frames/clip_023",
+  "vlm_latency": 22.60189461708069
+}

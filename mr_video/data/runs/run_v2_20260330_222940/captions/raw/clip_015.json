@@ -1,0 +1,31 @@
+{
+  "clip_id": 15,
+  "time_range": "150.0s-160.0s",
+  "main_scene": "A large group of Roman soldiers marching in formation.",
+  "detailed_description": "The soldiers are dressed in full armor, with helmets and shields, and are marching in a straight line, with some soldiers carrying spears and others carrying swords.",
+  "characters": [
+    {
+      "id": "Enturio",
+      "description": "A Roman soldier, dressed in full armor, with a helmet and shield, and carrying a spear.",
+      "actions": "Marching in formation with the other soldiers."
+    }
+  ],
+  "objects": [
+    "Roman soldiers",
+    "shields",
+    "spears",
+    "swords"
+  ],
+  "setting": "A Roman battlefield, with a clear sky and a few trees in the background.",
+  "on_screen_text": [
+    "CENTURY 80-100",
+    "ENTURIO"
+  ],
+  "scene_change": false,
+  "clip_summary": "A group of Roman soldiers march in formation, led by Enturio, across a Roman battlefield.",
+  "start": 150,
+  "end": 160,
+  "depth": 0,
+  "part": 1,
+  "vlm_latency": 15.795347452163696
+}

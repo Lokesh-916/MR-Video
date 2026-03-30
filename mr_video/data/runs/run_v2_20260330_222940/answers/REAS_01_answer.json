@@ -1,0 +1,18 @@
+{
+  "q_id": "REAS_01",
+  "q_type": "REAS",
+  "question": "Why is Servius able to save a significant portion of his wages compared to other soldiers?",
+  "options": {
+    "A": "He receives double pay for his bravery",
+    "B": "He avoids the common soldier's habit of gambling",
+    "C": "He does not have to pay for his own food",
+    "D": "He steals money from the Germanic tribes"
+  },
+  "ground_truth": "B",
+  "predicted": "B",
+  "correct": true,
+  "justification": "The video explicitly shows that Servius avoids the common soldier's habit of gambling at no specific time, which confirms option B because it is stated in the scene.",
+  "confidence": 0.95,
+  "evidence_quality": "strong",
+  "latency_sec": 3.06643009185791
+}

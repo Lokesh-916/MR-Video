@@ -1,0 +1,29 @@
+{
+  "clip_id": 23,
+  "time_range": "230.0s-240.0s",
+  "main_scene": "A group of men in dark clothing are marching through a forest.",
+  "detailed_description": "The men are armed with rifles and are moving in a formation, with some of them looking back over their shoulders.",
+  "characters": [
+    {
+      "id": "man_1",
+      "description": "wearing a dark jacket and hat, with a beard",
+      "actions": "marching"
+    }
+  ],
+  "objects": [
+    "rifle",
+    "forest",
+    "trees"
+  ],
+  "setting": "forest",
+  "on_screen_text": [
+    "No text is visible on screen."
+  ],
+  "scene_change": false,
+  "clip_summary": "A group of men in dark clothing are marching through a forest, armed with rifles.",
+  "start": 230,
+  "end": 240,
+  "depth": 0,
+  "part": 1,
+  "vlm_latency": 10.914646863937378
+}

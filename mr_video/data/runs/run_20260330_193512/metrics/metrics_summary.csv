@@ -1,0 +1,2 @@
+run_id,timestamp,accuracy_overall,correct,total,total_latency_sec,stage1_latency_sec,stage2_latency_sec,stage3_latency_sec,vlm_calls_count,llm_calls_count,vlm_tokens_in,vlm_tokens_out,llm_tokens_in,llm_tokens_out,master_clips_processed,worker1_clips_processed,frames_processed,peak_ram_gb,peak_gpu_mb
+20260330_193512,2026-03-30T19:59:56.057662,0.8,12,15,1483.4220292568207,1225.5612115859985,81.64871001243591,157.84130430221558,51,31,29646,9161,18632,2239,15,15,51,0.0,0.0

@@ -1,0 +1,9 @@
+{
+  "clip_id": 13,
+  "start": 130,
+  "end": 140,
+  "clip_summary": "[Clip 13: captioning failed]",
+  "on_screen_text": [],
+  "characters": [],
+  "error": "Cannot parse JSON from model output:\n{ \"clip_id\": 13, \"time_range\": \"130.0s-140.0s\", \"main_scene\": \"A person is riding a horse through a vast, open field\", \"detailed_description\": \"A person is riding a horse through a vast, open field. The person is wearing a long, dark-\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad"
+}

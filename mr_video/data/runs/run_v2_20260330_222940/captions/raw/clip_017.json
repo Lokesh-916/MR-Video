@@ -1,0 +1,29 @@
+{
+  "clip_id": 17,
+  "time_range": "170.0s-180.0s",
+  "main_scene": "A person is walking in a field.",
+  "detailed_description": "The person is walking towards the right side of the screen, with their left leg in front of their right leg. They are wearing a brown tunic and sandals, and have a staff in their right hand.",
+  "characters": [
+    {
+      "id": "person_a",
+      "description": "The person is wearing a brown tunic and sandals, and has a staff in their right hand.",
+      "actions": "They are walking towards the right side of the screen."
+    }
+  ],
+  "objects": [
+    "staff",
+    "tunic",
+    "sandals"
+  ],
+  "setting": "The scene is set in a field with a green grassy background and a yellow sky.",
+  "on_screen_text": [
+    "No on-screen text is visible."
+  ],
+  "scene_change": false,
+  "clip_summary": "A person is walking in a field, carrying a staff and wearing a tunic and sandals.",
+  "start": 170,
+  "end": 180,
+  "depth": 0,
+  "part": 1,
+  "vlm_latency": 12.694772720336914
+}

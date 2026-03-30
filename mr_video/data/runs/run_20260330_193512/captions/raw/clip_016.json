@@ -1,0 +1,30 @@
+{
+  "clip_id": 16,
+  "time_range": "160.0s-170.0s",
+  "main_scene": "A group of soldiers standing in a field, preparing for battle.",
+  "detailed_description": "The soldiers are wearing red and gold armor, with swords and shields at the ready. They are standing in a field, with a few trees in the background. One soldier is giving a speech, while others are preparing their equipment.",
+  "characters": [
+    {
+      "id": "Soldier 1",
+      "description": "Wearing red and gold armor, with a sword and shield.",
+      "actions": "Giving a speech to the other soldiers."
+    }
+  ],
+  "objects": [
+    "Swords",
+    "Shields",
+    "Horses",
+    "Trees"
+  ],
+  "setting": "A field, with a few trees in the background.",
+  "on_screen_text": [
+    "Prepare for battle!",
+    "Charge!"
+  ],
+  "scene_change": false,
+  "clip_summary": "A group of soldiers prepare for battle, led by a leader who gives a speech.",
+  "start": 160,
+  "end": 170,
+  "frame_dir": "/home/chandru_hadoop/bds_project/mr_video/data/frames/clip_016",
+  "vlm_latency": 12.409696340560913
+}

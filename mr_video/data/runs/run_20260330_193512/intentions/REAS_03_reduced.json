@@ -1,0 +1,73 @@
+{
+  "q_id": "REAS_03",
+  "q_type": "REAS",
+  "question": "Why must Roman soldiers construct their own causeways and bridges in the Germanic territories?",
+  "options": {
+    "A": "The local tribes forbid them from using existing roads",
+    "B": "The Germanic territories lack the empire's advanced road network",
+    "C": "It is a form of punishment for the soldiers",
+    "D": "To hide their tracks from the enemy"
+  },
+  "answer": "B",
+  "segment_analyses": [
+    {
+      "relevance_score": 0.85,
+      "reasoning": "The segment discusses the challenges and hardships faced by Roman soldiers in the Germanic territories, which includes the need to construct their own causeways and bridges.",
+      "candidate_clip_ids": [
+        20
+      ],
+      "key_subjects": [
+        "Roman soldiers",
+        "Germanic territories",
+        "causeways and bridges"
+      ],
+      "partial_answer_hint": null,
+      "segment_idx": 0,
+      "clip_ids_in_segment": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    }
+  ],
+  "latency_sec": 3.675739049911499,
+  "node": "master",
+  "reduced": {
+    "best_clip_ids": [
+      20
+    ],
+    "global_reasoning": "The segment analyses suggest that Roman soldiers constructed their own causeways and bridges in Germanic territories due to the lack of advanced road network, which is a major challenge.",
+    "key_subjects_to_verify": [
+      "Roman soldiers",
+      "Germanic territories"
+    ],
+    "purposeful_query": "Examine clips 20-22 for visual evidence supporting the construction of causeways and bridges"
+  }
+}

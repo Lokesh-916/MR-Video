@@ -1,0 +1,29 @@
+{
+  "clip_id": 13,
+  "time_range": "130.0s-140.0s",
+  "main_scene": "A person is riding a horse through a vast, open field.",
+  "detailed_description": "The person is wearing a white hat and riding a horse through a field with a few trees in the background.",
+  "characters": [
+    {
+      "id": "person_a",
+      "description": "wearing a white hat",
+      "actions": "riding a horse"
+    }
+  ],
+  "objects": [
+    "horse",
+    "field",
+    "trees"
+  ],
+  "setting": "open field",
+  "on_screen_text": [
+    "No on-screen text"
+  ],
+  "scene_change": false,
+  "clip_summary": "A person is riding a horse through a vast, open field.",
+  "start": 130,
+  "end": 140,
+  "depth": 0,
+  "part": 1,
+  "vlm_latency": 14.092661619186401
+}

@@ -1,0 +1,29 @@
+{
+  "clip_id": 1,
+  "time_range": "10.0s-20.0s",
+  "main_scene": "A man in a red robe stands in front of a white wall, gesturing with his right hand.",
+  "detailed_description": "The man is wearing a red robe with a white belt and has short white hair. He is standing in front of a white wall with his right hand raised, as if he is about to make a point.",
+  "characters": [
+    {
+      "id": "man",
+      "description": "wearing a red robe with a white belt, short white hair",
+      "actions": "standing in front of a white wall, gesturing with his right hand"
+    }
+  ],
+  "objects": [
+    "white wall",
+    "red robe",
+    "white belt"
+  ],
+  "setting": "The scene appears to be set in a modern, minimalist room with a white wall and a few pieces of furniture.",
+  "on_screen_text": [
+    "No text is visible on screen."
+  ],
+  "scene_change": false,
+  "clip_summary": "A man in a red robe stands in front of a white wall, gesturing with his right hand.",
+  "start": 10,
+  "end": 20,
+  "depth": 0,
+  "part": 1,
+  "vlm_latency": 16.295785903930664
+}

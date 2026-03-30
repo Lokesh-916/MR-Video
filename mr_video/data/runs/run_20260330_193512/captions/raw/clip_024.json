@@ -1,0 +1,9 @@
+{
+  "clip_id": 24,
+  "start": 240,
+  "end": 250,
+  "clip_summary": "[Clip 24: captioning failed]",
+  "on_screen_text": [],
+  "characters": [],
+  "error": "Cannot parse JSON from model output:\n{ \"clip_id\": 24, \"time_range\": \"240.0s-250.0s\", \"main_scene\": \"A man in a white helmet and armor is standing in a field, looking at something in the distance.\", \"detailed_description\": \"The man is wearing a white helmet and armor, and he is standing in a field. He is looking at something in the distance, and he appears to be preparing to do something. The field is empty, and there are no other people or objects in the scene. The man is alone, and he is preparing to do something. He is looking at"
+}

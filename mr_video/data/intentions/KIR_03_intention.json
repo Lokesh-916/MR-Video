@@ -1,0 +1,56 @@
+{
+  "q_id": "KIR_03",
+  "q_type": "KIR",
+  "question": "How many men typically make up a 'century' in the organizational hierarchy of the Roman army?",
+  "options": {
+    "A": "10 to 20 men",
+    "B": "40 to 50 men",
+    "C": "80 to 100 men",
+    "D": "500 to 600 men"
+  },
+  "answer": "C",
+  "segment_analyses": [
+    {
+      "relevance_score": 0.0,
+      "reasoning": "no relevant information about Roman army hierarchy found in this segment",
+      "candidate_clip_ids": [],
+      "key_subjects": [],
+      "partial_answer_hint": null,
+      "segment_idx": 0,
+      "clip_ids_in_segment": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    }
+  ],
+  "latency_sec": 2.4874491691589355,
+  "node": "master"
+}

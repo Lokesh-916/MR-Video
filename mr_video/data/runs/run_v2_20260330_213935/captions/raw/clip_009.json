@@ -1,0 +1,29 @@
+{
+  "clip_id": 9,
+  "time_range": "90.0s-100.0s",
+  "main_scene": "A man with a determined expression is shown in a dimly lit room, holding a sword.",
+  "detailed_description": "The man, with a determined expression, is shown in a dimly lit room, holding a sword. He is wearing a black tunic and has a sword in his hand. The room is dimly lit, with only a few candles lit. The man is standing in the center of the room, with his sword held at his side.",
+  "characters": [
+    {
+      "id": "man",
+      "description": "wearing a black tunic, holding a sword",
+      "actions": "standing in the center of the room, holding a sword"
+    }
+  ],
+  "objects": [
+    "sword",
+    "candles",
+    "room"
+  ],
+  "setting": "a dimly lit room",
+  "on_screen_text": [
+    "No text is visible on screen."
+  ],
+  "scene_change": false,
+  "clip_summary": "A man is shown in a dimly lit room, holding a sword.",
+  "start": 90,
+  "end": 100,
+  "depth": 0,
+  "part": 1,
+  "vlm_latency": 15.227510929107666
+}

@@ -1,0 +1,30 @@
+{
+  "clip_id": 17,
+  "time_range": "170.0s-180.0s",
+  "main_scene": "A person is walking through a field.",
+  "detailed_description": "The person is wearing a brown tunic and sandals, and is carrying a staff. They are walking through a field of tall grass, with a few trees in the background. The person is walking towards the right side of the screen.",
+  "characters": [
+    {
+      "id": "Person A",
+      "description": "Brown tunic and sandals, carrying a staff",
+      "actions": "Walking through the field"
+    }
+  ],
+  "objects": [
+    "Staff",
+    "Tunic",
+    "Sandals",
+    "Field",
+    "Trees"
+  ],
+  "setting": "A field with tall grass and a few trees in the background",
+  "on_screen_text": [
+    "No text is visible on screen"
+  ],
+  "scene_change": false,
+  "clip_summary": "A person is walking through a field, carrying a staff and wearing a brown tunic and sandals.",
+  "start": 170,
+  "end": 180,
+  "frame_dir": "/home/chandru_hadoop/bds_project/mr_video/data/frames/clip_017",
+  "vlm_latency": 12.253247499465942
+}

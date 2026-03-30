@@ -1,0 +1,28 @@
+{
+  "clip_id": 18,
+  "time_range": "180.0s-190.0s",
+  "main_scene": "Protesters holding signs with the phrase 'BETTER PAY'",
+  "detailed_description": "Protesters holding signs with the phrase 'BETTER PAY' and marching in a line",
+  "characters": [
+    {
+      "id": "Protesters",
+      "description": "Wearing masks and holding signs",
+      "actions": "Marching in a line"
+    }
+  ],
+  "objects": [
+    "Signs",
+    "Masks"
+  ],
+  "setting": "City street",
+  "on_screen_text": [
+    "BETTER PAY"
+  ],
+  "scene_change": false,
+  "clip_summary": "Protesters march in a line, holding signs with the phrase 'BETTER PAY'",
+  "start": 180,
+  "end": 190,
+  "depth": 0,
+  "part": 1,
+  "vlm_latency": 10.6636323928833
+}

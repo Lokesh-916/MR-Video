@@ -1,0 +1,28 @@
+{
+  "clip_id": 5,
+  "time_range": "50.0s-60.0s",
+  "main_scene": "A man with a determined expression is shown in a desert-like environment.",
+  "detailed_description": "The man is wearing a white shirt and a red bandana around his neck, and he is holding a sword in his hand.",
+  "characters": [
+    {
+      "id": "man",
+      "description": "A man with a determined expression, wearing a white shirt and a red bandana around his neck.",
+      "actions": "He is holding a sword in his hand."
+    }
+  ],
+  "objects": [
+    "Sword",
+    "Desert-like environment"
+  ],
+  "setting": "A desert-like environment with sand dunes and a few trees in the background.",
+  "on_screen_text": [
+    "None"
+  ],
+  "scene_change": false,
+  "clip_summary": "A man with a determined expression is shown in a desert-like environment, holding a sword in his hand.",
+  "start": 50,
+  "end": 60,
+  "depth": 0,
+  "part": 1,
+  "vlm_latency": 14.872901678085327
+}

@@ -1,0 +1,9 @@
+{
+  "clip_id": 28,
+  "start": 280,
+  "end": 290,
+  "clip_summary": "[Clip 28: captioning failed]",
+  "on_screen_text": [],
+  "characters": [],
+  "error": "Cannot parse JSON from model output:\n{\n  \"clip_id\": 28,\n  \"time_range\": \"280.0s-290.0s\",\n  \"main_scene\": \"A group of Roman soldiers are seen in a field, preparing for battle\",\n  \"detailed_description\": \"The soldiers are wearing Roman-style armor and are holding spears and shields. They are standing in a formation, preparing to\n  . . .\",\n  \"characters\": [\n    {\"id\": \"Roman Soldier 1\", \"description\": \"wearing a helmet and carrying a spear\", \"actions\": \"standing in a formation, preparing to\n  . . .\"}\n  ],\n  \"objects\": [\"spear\", \"shiel"
+}

@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Project Specific Data (Ignore Large Files in ALL subfolders)
+**/data/videos/
+**/data/frames/
+**/data/audio/
+**/data/captions/raw/
+**/data/goal_analysis/
+**/data/answers/
+
+# Media types (Large)
+*.mp4
+*.jpg
+*.jpeg
+*.wav
+*.mov
+
+# Keep specific results (Allow both Baseline and Improved metrics/plots)
+!**/data/metrics/*.json
+!**/data/plots/*.png
+!**/data/runs/**/plots/*.png
+!**/data/runs/**/metrics/*.json
+!**/data/runs/**/captions/*.json
+
+# Logs
+*.log
+stderr.txt
+stdout.txt

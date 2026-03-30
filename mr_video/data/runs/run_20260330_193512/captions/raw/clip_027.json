@@ -1,0 +1,26 @@
+{
+  "clip_id": 27,
+  "time_range": "270.0s-280.0s",
+  "main_scene": "A man is walking through a field, looking back at something behind him.",
+  "detailed_description": "The man is wearing a red shirt and has short, dark hair. He is walking through a field of tall, green grass. He is looking back at something behind him, but it is not clear what it is. In the background, there is a small house and a woman standing in the distance.",
+  "characters": [
+    {
+      "id": "man",
+      "description": "wearing a red shirt, short, dark hair",
+      "actions": "walking through the field, looking back at something behind him"
+    }
+  ],
+  "objects": [
+    "field",
+    "house",
+    "woman"
+  ],
+  "setting": "a field in a rural area",
+  "on_screen_text": [],
+  "scene_change": false,
+  "clip_summary": "A man is walking through a field, looking back at something behind him.",
+  "start": 270,
+  "end": 280,
+  "frame_dir": "/home/chandru_hadoop/bds_project/mr_video/data/frames/clip_027",
+  "vlm_latency": 12.745473384857178
+}

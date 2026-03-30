@@ -1,0 +1,11 @@
+{
+  "clip_id": 12,
+  "start": 120,
+  "end": 122.5,
+  "depth": 2,
+  "part": 1,
+  "clip_summary": "[FAILED: Cannot parse JSON from model output:\n{ \"clip_id\": 12, \"time_range\": \"120.0s-122.5s\", \"main_scene\": \"A man is standing in a room, looking at a book\", \"detailed_description\": \"The man is standing in a room, looking at a book. He is wearing a white shirt and a black\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad]",
+  "on_screen_text": [],
+  "characters": [],
+  "error": "Cannot parse JSON from model output:\n{ \"clip_id\": 12, \"time_range\": \"120.0s-122.5s\", \"main_scene\": \"A man is standing in a room, looking at a book\", \"detailed_description\": \"The man is standing in a room, looking at a book. He is wearing a white shirt and a black\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad\u00ad"
+}

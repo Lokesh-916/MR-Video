@@ -1,0 +1,28 @@
+{
+  "clip_id": 5,
+  "time_range": "50.0s-60.0s",
+  "main_scene": "A man with a determined expression is standing in front of a barren tree in a desert-like environment.",
+  "detailed_description": "The man is wearing a white shirt and a red bandana around his neck. He has a determined expression on his face and is holding a sword in his hand. The background is a desert-like environment with a few rocks and a barren tree. The sky is yellowish and there are no clouds. The man is standing in front of the tree, looking directly at the camera.",
+  "characters": [
+    {
+      "id": "man",
+      "description": "wearing a white shirt and a red bandana around his neck",
+      "actions": "holding a sword in his hand"
+    }
+  ],
+  "objects": [
+    "tree",
+    "rock",
+    "sword"
+  ],
+  "setting": "desert-like environment",
+  "on_screen_text": [
+    "None"
+  ],
+  "scene_change": false,
+  "clip_summary": "A man with a determined expression is standing in front of a barren tree in a desert-like environment.",
+  "start": 50,
+  "end": 60,
+  "frame_dir": "/home/lokesh2_hadoop/bds_project/mr_video/data/frames/clip_005",
+  "vlm_latency": 15.418965578079224
+}

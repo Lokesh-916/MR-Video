@@ -1,0 +1,31 @@
+{
+  "clip_id": 6,
+  "time_range": "60.0s-70.0s",
+  "main_scene": "A man is standing in front of a whiteboard, gesturing with his hands.",
+  "detailed_description": "The man is wearing a suit and tie, and he is holding a marker in his hand. He is standing in front of a whiteboard with a few notes on it.",
+  "characters": [
+    {
+      "id": "man",
+      "description": "wearing a suit and tie, holding a marker",
+      "actions": "gesturing with his hands"
+    }
+  ],
+  "objects": [
+    "whiteboard",
+    "marker",
+    "notes"
+  ],
+  "setting": "a conference room",
+  "on_screen_text": [
+    "10:00",
+    "Meeting",
+    "Agenda"
+  ],
+  "scene_change": false,
+  "clip_summary": "A man is standing in front of a whiteboard, gesturing with his hands, and explaining something to an audience.",
+  "start": 60,
+  "end": 70,
+  "depth": 0,
+  "part": 1,
+  "vlm_latency": 15.941254615783691
+}

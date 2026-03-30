@@ -1,0 +1,31 @@
+{
+  "clip_id": 20,
+  "time_range": "200.0s-210.0s",
+  "main_scene": "A group of people are working on a large, flat, wooden platform over a body of water.",
+  "detailed_description": "The group is comprised of men and women, all dressed in ancient-style clothing, including tunics and sandals. They are using various tools, such as shovels and hammers, to work on the platform. The platform appears to be made of wood and is supported by several wooden beams. The group is working together to construct or repair something on the platform. The background of the scene is a body of water, which appears to be a river or a lake. The water is calm and peaceful, with no visible signs of activity or movement. The overall atmosphere of the scene is one of hard work and dedication, as the group is focused on their task and seems to be making progress.",
+  "characters": [
+    {
+      "id": "person_a",
+      "description": "The person is wearing a tunic and a pair of sandals. They have a short, dark hair and a beard. They are holding a shovel and are using it to dig into the platform.",
+      "actions": "The person is digging into the platform, using their shovel to remove dirt and rocks."
+    }
+  ],
+  "objects": [
+    "shovels",
+    "hammers",
+    "tunics",
+    "sandsals",
+    "platform",
+    "beams",
+    "tools",
+    "water"
+  ],
+  "setting": "The scene is set in a natural environment, with a river or lake in the background. The platform is located on top of the water, and the group is working on it. The environment is peaceful and calm, with no visible signs of activity or movement.",
+  "on_screen_text": [],
+  "scene_change": false,
+  "clip_summary": "A group of people are working on a large, flat, wooden platform over a body of water, using various tools to construct or repair something.",
+  "start": 200,
+  "end": 210,
+  "frame_dir": "/home/chandru_hadoop/bds_project/mr_video/data/frames/clip_020",
+  "vlm_latency": 20.10294771194458
+}

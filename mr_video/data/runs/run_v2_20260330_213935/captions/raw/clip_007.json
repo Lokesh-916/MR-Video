@@ -1,0 +1,31 @@
+{
+  "clip_id": 7,
+  "time_range": "70.0s-80.0s",
+  "main_scene": "A man is holding a sword and shield, preparing to fight.",
+  "detailed_description": "The man is wearing a helmet and armor, holding a sword and shield. He is standing in a field, with a few trees in the background. He is preparing to fight, holding his sword and shield ready.",
+  "characters": [
+    {
+      "id": "Gladius",
+      "description": "Wearing a helmet and armor, holding a sword and shield.",
+      "actions": "Preparing to fight"
+    }
+  ],
+  "objects": [
+    "Sword",
+    "Shield",
+    "Trees"
+  ],
+  "setting": "A field with a few trees in the background.",
+  "on_screen_text": [
+    "IL",
+    "SCUTUM",
+    "GLADIUS"
+  ],
+  "scene_change": false,
+  "clip_summary": "A man is preparing to fight, holding a sword and shield.",
+  "start": 70,
+  "end": 80,
+  "depth": 0,
+  "part": 1,
+  "vlm_latency": 16.205410957336426
+}

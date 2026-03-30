@@ -1,0 +1,29 @@
+{
+  "clip_id": 9,
+  "time_range": "90.0s-100.0s",
+  "main_scene": "A man with a determined expression is shown",
+  "detailed_description": "The man is wearing a helmet and holding a sword, with a background of a medieval-style castle",
+  "characters": [
+    {
+      "id": "man",
+      "description": "wearing a helmet and holding a sword",
+      "actions": "standing in front of a castle"
+    }
+  ],
+  "objects": [
+    "sword",
+    "helmet",
+    "castle"
+  ],
+  "setting": "a medieval-style castle",
+  "on_screen_text": [
+    "none"
+  ],
+  "scene_change": false,
+  "clip_summary": "A man with a determined expression is shown standing in front of a castle",
+  "start": 90,
+  "end": 100,
+  "depth": 0,
+  "part": 1,
+  "vlm_latency": 12.800299167633057
+}

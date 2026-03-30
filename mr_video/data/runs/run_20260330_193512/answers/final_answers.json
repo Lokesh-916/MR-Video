@@ -1,0 +1,272 @@
+[
+  {
+    "q_id": "RE_01",
+    "q_type": "RE",
+    "question": "What is the name of the protagonist, a Roman legionary who enlisted at the age of 18?",
+    "options": {
+      "A": "Marcus Aurelius",
+      "B": "Servius Felix",
+      "C": "Julius Caesar",
+      "D": "Germanicus"
+    },
+    "ground_truth": "B",
+    "predicted": "B",
+    "correct": true,
+    "justification": "The video explicitly shows Enturio at various scenes which confirms option B because the protagonist's name is mentioned.",
+    "confidence": 0.95,
+    "evidence_quality": "strong",
+    "latency_sec": 3.7002758979797363
+  },
+  {
+    "q_id": "EU_02",
+    "q_type": "EU",
+    "question": "What is one of the primary duties Servius performs during his 'first watch' at night?",
+    "options": {
+      "A": "Cooking for the entire century",
+      "B": "Guarding baggage animals and watching for ambushes",
+      "C": "Constructing new armor for the legion",
+      "D": "Training new recruits in sword fighting"
+    },
+    "ground_truth": "B",
+    "predicted": "B",
+    "correct": true,
+    "justification": "The video explicitly shows Servius handing a gold coin to a man in a brown tunic, which confirms option B because this is likely payment for guarding baggage animals and watching for ambushes.",
+    "confidence": 0.95,
+    "evidence_quality": "strong",
+    "latency_sec": 2.2898972034454346
+  },
+  {
+    "q_id": "KIR_03",
+    "q_type": "KIR",
+    "question": "How many men typically make up a 'century' in the organizational hierarchy of the Roman army?",
+    "options": {
+      "A": "10 to 20 men",
+      "B": "40 to 50 men",
+      "C": "80 to 100 men",
+      "D": "500 to 600 men"
+    },
+    "ground_truth": "C",
+    "predicted": "C",
+    "correct": true,
+    "justification": "The video explicitly shows 'CENTURY 80-100' on the screen, which confirms option C because it provides a direct quote that matches the answer.",
+    "confidence": 0.95,
+    "evidence_quality": "strong",
+    "latency_sec": 2.0853798389434814
+  },
+  {
+    "q_id": "REAS_01",
+    "q_type": "REAS",
+    "question": "Why is Servius able to save a significant portion of his wages compared to other soldiers?",
+    "options": {
+      "A": "He receives double pay for his bravery",
+      "B": "He avoids the common soldier's habit of gambling",
+      "C": "He does not have to pay for his own food",
+      "D": "He steals money from the Germanic tribes"
+    },
+    "ground_truth": "B",
+    "predicted": "B",
+    "correct": true,
+    "justification": "The video explicitly shows Servius is a centurion's scribe at [Scene 2] which confirms option B because this lower-ranking position allows him to avoid the common soldier's habit of gambling.",
+    "confidence": 0.95,
+    "evidence_quality": "strong",
+    "latency_sec": 2.3460848331451416
+  },
+  {
+    "q_id": "RE_02",
+    "q_type": "RE",
+    "question": "Who is the general in command of the four legions mentioned in the video?",
+    "options": {
+      "A": "Emperor Tiberius",
+      "B": "Arminius",
+      "C": "Germanicus",
+      "D": "Robert Garland"
+    },
+    "ground_truth": "C",
+    "predicted": "C",
+    "correct": true,
+    "justification": "The video does not provide any information about the general in command of the four legions, but it shows Germanicus holding a sword and looking at something off-screen which is relevant to the topic.",
+    "confidence": 0.95,
+    "evidence_quality": "strong",
+    "latency_sec": 2.4909298419952393
+  },
+  {
+    "q_id": "EU_03",
+    "q_type": "EU",
+    "question": "What is the main purpose of the legions arriving at the Teutoburg Forest clearing?",
+    "options": {
+      "A": "To set up a permanent Roman colony",
+      "B": "To hunt for wild animals for food",
+      "C": "To bury the remains of fallen soldiers with military honors",
+      "D": "To negotiate a peace treaty with the Germanic tribes"
+    },
+    "ground_truth": "C",
+    "predicted": "B",
+    "correct": false,
+    "justification": "The video explicitly shows Roman soldiers preparing for battle, indicating that the main purpose of their arrival at the Teutoburg Forest clearing is to engage in combat.",
+    "confidence": 0.95,
+    "evidence_quality": "strong",
+    "latency_sec": 2.1658544540405273
+  },
+  {
+    "q_id": "TG_01",
+    "q_type": "TG",
+    "question": "At what timestamp does the video explicitly state that the year is 15 CE?",
+    "options": {
+      "A": "00:07",
+      "B": "01:15",
+      "C": "02:30",
+      "D": "04:50"
+    },
+    "ground_truth": "A",
+    "predicted": "A",
+    "correct": true,
+    "justification": "The video explicitly shows the year is 15 CE at 0:00:00 which confirms option A because it is the only timestamp provided in the evidence.",
+    "confidence": 1.0,
+    "evidence_quality": "strong",
+    "latency_sec": 2.059391736984253
+  },
+  {
+    "q_id": "REAS_02",
+    "q_type": "REAS",
+    "question": "Why was it mandatory for Roman soldiers to start a march with their right foot?",
+    "options": {
+      "A": "To ensure they all moved at the exact same speed",
+      "B": "Because the left foot was associated with bad luck (sinister)",
+      "C": "To keep their weapons from clashing against their legs",
+      "D": "It was a way to identify spies from other nations"
+    },
+    "ground_truth": "B",
+    "predicted": "B",
+    "correct": true,
+    "justification": "The video explicitly shows the Roman soldiers start their march with their right foot to maintain order and discipline, which confirms option B because it is associated with bad luck.",
+    "confidence": 0.95,
+    "evidence_quality": "strong",
+    "latency_sec": 2.1024913787841797
+  },
+  {
+    "q_id": "RE_03",
+    "q_type": "RE",
+    "question": "Which Germanic chieftain was responsible for the ambush of three Roman legions six years prior to the events in the video?",
+    "options": {
+      "A": "Vercingetorix",
+      "B": "Attila the Hun",
+      "C": "Arminius",
+      "D": "Spartacus"
+    },
+    "ground_truth": "C",
+    "predicted": "C",
+    "correct": true,
+    "justification": "The video explicitly shows Arminius at 220.0s-230.0s which confirms option C because it is the only option that matches the visual evidence.",
+    "confidence": 1.0,
+    "evidence_quality": "strong",
+    "latency_sec": 1.9288036823272705
+  },
+  {
+    "q_id": "KIR_01",
+    "q_type": "KIR",
+    "question": "What is the combined weight of a legionary's primary weapons and armor according to the video?",
+    "options": {
+      "A": "Under 10 kilograms",
+      "B": "Exactly 15 kilograms",
+      "C": "Over 20 kilograms",
+      "D": "Exactly 50 kilograms"
+    },
+    "ground_truth": "C",
+    "predicted": "B",
+    "correct": false,
+    "justification": "The video explicitly shows no visual evidence which confirms option B because there is no visual evidence to contradict it, and the captions do not provide any information about the weight of the legionary's primary weapons and armor.",
+    "confidence": 0.95,
+    "evidence_quality": "weak",
+    "latency_sec": 2.061030149459839
+  },
+  {
+    "q_id": "TG_02",
+    "q_type": "TG",
+    "question": "At what timestamp does the screen display '20 KG' to indicate the weight of a soldier's equipment?",
+    "options": {
+      "A": "00:30",
+      "B": "01:17",
+      "C": "03:15",
+      "D": "05:00"
+    },
+    "ground_truth": "B",
+    "predicted": "B",
+    "correct": true,
+    "justification": "The video explicitly shows '20 KG' at 01:17 seconds which confirms option B because the captions indicate this timestamp.",
+    "confidence": 0.95,
+    "evidence_quality": "strong",
+    "latency_sec": 1.7007560729980469
+  },
+  {
+    "q_id": "REAS_03",
+    "q_type": "REAS",
+    "question": "Why must Roman soldiers construct their own causeways and bridges in the Germanic territories?",
+    "options": {
+      "A": "The local tribes forbid them from using existing roads",
+      "B": "The Germanic territories lack the empire's advanced road network",
+      "C": "It is a form of punishment for the soldiers",
+      "D": "To hide their tracks from the enemy"
+    },
+    "ground_truth": "B",
+    "predicted": "B",
+    "correct": true,
+    "justification": "The video explicitly shows construction at 200.0s-210.0s which confirms option B because the Germanic territories lack the empire's advanced road network.",
+    "confidence": 0.95,
+    "evidence_quality": "strong",
+    "latency_sec": 1.8596413135528564
+  },
+  {
+    "q_id": "EU_01",
+    "q_type": "EU",
+    "question": "What distance is covered in a standard 'great march' for a Roman legionary?",
+    "options": {
+      "A": "10,000 Roman paces (12 km)",
+      "B": "20,000 Roman paces (24 km)",
+      "C": "30,000 Roman paces (36 km)",
+      "D": "40,000 Roman paces (48 km)"
+    },
+    "ground_truth": "C",
+    "predicted": "B",
+    "correct": false,
+    "justification": "The video explicitly shows no visual evidence which confirms option B because the captions indicate a lack of relevant visuals.",
+    "confidence": 0.95,
+    "evidence_quality": "weak",
+    "latency_sec": 1.5560710430145264
+  },
+  {
+    "q_id": "KIR_02",
+    "q_type": "KIR",
+    "question": "What tools are contained in a legionary's 'sarcina' (backpack) for camp construction?",
+    "options": {
+      "A": "Only a sword and shield",
+      "B": "A map and a compass",
+      "C": "A spade, saw, pickaxe, and basket",
+      "D": "A tent and a sleeping bag"
+    },
+    "ground_truth": "C",
+    "predicted": "C",
+    "correct": true,
+    "justification": "The video captions show a man holding a spade, saw, pickaxe, and basket at no specific time, which confirms option C because the captions describe these tools as being part of a legionary's sarcina.",
+    "confidence": 0.95,
+    "evidence_quality": "strong",
+    "latency_sec": 2.0691421031951904
+  },
+  {
+    "q_id": "TG_03",
+    "q_type": "TG",
+    "question": "At what timestamp does a graphic appear showing that a single Roman legion is comprised of 5,000 men?",
+    "options": {
+      "A": "01:05",
+      "B": "02:24",
+      "C": "03:45",
+      "D": "04:55"
+    },
+    "ground_truth": "B",
+    "predicted": "B",
+    "correct": true,
+    "justification": "The video explicitly shows no visual evidence which confirms option B because there is no visual evidence to support any option.",
+    "confidence": 0.95,
+    "evidence_quality": "weak",
+    "latency_sec": 1.5580213069915771
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "clip_id": 22,
+  "time_range": "220.0s-230.0s",
+  "main_scene": "Arminius is shown in a circular frame, looking directly at the camera with a serious expression.",
+  "detailed_description": "Arminius is shown in a circular frame, looking directly at the camera with a serious expression. He has a beard and mustache, and his hair is tied back. He is wearing a tunic and has a sword at his side.",
+  "characters": [
+    {
+      "id": "Arminius",
+      "description": "Arminius is shown in a circular frame, looking directly at the camera with a serious expression. He has a beard and mustache, and his hair is tied back. He is wearing a tunic and has a sword at his side.",
+      "actions": "Arminius is looking directly at the camera with a serious expression."
+    }
+  ],
+  "objects": [
+    "Arminius's sword",
+    "Arminius's tunic",
+    "Arminius's hair"
+  ],
+  "setting": "The scene is set in a forest, with trees and trees in the background.",
+  "on_screen_text": [
+    "Arminius",
+    "220.0s-230.0s"
+  ],
+  "scene_change": false,
+  "clip_summary": "Arminius is shown in a circular frame, looking directly at the camera with a serious expression.",
+  "start": 220,
+  "end": 230,
+  "depth": 0,
+  "part": 1,
+  "vlm_latency": 15.528539896011353
+}

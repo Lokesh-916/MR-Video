@@ -1,0 +1,1032 @@
+{
+  "character_roster": [
+    {
+      "canonical_name": "Arminius",
+      "description": "Cheruscan leader",
+      "labels_used": [
+        "man_1",
+        "person_a"
+      ]
+    },
+    {
+      "canonical_name": "Servius Felix",
+      "description": "Roman legionary, protagonist",
+      "labels_used": [
+        "<person_a>",
+        "<person_c>"
+      ]
+    }
+  ],
+  "clips": [
+    {
+      "clip_id": 0,
+      "time_range": "0.0s-10.0s",
+      "main_scene": "A man is standing in front of a white background, looking directly at the camera.",
+      "detailed_description": "The man is wearing a black suit and tie, and has a serious expression on his face. He is holding a microphone in his right hand and gesturing with his left hand.",
+      "characters": [
+        {
+          "id": "man",
+          "description": "wearing a black suit and tie, with a serious expression on his face",
+          "actions": "holding a microphone and gesturing with his left hand"
+        }
+      ],
+      "objects": [],
+      "setting": "The man is standing in front of a plain white background, which suggests a formal or professional setting.",
+      "on_screen_text": [],
+      "scene_change": false,
+      "clip_summary": "A man is standing in front of a white background, looking directly at the camera and gesturing with his left hand.",
+      "start": 0,
+      "end": 10,
+      "depth": 0,
+      "part": 1,
+      "vlm_latency": 17.296675443649292,
+      "uid": "c0s0.0",
+      "standardized_summary": "A group of soldiers in a forest, preparing for battle."
+    },
+    {
+      "clip_id": 1,
+      "time_range": "10.0s-20.0s",
+      "main_scene": "A man in a red robe stands in front of a white wall, gesturing with his right hand.",
+      "detailed_description": "The man is wearing a red robe with a white belt and has short white hair. He is standing in front of a white wall with his right hand raised, as if he is about to make a point.",
+      "characters": [
+        {
+          "id": "man",
+          "description": "wearing a red robe with a white belt, short white hair",
+          "actions": "standing in front of a white wall, gesturing with his right hand"
+        }
+      ],
+      "objects": [
+        "white wall",
+        "red robe",
+        "white belt"
+      ],
+      "setting": "The scene appears to be set in a modern, minimalist room with a white wall and a few pieces of furniture.",
+      "on_screen_text": [
+        "No text is visible on screen."
+      ],
+      "scene_change": false,
+      "clip_summary": "A man in a red robe stands in front of a white wall, gesturing with his right hand.",
+      "start": 10,
+      "end": 20,
+      "depth": 0,
+      "part": 1,
+      "vlm_latency": 16.295785903930664,
+      "uid": "c1s10.0",
+      "standardized_summary": "A man in a red robe stands in front of a white wall, gesturing with his right hand."
+    },
+    {
+      "clip_id": 2,
+      "time_range": "20.0s-30.0s",
+      "main_scene": "A man is sitting at a table, offering a piece of food to another man.",
+      "detailed_description": "The man at the table is wearing a red tunic and has a white helmet on his head. The man he is offering food to is wearing a brown tunic and has a black helmet on his head. There are two men standing behind the man at the table, one holding a shield and the other holding a spear.",
+      "characters": [
+        {
+          "id": "man_at_table",
+          "description": "wearing a red tunic and has a white helmet on his head",
+          "actions": "offering a piece of food to another man"
+        }
+      ],
+      "objects": [
+        "table",
+        "food",
+        "shield",
+        "spear"
+      ],
+      "setting": "a desert landscape with sand dunes in the background",
+      "on_screen_text": [
+        "I",
+        "you",
+        "food",
+        "food",
+        "food"
+      ],
+      "scene_change": false,
+      "clip_summary": "A man is offering a piece of food to another man in a desert landscape.",
+      "start": 20,
+      "end": 30,
+      "depth": 0,
+      "part": 1,
+      "vlm_latency": 16.4960720539093,
+      "uid": "c2s20.0",
+      "standardized_summary": "A man is offering a piece of food to another man in a desert landscape."
+    },
+    {
+      "clip_id": 3,
+      "time_range": "30.0s-40.0s",
+      "main_scene": "A man is holding a pink piggy bank in front of a tree",
+      "detailed_description": "The man is holding a pink piggy bank in front of a tree, with the sun setting in the background.",
+      "characters": [
+        {
+          "id": "man",
+          "description": "The man is wearing a red shirt and has short black hair.",
+          "actions": "He is holding a pink piggy bank in front of a tree."
+        }
+      ],
+      "objects": [
+        "tree",
+        "pink piggy bank",
+        "sun"
+      ],
+      "setting": "The scene is set in a park or a similar outdoor location.",
+      "on_screen_text": [
+        "No text is visible on screen."
+      ],
+      "scene_change": false,
+      "clip_summary": "A man is holding a pink piggy bank in front of a tree, with the sun setting in the background.",
+      "start": 30,
+      "end": 40,
+      "depth": 0,
+      "part": 1,
+      "vlm_latency": 13.554836750030518,
+      "uid": "c3s30.0",
+      "standardized_summary": "A man is holding a pink piggy bank in front of a tree, with the sun setting in the background."
+    },
+    {
+      "clip_id": 4,
+      "time_range": "40.0s-50.0s",
+      "main_scene": "A man with a serious expression is standing in a field",
+      "detailed_description": "The man is wearing a white shirt and has a small scar on his neck. He is looking directly at the camera with a serious expression.",
+      "characters": [
+        {
+          "id": "man",
+          "description": "wearing a white shirt, has a small scar on his neck",
+          "actions": "standing in a field, looking directly at the camera"
+        }
+      ],
+      "objects": [
+        "tree",
+        "field",
+        "man"
+      ],
+      "setting": "a field",
+      "on_screen_text": [
+        "No text is visible on screen"
+      ],
+      "scene_change": false,
+      "clip_summary": "A man with a serious expression is standing in a field, looking directly at the camera.",
+      "start": 40,
+      "end": 50,
+      "depth": 0,
+      "part": 1,
+      "vlm_latency": 12.963204383850098,
+      "uid": "c4s40.0",
+      "standardized_summary": "A man with a serious expression is standing in a field, looking directly at the camera."
+    },
+    {
+      "clip_id": 5,
+      "time_range": "50.0s-60.0s",
+      "main_scene": "A man with a determined expression is shown in a desert-like environment.",
+      "detailed_description": "The man is wearing a white shirt and a red bandana around his neck, and he is holding a sword in his hand.",
+      "characters": [
+        {
+          "id": "man",
+          "description": "A man with a determined expression, wearing a white shirt and a red bandana around his neck.",
+          "actions": "He is holding a sword in his hand."
+        }
+      ],
+      "objects": [
+        "Sword",
+        "Desert-like environment"
+      ],
+      "setting": "A desert-like environment with sand dunes and a few trees in the background.",
+      "on_screen_text": [
+        "None"
+      ],
+      "scene_change": false,
+      "clip_summary": "A man with a determined expression is shown in a desert-like environment, holding a sword in his hand.",
+      "start": 50,
+      "end": 60,
+      "depth": 0,
+      "part": 1,
+      "vlm_latency": 14.872901678085327,
+      "uid": "c5s50.0",
+      "standardized_summary": "A man with a determined expression is shown in a desert-like environment, holding a sword in his hand."
+    },
+    {
+      "clip_id": 6,
+      "time_range": "60.0s-70.0s",
+      "main_scene": "A man is standing in front of a whiteboard, gesturing with his hands.",
+      "detailed_description": "The man is wearing a suit and tie, and he is holding a marker in his hand. He is standing in front of a whiteboard with a few notes on it.",
+      "characters": [
+        {
+          "id": "man",
+          "description": "wearing a suit and tie, holding a marker",
+          "actions": "gesturing with his hands"
+        }
+      ],
+      "objects": [
+        "whiteboard",
+        "marker",
+        "notes"
+      ],
+      "setting": "a conference room",
+      "on_screen_text": [
+        "10:00",
+        "Meeting",
+        "Agenda"
+      ],
+      "scene_change": false,
+      "clip_summary": "A man is standing in front of a whiteboard, gesturing with his hands, and explaining something to an audience.",
+      "start": 60,
+      "end": 70,
+      "depth": 0,
+      "part": 1,
+      "vlm_latency": 15.941254615783691,
+      "uid": "c6s60.0",
+      "standardized_summary": "A man is standing in front of a whiteboard, gesturing with his hands, and explaining something to an audience."
+    },
+    {
+      "clip_id": 7,
+      "time_range": "70.0s-80.0s",
+      "main_scene": "A man in a red and white uniform is holding a sword and shield, with a helmet on his head.",
+      "detailed_description": "The man is standing in a field, with a few trees in the background. He is holding a sword and shield, and has a helmet on his head. He is looking directly at the camera.",
+      "characters": [
+        {
+          "id": "Gladius",
+          "description": "A man in a red and white uniform, with a helmet on his head.",
+          "actions": "Holding a sword and shield, looking directly at the camera."
+        }
+      ],
+      "objects": [
+        "Sword",
+        "Shield",
+        "Helmet",
+        "Trees"
+      ],
+      "setting": "A field with a few trees in the background.",
+      "on_screen_text": [
+        "IL",
+        "SCUTUM",
+        "GLADIUS"
+      ],
+      "scene_change": false,
+      "clip_summary": "A man in a red and white uniform is holding a sword and shield, with a helmet on his head, in a field with a few trees in the background.",
+      "start": 70,
+      "end": 80,
+      "depth": 0,
+      "part": 1,
+      "vlm_latency": 19.29260802268982,
+      "uid": "c7s70.0",
+      "standardized_summary": "A man in a red and white uniform is holding a sword and shield, with a helmet on his head, in a field with a few trees in the background."
+    },
+    {
+      "clip_id": 8,
+      "time_range": "80.0s-90.0s",
+      "main_scene": "Sarcina is holding a wooden box",
+      "detailed_description": "Sarcina is holding a wooden box with a white cloth tied around it, he is wearing a red tunic and a white belt",
+      "characters": [
+        {
+          "id": "Sarcina",
+          "description": "wearing a red tunic and a white belt, holding a wooden box with a white cloth tied around it",
+          "actions": "holding the box"
+        }
+      ],
+      "objects": [
+        "wooden box",
+        "white cloth",
+        "red tunic",
+        "white belt"
+      ],
+      "setting": "a room with a table and chairs",
+      "on_screen_text": [
+        "Sarcina",
+        "80",
+        "90"
+      ],
+      "scene_change": false,
+      "clip_summary": "Sarcina is holding a wooden box with a white cloth tied around it, he is wearing a red tunic and a white belt",
+      "start": 80,
+      "end": 90,
+      "depth": 0,
+      "part": 1,
+      "vlm_latency": 15.356863737106323,
+      "uid": "c8s80.0",
+      "standardized_summary": "Sarcina is holding a wooden box with a white cloth tied around it, he is wearing a red tunic and a white belt"
+    },
+    {
+      "clip_id": 9,
+      "time_range": "90.0s-100.0s",
+      "main_scene": "A man with a determined expression is shown",
+      "detailed_description": "The man is wearing a helmet and holding a sword, with a background of a medieval-style castle",
+      "characters": [
+        {
+          "id": "man",
+          "description": "wearing a helmet and holding a sword",
+          "actions": "standing in front of a castle"
+        }
+      ],
+      "objects": [
+        "sword",
+        "helmet",
+        "castle"
+      ],
+      "setting": "a medieval-style castle",
+      "on_screen_text": [
+        "none"
+      ],
+      "scene_change": false,
+      "clip_summary": "A man with a determined expression is shown standing in front of a castle",
+      "start": 90,
+      "end": 100,
+      "depth": 0,
+      "part": 1,
+      "vlm_latency": 12.800299167633057,
+      "uid": "c9s90.0",
+      "standardized_summary": "A man with a determined expression is shown standing in front of a castle"
+    },
+    {
+      "clip_id": 10,
+      "time_range": "100.0s-110.0s",
+      "main_scene": "Three individuals are standing in a dimly lit room, their faces obscured by shadows.",
+      "detailed_description": "The three individuals are standing in a dimly lit room, their faces obscured by shadows. They appear to be discussing something, but their faces are not visible.",
+      "characters": [
+        {
+          "id": "Person A",
+          "description": "A man with short, dark hair and a dark suit",
+          "actions": "He is standing with his arms crossed, looking at the other two people"
+        }
+      ],
+      "objects": [
+        "A table",
+        "A chair",
+        "A book"
+      ],
+      "setting": "A dimly lit room",
+      "on_screen_text": [
+        "No text is visible on screen"
+      ],
+      "scene_change": false,
+      "clip_summary": "Three individuals are standing in a dimly lit room, discussing something, but their faces are not visible.",
+      "start": 100,
+      "end": 110,
+      "depth": 0,
+      "part": 1,
+      "vlm_latency": 14.839534997940063,
+      "uid": "c10s100.0",
+      "standardized_summary": "Three individuals are standing in a dimly lit room, discussing something, but their faces are not visible."
+    },
+    {
+      "clip_id": 11,
+      "time_range": "110.0s-120.0s",
+      "main_scene": "Three Roman soldiers are standing in a room, looking at something on a table.",
+      "detailed_description": "The three Roman soldiers are standing in a room, looking at something on a table. One of the soldiers is wearing an eye patch.",
+      "characters": [
+        {
+          "id": "<person_a>",
+          "description": "The first soldier is wearing an eye patch and has a serious expression.",
+          "actions": "He is looking at something on the table."
+        },
+        {
+          "id": "<person_b>",
+          "description": "The second soldier is wearing a helmet and has a serious expression.",
+          "actions": "He is looking at something on the table."
+        },
+        {
+          "id": "<person_c>",
+          "description": "The third soldier is wearing a helmet and has a serious expression.",
+          "actions": "He is looking at something on the table."
+        }
+      ],
+      "objects": [
+        "table",
+        "something on the table"
+      ],
+      "setting": "The scene is set in a Roman-style room with a table in the center.",
+      "on_screen_text": [],
+      "scene_change": false,
+      "clip_summary": "Three Roman soldiers are standing in a room, looking at something on a table.",
+      "start": 110,
+      "end": 120,
+      "depth": 0,
+      "part": 1,
+      "vlm_latency": 20.701489686965942,
+      "uid": "c11s110.0",
+      "standardized_summary": "Three Roman soldiers are standing in a room, looking at something on a table."
+    },
+    {
+      "clip_id": 12,
+      "time_range": "120.0s-130.0s",
+      "main_scene": "A group of men are shown in a battle scene, with one man in the center of the screen.",
+      "detailed_description": "The men are all wearing armor and are engaged in a fierce battle. One man is using a sword to fight another man, while others are using their swords to defend themselves.",
+      "characters": [
+        {
+          "id": "man_1",
+          "description": "He is wearing a helmet and has a sword in his hand. He is fighting another man.",
+          "actions": "He is fighting another man."
+        },
+        {
+          "id": "man_2",
+          "description": "He is wearing a helmet and has a sword in his hand. He is defending himself.",
+          "actions": "He is defending himself."
+        },
+        {
+          "id": "man_3",
+          "description": "He is wearing a helmet and has a sword in his hand. He is fighting another man.",
+          "actions": "He is fighting another man."
+        },
+        {
+          "id": "man_4",
+          "description": "He is wearing a helmet and has a sword in his hand. He is defending himself.",
+          "actions": "He is defending himself."
+        },
+        {
+          "id": "man_5",
+          "description": "He is wearing a helmet and has a sword in his  hand. He is fighting another man.",
+          "actions": "He is fighting another man."
+        }
+      ],
+      "objects": [
+        "swords",
+        "horses",
+        "mud",
+        "dirt"
+      ],
+      "setting": "The scene is set in a field, with a group of men fighting. The background is a field with a few trees and a river in the distance.",
+      "on_screen_text": [
+        "B- 1",
+        "B- 2",
+        "B- 3",
+        "B- 4",
+        "B- 5"
+      ],
+      "scene_change": false,
+      "clip_summary": "A group of men are shown in a battle scene, with one man in the center of the screen. They are all wearing armor and are engaged in a fierce battle.",
+      "start": 120,
+      "end": 130,
+      "depth": 0,
+      "part": 1,
+      "vlm_latency": 29.796315908432007,
+      "uid": "c12s120.0",
+      "standardized_summary": "A group of men are shown in a battle scene, with one man in the center of the screen. They are all wearing armor and are engaged in a fierce battle."
+    },
+    {
+      "clip_id": 13,
+      "time_range": "130.0s-140.0s",
+      "main_scene": "A person is riding a horse through a vast, open field.",
+      "detailed_description": "The person is wearing a white hat and riding a horse through a field with a few trees in the background.",
+      "characters": [
+        {
+          "id": "person_a",
+          "description": "wearing a white hat",
+          "actions": "riding a horse"
+        }
+      ],
+      "objects": [
+        "horse",
+        "field",
+        "trees"
+      ],
+      "setting": "open field",
+      "on_screen_text": [
+        "No on-screen text"
+      ],
+      "scene_change": false,
+      "clip_summary": "A person is riding a horse through a vast, open field.",
+      "start": 130,
+      "end": 140,
+      "depth": 0,
+      "part": 1,
+      "vlm_latency": 14.092661619186401,
+      "uid": "c13s130.0",
+      "standardized_summary": "A person is riding a horse through a vast, open field."
+    },
+    {
+      "clip_id": 14,
+      "time_range": "140.0s-145.0s",
+      "main_scene": "A Roman soldier is seen in the distance, with a group of people running towards him.",
+      "detailed_description": "The soldier is wearing a helmet and carrying a sword, while the people are running with various objects, including a shield, a sword, and a flag.",
+      "characters": [
+        {
+          "id": "Roman soldier",
+          "description": "wearing a helmet and carrying a sword",
+          "actions": "standing still, watching the people running towards him"
+        }
+      ],
+      "objects": [
+        "helmet",
+        "sword",
+        "shield",
+        "flag"
+      ],
+      "setting": "a desert or open field",
+      "on_screen_text": [],
+      "scene_change": false,
+      "clip_summary": "A Roman soldier is seen in the distance, with a group of people running towards him, carrying various objects.",
+      "start": 140,
+      "end": 145.0,
+      "depth": 1,
+      "part": 1,
+      "vlm_latency": 14.447569370269775,
+      "uid": "c14s140.0",
+      "standardized_summary": "A Roman soldier is seen in the distance, with a group of people running towards him, carrying various objects."
+    },
+    {
+      "clip_id": 14,
+      "time_range": "145.0s-150.0s",
+      "main_scene": "A group of men in military uniforms are standing in a formation, with one man in the front giving a speech.",
+      "detailed_description": "The men are all wearing the same uniform, with some of them holding rifles. The man in the front is holding a microphone and is speaking to the others.",
+      "characters": [
+        {
+          "id": "<person_a>",
+          "description": "wearing a military uniform, holding a microphone",
+          "actions": "giving a speech"
+        }
+      ],
+      "objects": [
+        "rifle",
+        "microphone"
+      ],
+      "setting": "a military training or training camp",
+      "on_screen_text": [
+        "MARCHING",
+        "10:00",
+        "FEBRUARY"
+      ],
+      "scene_change": false,
+      "clip_summary": "A group of men in military uniforms are standing in a formation, with one man in the front giving a speech.",
+      "start": 145.0,
+      "end": 150,
+      "depth": 1,
+      "part": 2,
+      "vlm_latency": 15.280162572860718,
+      "uid": "c14s145.0",
+      "standardized_summary": "A group of men in military uniforms are standing in a formation, with one man in the front giving a speech."
+    },
+    {
+      "clip_id": 15,
+      "time_range": "150.0s-160.0s",
+      "main_scene": "A large group of Roman soldiers marching in formation.",
+      "detailed_description": "The soldiers are dressed in full armor, with helmets and shields, and are marching in a straight line, with some soldiers carrying spears and others carrying swords.",
+      "characters": [
+        {
+          "id": "Enturio",
+          "description": "A Roman soldier, dressed in full armor, with a helmet and shield, and carrying a spear.",
+          "actions": "Marching in formation with the other soldiers."
+        }
+      ],
+      "objects": [
+        "Roman soldiers",
+        "shields",
+        "spears",
+        "swords"
+      ],
+      "setting": "A Roman battlefield, with a clear sky and a few trees in the background.",
+      "on_screen_text": [
+        "CENTURY 80-100",
+        "ENTURIO"
+      ],
+      "scene_change": false,
+      "clip_summary": "A group of Roman soldiers march in formation, led by Enturio, across a Roman battlefield.",
+      "start": 150,
+      "end": 160,
+      "depth": 0,
+      "part": 1,
+      "vlm_latency": 15.795347452163696,
+      "uid": "c15s150.0",
+      "standardized_summary": "A group of Roman soldiers march in formation, led by Enturio, across a Roman battlefield."
+    },
+    {
+      "clip_id": 16,
+      "time_range": "160.0s-170.0s",
+      "main_scene": "A group of soldiers standing in a field, preparing for battle.",
+      "detailed_description": "The soldiers are wearing armor and holding shields, with some of them holding swords or spears. They are standing in a line, facing the same direction, with their shields held up in front of them.",
+      "characters": [
+        {
+          "id": "Soldier 1",
+          "description": "Wearing a helmet and armor, holding a shield and a sword.",
+          "actions": "Standing in line, holding his shield and sword, ready for battle."
+        }
+      ],
+      "objects": [
+        "shields",
+        "swords",
+        "spears",
+        "helmets",
+        "armor"
+      ],
+      "setting": "A field with a few trees in the background, with a clear blue sky above.",
+      "on_screen_text": [
+        "BATTLE",
+        "10:00"
+      ],
+      "scene_change": false,
+      "clip_summary": "A group of soldiers prepare for battle, standing in a line and holding their shields and weapons.",
+      "start": 160,
+      "end": 170,
+      "depth": 0,
+      "part": 1,
+      "vlm_latency": 13.098968744277954,
+      "uid": "c16s160.0",
+      "standardized_summary": "A group of soldiers prepare for battle, standing in a line and holding their shields and weapons."
+    },
+    {
+      "clip_id": 17,
+      "time_range": "170.0s-180.0s",
+      "main_scene": "A person is walking in a field.",
+      "detailed_description": "The person is walking towards the right side of the screen, with their left leg in front of their right leg. They are wearing a brown tunic and sandals, and have a staff in their right hand.",
+      "characters": [
+        {
+          "id": "person_a",
+          "description": "The person is wearing a brown tunic and sandals, and has a staff in their right hand.",
+          "actions": "They are walking towards the right side of the screen."
+        }
+      ],
+      "objects": [
+        "staff",
+        "tunic",
+        "sandals"
+      ],
+      "setting": "The scene is set in a field with a green grassy background and a yellow sky.",
+      "on_screen_text": [
+        "No on-screen text is visible."
+      ],
+      "scene_change": false,
+      "clip_summary": "A person is walking in a field, carrying a staff and wearing a tunic and sandals.",
+      "start": 170,
+      "end": 180,
+      "depth": 0,
+      "part": 1,
+      "vlm_latency": 12.694772720336914,
+      "uid": "c17s170.0",
+      "standardized_summary": "A person is walking in a field, carrying a staff and wearing a tunic and sandals."
+    },
+    {
+      "clip_id": 18,
+      "time_range": "180.0s-190.0s",
+      "main_scene": "Protesters holding signs with the phrase 'BETTER PAY'",
+      "detailed_description": "Protesters holding signs with the phrase 'BETTER PAY' and marching in a line",
+      "characters": [
+        {
+          "id": "Protesters",
+          "description": "Wearing masks and holding signs",
+          "actions": "Marching in a line"
+        }
+      ],
+      "objects": [
+        "Signs",
+        "Masks"
+      ],
+      "setting": "City street",
+      "on_screen_text": [
+        "BETTER PAY"
+      ],
+      "scene_change": false,
+      "clip_summary": "Protesters march in a line, holding signs with the phrase 'BETTER PAY'",
+      "start": 180,
+      "end": 190,
+      "depth": 0,
+      "part": 1,
+      "vlm_latency": 10.6636323928833,
+      "uid": "c18s180.0",
+      "standardized_summary": "Protesters march in a line, holding signs with the phrase 'BETTER PAY'"
+    },
+    {
+      "clip_id": 19,
+      "time_range": "190.0s-200.0s",
+      "main_scene": "A group of soldiers in a forest, preparing for battle.",
+      "detailed_description": "The soldiers are wearing armor and holding shields, with some of them holding spears. They are standing in a forest, with trees and branches visible in the background.",
+      "characters": [
+        {
+          "id": "soldier_a",
+          "description": "wearing armor and holding a shield",
+          "actions": "standing in formation, preparing for battle"
+        }
+      ],
+      "objects": [
+        "shields",
+        "spears",
+        "trees",
+        "branches"
+      ],
+      "setting": "forest",
+      "on_screen_text": [
+        "Prepare for battle",
+        "10:00 AM",
+        "March 15th"
+      ],
+      "scene_change": false,
+      "clip_summary": "A group of soldiers in a forest, preparing for battle.",
+      "start": 190,
+      "end": 200,
+      "depth": 0,
+      "part": 1,
+      "vlm_latency": 11.557365894317627,
+      "uid": "c19s190.0",
+      "standardized_summary": "A group of soldiers in a forest, preparing for battle."
+    },
+    {
+      "clip_id": 20,
+      "time_range": "200.0s-210.0s",
+      "main_scene": "A group of people are working on a large, flat, wooden platform over a body of water.",
+      "detailed_description": "The people are using long, flat, wooden tools to move large, flat, wooden blocks into place on the platform.",
+      "characters": [
+        {
+          "id": "person_a",
+          "description": "They are wearing short, dark, tunic-like clothing and have short, dark hair.",
+          "actions": "They are using their tools to move the blocks into place."
+        }
+      ],
+      "objects": [
+        "long, flat, wooden tools",
+        "large, flat, wooden blocks",
+        "large, flat, wooden platform",
+        "body of water"
+      ],
+      "setting": "The scene appears to be set in a ancient, Mediterranean-style city.",
+      "on_screen_text": [
+        "No on-screen text is visible."
+      ],
+      "scene_change": false,
+      "clip_summary": "A group of people are working on a large, flat, wooden platform over a body of water, using long, flat, wooden tools to move large, flat, wooden blocks into place.",
+      "start": 200,
+      "end": 210,
+      "depth": 0,
+      "part": 1,
+      "vlm_latency": 13.748190641403198,
+      "uid": "c20s200.0",
+      "standardized_summary": "A group of people are working on a large, flat, wooden platform over a body of water, using long, flat, wooden tools to move large, flat, wooden blocks into place."
+    },
+    {
+      "clip_id": 21,
+      "time_range": "210.0s-220.0s",
+      "main_scene": "A group of soldiers in formation, preparing to march",
+      "detailed_description": "The soldiers are wearing armor and holding spears, with one soldier in the front row looking directly at the camera",
+      "characters": [
+        {
+          "id": "soldier_1",
+          "description": "wearing a helmet and holding a spear",
+          "actions": "standing in formation, looking directly at the camera"
+        }
+      ],
+      "objects": [
+        "spear",
+        "helmet",
+        "shield"
+      ],
+      "setting": "a battlefield or training ground",
+      "on_screen_text": [
+        "Prepare to march",
+        "10:00 AM",
+        "B-Company"
+      ],
+      "scene_change": false,
+      "clip_summary": "A group of soldiers in formation, preparing to march, led by a soldier in the front row",
+      "start": 210,
+      "end": 220,
+      "depth": 0,
+      "part": 1,
+      "vlm_latency": 11.640857458114624,
+      "uid": "c21s210.0",
+      "standardized_summary": "A group of soldiers in formation, preparing to march, led by a soldier in the front row"
+    },
+    {
+      "clip_id": 22,
+      "time_range": "220.0s-230.0s",
+      "main_scene": "Arminius is shown in a circular frame, looking directly at the camera with a serious expression.",
+      "detailed_description": "Arminius is shown in a circular frame, looking directly at the camera with a serious expression. He has a beard and mustache, and his hair is tied back. He is wearing a tunic and has a sword at his side.",
+      "characters": [
+        {
+          "id": "Arminius",
+          "description": "Arminius is shown in a circular frame, looking directly at the camera with a serious expression. He has a beard and mustache, and his hair is tied back. He is wearing a tunic and has a sword at his side.",
+          "actions": "Arminius is looking directly at the camera with a serious expression."
+        }
+      ],
+      "objects": [
+        "Arminius's sword",
+        "Arminius's tunic",
+        "Arminius's hair"
+      ],
+      "setting": "The scene is set in a forest, with trees and trees in the background.",
+      "on_screen_text": [
+        "Arminius",
+        "220.0s-230.0s"
+      ],
+      "scene_change": false,
+      "clip_summary": "Arminius is shown in a circular frame, looking directly at the camera with a serious expression.",
+      "start": 220,
+      "end": 230,
+      "depth": 0,
+      "part": 1,
+      "vlm_latency": 15.528539896011353,
+      "uid": "c22s220.0",
+      "standardized_summary": "Arminius is shown in a circular frame, looking directly at the camera with a serious expression."
+    },
+    {
+      "clip_id": 23,
+      "time_range": "230.0s-240.0s",
+      "main_scene": "A group of men in dark clothing are marching through a forest.",
+      "detailed_description": "The men are armed with rifles and are moving in a formation, with some of them looking back over their shoulders.",
+      "characters": [
+        {
+          "id": "man_1",
+          "description": "wearing a dark jacket and hat, with a beard",
+          "actions": "marching"
+        }
+      ],
+      "objects": [
+        "rifle",
+        "forest",
+        "trees"
+      ],
+      "setting": "forest",
+      "on_screen_text": [
+        "No text is visible on screen."
+      ],
+      "scene_change": false,
+      "clip_summary": "A group of men in dark clothing are marching through a forest, armed with rifles.",
+      "start": 230,
+      "end": 240,
+      "depth": 0,
+      "part": 1,
+      "vlm_latency": 10.914646863937378,
+      "uid": "c23s230.0",
+      "standardized_summary": "A group of men in dark clothing are marching through a forest, armed with rifles."
+    },
+    {
+      "clip_id": 24,
+      "time_range": "240.0s-250.0s",
+      "main_scene": "A man with a bandage on his head is looking at something.",
+      "detailed_description": "The man is wearing a white bandage on his head and has a serious expression.",
+      "characters": [
+        {
+          "id": "man",
+          "description": "wearing a white bandage on his head",
+          "actions": "looking at something"
+        }
+      ],
+      "objects": [
+        "bandage",
+        "man"
+      ],
+      "setting": "outdoors",
+      "on_screen_text": [
+        "6"
+      ],
+      "scene_change": false,
+      "clip_summary": "A man with a bandage on his head is looking at something.",
+      "start": 240,
+      "end": 250,
+      "depth": 0,
+      "part": 1,
+      "vlm_latency": 10.210080862045288,
+      "uid": "c24s240.0",
+      "standardized_summary": "A man with a bandage on his head is looking at something."
+    },
+    {
+      "clip_id": 25,
+      "time_range": "250.0s-260.0s",
+      "main_scene": "A group of people are running away from a group of people with swords.",
+      "detailed_description": "A group of people are running away from a group of people with swords. The people running are wearing red and white clothing, and the people with swords are wearing red and white clothing as well. The people with swords are chasing the people running away.",
+      "characters": [
+        {
+          "id": "person_a",
+          "description": "wearing red and white clothing",
+          "actions": "running away"
+        }
+      ],
+      "objects": [
+        "swords",
+        "red and white clothing"
+      ],
+      "setting": "a field",
+      "on_screen_text": [
+        "RUN",
+        "RUN",
+        "RUN"
+      ],
+      "scene_change": false,
+      "clip_summary": "A group of people are running away from a group of people with swords.",
+      "start": 250,
+      "end": 260,
+      "depth": 0,
+      "part": 1,
+      "vlm_latency": 11.851001739501953,
+      "uid": "c25s250.0",
+      "standardized_summary": "A group of people are running away from a group of people with swords."
+    },
+    {
+      "clip_id": 26,
+      "time_range": "260.0s-270.0s",
+      "main_scene": "A man is shown in a field, looking down at something.",
+      "detailed_description": "The man is wearing a red shirt and has short, dark hair. He is looking down at something on the ground, and his face is not visible.",
+      "characters": [
+        {
+          "id": "man",
+          "description": "wearing a red shirt, short dark hair",
+          "actions": "looking down at something on the ground"
+        }
+      ],
+      "objects": [
+        "field",
+        "something on the ground"
+      ],
+      "setting": "field",
+      "on_screen_text": [],
+      "scene_change": false,
+      "clip_summary": "A man is shown in a field, looking down at something.",
+      "start": 260,
+      "end": 270,
+      "depth": 0,
+      "part": 1,
+      "vlm_latency": 12.310329675674438,
+      "uid": "c26s260.0",
+      "standardized_summary": "A man is shown in a field, looking down at something."
+    },
+    {
+      "clip_id": 27,
+      "time_range": "270.0s-280.0s",
+      "main_scene": "A man is shown in a field, looking at something in the distance.",
+      "detailed_description": "The man is wearing a red shirt and has short, dark hair. He is looking to the right, and his expression is serious.",
+      "characters": [
+        {
+          "id": "man",
+          "description": "wearing a red shirt, short dark hair",
+          "actions": "looking to the right"
+        }
+      ],
+      "objects": [
+        "field",
+        "man",
+        "something in the distance"
+      ],
+      "setting": "a field",
+      "on_screen_text": [],
+      "scene_change": false,
+      "clip_summary": "A man is shown in a field, looking at something in the distance.",
+      "start": 270,
+      "end": 280,
+      "depth": 0,
+      "part": 1,
+      "vlm_latency": 12.015223026275635,
+      "uid": "c27s270.0",
+      "standardized_summary": "A man is shown in a field, looking at something in the distance."
+    },
+    {
+      "clip_id": 28,
+      "time_range": "280.0s-290.0s",
+      "main_scene": "A group of soldiers in formation, preparing to march",
+      "detailed_description": "The soldiers are wearing white and red uniforms, with some holding spears and others holding flags. They are standing in a formation, with some of them looking at something in the distance.",
+      "characters": [
+        {
+          "id": "soldier_a",
+          "description": "wearing a white and red uniform, holding a spear",
+          "actions": "standing in formation, looking at something in the distance"
+        }
+      ],
+      "objects": [
+        "spear",
+        "flag",
+        "white and red uniform"
+      ],
+      "setting": "a field or field-like environment",
+      "on_screen_text": [
+        "SOLDIER_A",
+        "SOLDIER_B",
+        "SOLDIER_C"
+      ],
+      "scene_change": false,
+      "clip_summary": "A group of soldiers in white and red uniforms prepare to march, holding spears and flags, while looking at something in the distance.",
+      "start": 280,
+      "end": 290,
+      "depth": 0,
+      "part": 1,
+      "vlm_latency": 14.739026069641113,
+      "uid": "c28s280.0",
+      "standardized_summary": "A group of soldiers in white and red uniforms prepare to march, holding spears and flags, while looking at something in the distance."
+    },
+    {
+      "clip_id": 29,
+      "time_range": "290.0s-299.7s",
+      "main_scene": "A man is standing in front of a whiteboard, writing on it with a marker.",
+      "detailed_description": "The man is wearing a white shirt and has a pen in his hand. He is writing on the whiteboard with a marker, creating a diagram.",
+      "characters": [
+        {
+          "id": "Bob",
+          "description": "wearing a white shirt",
+          "actions": "writing on the whiteboard"
+        }
+      ],
+      "objects": [
+        "whiteboard",
+        "marker",
+        "pen"
+      ],
+      "setting": "A classroom or office",
+      "on_screen_text": [
+        "10:00",
+        "5:00",
+        "3:00",
+        "2:00"
+      ],
+      "scene_change": false,
+      "clip_summary": "A man is creating a diagram on a whiteboard, using a marker to write on it.",
+      "start": 290,
+      "end": 299.722993,
+      "depth": 0,
+      "part": 1,
+      "vlm_latency": 12.12158989906311,
+      "uid": "c29s290.0",
+      "standardized_summary": "A man is creating a diagram on a whiteboard, using a marker to write on it."
+    }
+  ]
+}

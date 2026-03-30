@@ -1,0 +1,36 @@
+{
+  "clip_id": 11,
+  "time_range": "110.0s-120.0s",
+  "main_scene": "Three Roman soldiers are standing in a room, looking at something on a table.",
+  "detailed_description": "The three Roman soldiers are standing in a room, looking at something on a table. One of the soldiers is wearing an eye patch.",
+  "characters": [
+    {
+      "id": "<person_a>",
+      "description": "The first soldier is wearing an eye patch and has a serious expression.",
+      "actions": "He is looking at something on the table."
+    },
+    {
+      "id": "<person_b>",
+      "description": "The second soldier is wearing a helmet and has a serious expression.",
+      "actions": "He is looking at something on the table."
+    },
+    {
+      "id": "<person_c>",
+      "description": "The third soldier is wearing a helmet and has a serious expression.",
+      "actions": "He is looking at something on the table."
+    }
+  ],
+  "objects": [
+    "table",
+    "something on the table"
+  ],
+  "setting": "The scene is set in a Roman-style room with a table in the center.",
+  "on_screen_text": [],
+  "scene_change": false,
+  "clip_summary": "Three Roman soldiers are standing in a room, looking at something on a table.",
+  "start": 110,
+  "end": 120,
+  "depth": 0,
+  "part": 1,
+  "vlm_latency": 20.701489686965942
+}

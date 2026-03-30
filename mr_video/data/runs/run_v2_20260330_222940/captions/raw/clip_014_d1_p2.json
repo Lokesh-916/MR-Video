@@ -1,0 +1,30 @@
+{
+  "clip_id": 14,
+  "time_range": "145.0s-150.0s",
+  "main_scene": "A group of men in military uniforms are standing in a formation, with one man in the front giving a speech.",
+  "detailed_description": "The men are all wearing the same uniform, with some of them holding rifles. The man in the front is holding a microphone and is speaking to the others.",
+  "characters": [
+    {
+      "id": "<person_a>",
+      "description": "wearing a military uniform, holding a microphone",
+      "actions": "giving a speech"
+    }
+  ],
+  "objects": [
+    "rifle",
+    "microphone"
+  ],
+  "setting": "a military training or training camp",
+  "on_screen_text": [
+    "MARCHING",
+    "10:00",
+    "FEBRUARY"
+  ],
+  "scene_change": false,
+  "clip_summary": "A group of men in military uniforms are standing in a formation, with one man in the front giving a speech.",
+  "start": 145.0,
+  "end": 150,
+  "depth": 1,
+  "part": 2,
+  "vlm_latency": 15.280162572860718
+}

@@ -1,0 +1,30 @@
+{
+  "clip_id": 6,
+  "time_range": "60.0s-70.0s",
+  "main_scene": "A man is standing in front of a whiteboard, gesturing with his hands as he talks.",
+  "detailed_description": "The man is wearing a suit and tie, and has a pen in his hand. He is standing in front of a whiteboard with a few notes on it. He is gesturing with his hands as he talks, and his body language suggests that he is trying to convey a point. The background of the whiteboard is blank, except for a few notes that are written in a small, illegible font.",
+  "characters": [
+    {
+      "id": "man",
+      "description": "wearing a suit and tie, with a pen in his hand",
+      "actions": "gesturing with his hands as he talks"
+    }
+  ],
+  "objects": [
+    "whiteboard",
+    "pen",
+    "notes"
+  ],
+  "setting": "a conference room or meeting room",
+  "on_screen_text": [
+    "10:00",
+    "12:00",
+    "15:00"
+  ],
+  "scene_change": false,
+  "clip_summary": "A man is standing in front of a whiteboard, gesturing with his hands as he talks.",
+  "start": 60,
+  "end": 70,
+  "frame_dir": "/home/lokesh2_hadoop/bds_project/mr_video/data/frames/clip_006",
+  "vlm_latency": 18.083188772201538
+}

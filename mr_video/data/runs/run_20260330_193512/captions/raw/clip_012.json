@@ -1,0 +1,9 @@
+{
+  "clip_id": 12,
+  "start": 120,
+  "end": 130,
+  "clip_summary": "[Clip 12: captioning failed]",
+  "on_screen_text": [],
+  "characters": [],
+  "error": "Cannot parse JSON from model output:\n{ \"clip_id\": 12, \"time_range\": \"120.0s-130.0s\", \"main_scene\": \"A group of people are standing in a room, looking at a map of the world\", \"detailed_description\": \"The group is led by a man with a long, dark hair and a beard. He is holding a map of the world, and he is explaining to the others that they are on a mission to find a new\n \u00a0[\u201c\u2026.\u201d]\u00a0\u00a0[\u201c\u2026.\u201d]\u00a0\u00a0[\u201c\u2026.\u201d]\u00a0\u00a0[\u201c\u2026.\u201d]\u00a0\u00a0[\u201c\u2026.\u201d]\u00a0\u00a0[\u201c\u2026.\u201d]\u00a0\u00a0[\u201c\u2026.\u201d]\u00a0\u00a0[\u201c\u2026.\u201d]\u00a0\u00a0[\u201c\u2026.\u201d]\u00a0\u00a0[\u201c\u2026.\u201d]\u00a0\u00a0[\u201c\u2026.\u201d]\u00a0\u00a0[\u201c\u2026.\u201d]\u00a0\u00a0[\u201c\u2026.\u201d]\u00a0\u00a0[\u201c\u2026.\u201d]\u00a0\u00a0[\u201c\u2026.\u201d]\u00a0\u00a0[\u201c\u2026.\u201d]\u00a0\u00a0[\u201c\u2026.\u201d]\u00a0\u00a0[\u201c\u2026.\u201d]\u00a0\u00a0[\u201c\u2026.\u201d]\u00a0\u00a0[\u201c\u2026.\u201d]\u00a0\u00a0[\u201c\u2026."
+}
